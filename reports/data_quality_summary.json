@@ -1,0 +1,35 @@
+{
+  "raw_row_counts": {
+    "dim_cardholders": 2500,
+    "dim_cards": 3200,
+    "dim_merchants": 450,
+    "dim_channels": 7,
+    "fact_transactions": 20060,
+    "fact_fraud_alerts": 1100
+  },
+  "clean_row_counts": {
+    "dim_cardholders": 2500,
+    "dim_cards": 3200,
+    "dim_merchants": 450,
+    "dim_channels": 7,
+    "dim_date": 731,
+    "fact_transactions": 19905,
+    "fact_fraud_alerts": 1069
+  },
+  "raw_missing_cells_total": 41580,
+  "duplicates_removed": 75,
+  "records_excluded_total": 186,
+  "exclusion_breakdown": {
+    "duplicate_transactions": 60,
+    "duplicate_alerts": 15,
+    "impossible_amounts": 70,
+    "orphan_transactions": 25,
+    "orphan_alerts": 16
+  },
+  "records_corrected_and_retained": 616,
+  "legitimate_nulls_preserved": {
+    "settlement_date_declined_pending": 1252,
+    "dispute_amount_non_fraud_pending": 19512,
+    "analyst_decision_date_under_investigation": 119
+  }
+}

@@ -1,0 +1,22 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI local temp/cache files (keep .dax and documentation)
+*.pbix.tmp
+*.pbit.tmp
+
+# Environment variables / secrets
+.env
+*.key
+*.pem

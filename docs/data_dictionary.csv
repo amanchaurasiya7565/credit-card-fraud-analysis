@@ -1,0 +1,65 @@
+Table Name,Column Name,Data Type,Description,Example Value,Validation Rule
+dim_cardholders,cardholder_id,VARCHAR2(20),Unique synthetic cardholder identifier (PK),CH_00001,NOT NULL; PRIMARY KEY; format CH_#####
+dim_cardholders,customer_segment,VARCHAR2(30),Portfolio tier of the cardholder,Mass Market,NOT NULL; IN (Mass Market Affluent Student Small Business Premium)
+dim_cardholders,age_group,VARCHAR2(10),Age bracket (fairness auditing only),26-35,NOT NULL; IN (18-25 26-35 36-45 46-60 60+)
+dim_cardholders,gender,VARCHAR2(10),Cardholder gender (fairness auditing only),F,NOT NULL; IN (F M Other)
+dim_cardholders,home_region,VARCHAR2(20),Cardholder US home region,Northeast,NOT NULL; IN (Northeast Southeast Midwest Southwest West)
+dim_cardholders,home_city,VARCHAR2(40),Cardholder US home city,New York,NOT NULL
+dim_cardholders,credit_score_band,VARCHAR2(20),Credit bureau risk band,Prime,NULLABLE in raw; standardized/imputed to Unknown or valid band
+dim_cardholders,credit_limit,NUMBER(12 2),Approved credit line in USD,6500.00,NOT NULL; > 0
+dim_cardholders,account_open_date,DATE,Account opening date (ISO YYYY-MM-DD),2021-04-12,NOT NULL; valid date <= 2025-12-31
+dim_cardholders,kyc_verified_flag,NUMBER(1),KYC verification binary indicator (1=Yes 0=No),1,NOT NULL; IN (0 1)
+dim_cards,card_id,VARCHAR2(20),Unique synthetic credit card surrogate key (PK),CRD_00001,NOT NULL; PRIMARY KEY; format CRD_#####
+dim_cards,cardholder_id,VARCHAR2(20),Owner cardholder identifier (FK),CH_00001,NOT NULL; FOREIGN KEY -> dim_cardholders(cardholder_id)
+dim_cards,card_network,VARCHAR2(20),Payment network brand,Visa,NOT NULL; IN (Visa Mastercard Amex)
+dim_cards,card_tier,VARCHAR2(20),Card product tier,Gold,NOT NULL; IN (Classic Gold Platinum Business)
+dim_cards,card_type,VARCHAR2(15),Physical plastic vs virtual token card,Physical,NOT NULL; IN (Physical Virtual)
+dim_cards,issue_date,DATE,Card issuance date (ISO YYYY-MM-DD),2022-03-10,NOT NULL; valid date
+dim_cards,expiry_date,DATE,Card expiration date (ISO YYYY-MM-DD),2026-03-10,NOT NULL; >= issue_date
+dim_cards,card_status,VARCHAR2(15),Current operational status of the card,Active,NOT NULL; IN (Active Blocked Expired Closed)
+dim_merchants,merchant_id,VARCHAR2(20),Unique merchant identifier (PK),MER_0001,NOT NULL; PRIMARY KEY; format MER_####
+dim_merchants,merchant_name,VARCHAR2(80),Synthetic merchant trading name,FreshMart #001,NOT NULL
+dim_merchants,merchant_category,VARCHAR2(40),Standardized merchant spend category,Grocery,NOT NULL; 10 valid categories
+dim_merchants,mcc_code,VARCHAR2(4),4-digit Merchant Category Code,5411,NOT NULL; 4 digits
+dim_merchants,merchant_region,VARCHAR2(20),Geographic region or Cross-Border,Northeast,NOT NULL; IN (Northeast Southeast Midwest Southwest West Cross-Border)
+dim_merchants,merchant_country,VARCHAR2(30),Merchant country,USA,NOT NULL
+dim_merchants,merchant_risk_tier,VARCHAR2(10),Inherent fraud risk classification,Low,NOT NULL; IN (Low Medium High)
+dim_merchants,is_online_merchant,NUMBER(1),Whether merchant primarily transacts online (1/0),0,NOT NULL; IN (0 1)
+dim_channels,channel_id,VARCHAR2(10),Unique payment channel identifier (PK),CHN_01,NOT NULL; PRIMARY KEY
+dim_channels,channel_name,VARCHAR2(30),Payment channel description,POS Chip & PIN,NOT NULL
+dim_channels,entry_mode,VARCHAR2(25),Card entry mechanism,Chip,NOT NULL; IN (Chip Tap Card-Not-Present Tokenized)
+dim_channels,is_card_present,NUMBER(1),Card-present indicator (1=CP 0=CNP),1,NOT NULL; IN (0 1)
+dim_channels,auth_method,VARCHAR2(20),Authentication protocol used,PIN,NOT NULL
+dim_date,date_key,NUMBER(8),Surrogate integer date key (YYYYMMDD) (PK),20240101,NOT NULL; PRIMARY KEY
+dim_date,full_date,DATE,Calendar date (ISO YYYY-MM-DD),2024-01-01,NOT NULL; UNIQUE
+dim_date,year,NUMBER(4),Calendar year,2024,NOT NULL; BETWEEN 2024 AND 2025
+dim_date,quarter,VARCHAR2(6),Year-quarter label,2024-Q1,NOT NULL
+dim_date,month_num,NUMBER(2),Calendar month number (1-12),1,NOT NULL; BETWEEN 1 AND 12
+dim_date,month_name,VARCHAR2(15),Full month name,January,NOT NULL
+dim_date,year_month,VARCHAR2(7),Sortable YYYY-MM period label,2024-01,NOT NULL
+dim_date,day_of_week,VARCHAR2(10),Day name,Monday,NOT NULL
+dim_date,is_weekend,NUMBER(1),Weekend indicator (1=Sat/Sun 0=Weekday),0,NOT NULL; IN (0 1)
+fact_transactions,transaction_id,VARCHAR2(20),Unique transaction event identifier (PK),TXN_000001,NOT NULL; PRIMARY KEY; deduplicated
+fact_transactions,card_id,VARCHAR2(20),Card used for transaction (FK),CRD_00001,NOT NULL; FOREIGN KEY -> dim_cards(card_id)
+fact_transactions,cardholder_id,VARCHAR2(20),Cardholder initiating/owning card (FK),CH_00001,NOT NULL; FOREIGN KEY -> dim_cardholders(cardholder_id)
+fact_transactions,merchant_id,VARCHAR2(20),Merchant accepting payment (FK),MER_0001,NOT NULL; FOREIGN KEY -> dim_merchants(merchant_id)
+fact_transactions,channel_id,VARCHAR2(10),Authorization channel (FK),CHN_01,NOT NULL; FOREIGN KEY -> dim_channels(channel_id)
+fact_transactions,transaction_timestamp,TIMESTAMP,Exact authorization timestamp (YYYY-MM-DD HH:MM:SS),2024-06-15 23:54:12,NOT NULL; valid ISO timestamp
+fact_transactions,transaction_date,DATE,Authorization calendar date (FK -> dim_date),2024-06-15,NOT NULL; BETWEEN 2024-01-01 AND 2025-12-31
+fact_transactions,amount,NUMBER(12 2),Transaction value normalized to USD,142.50,NOT NULL; > 0 and <= 100000
+fact_transactions,currency,VARCHAR2(5),Original transaction currency code,USD,NOT NULL; IN (USD EUR GBP CAD SGD)
+fact_transactions,is_international,NUMBER(1),Cross-border flag (1=Yes 0=No),0,NOT NULL; IN (0 1)
+fact_transactions,distance_from_home_km,NUMBER(10 1),Estimated distance between home & merchant (km),14.2,NULLABLE (imputed/flagged); >= 0
+fact_transactions,transaction_status,VARCHAR2(20),Authorization outcome status,Approved,NOT NULL; IN (Approved Declined Pending Reversed)
+fact_transactions,is_fraud,NUMBER(1),Ground-truth fraud label (1=Fraud 0=Legitimate),0,NOT NULL; IN (0 1)
+fact_transactions,fraud_type,VARCHAR2(30),Fraud typology or None for legitimate txns,None,NOT NULL
+fact_transactions,dispute_amount,NUMBER(12 2),Disputed dollar amount for settled fraud,142.50,NULLABLE (legitimately NULL if is_fraud=0 or Pending)
+fact_transactions,settlement_date,DATE,Clearing settlement date (FK -> dim_date),2024-06-17,NULLABLE (legitimately NULL if Declined/Pending); >= transaction_date
+fact_fraud_alerts,alert_id,VARCHAR2(20),Unique fraud alert identifier (PK),ALT_00001,NOT NULL; PRIMARY KEY; deduplicated
+fact_fraud_alerts,transaction_id,VARCHAR2(20),Linked transaction identifier (FK),TXN_000001,NOT NULL; FOREIGN KEY -> fact_transactions(transaction_id)
+fact_fraud_alerts,alert_timestamp,TIMESTAMP,Timestamp when alert was raised,2024-06-15 23:59:12,NOT NULL; >= transaction_timestamp
+fact_fraud_alerts,rule_triggered,VARCHAR2(40),Primary detection rule that triggered alert,Velocity_Burst,NOT NULL
+fact_fraud_alerts,risk_score,NUMBER(5 2),Alert risk score (0-100),84.0,NULLABLE (imputed to median if missing); BETWEEN 0 AND 100
+fact_fraud_alerts,alert_status,VARCHAR2(25),Analyst investigation disposition,Confirmed_Fraud,NOT NULL; IN (Confirmed_Fraud False_Positive Under_Investigation Escalated)
+fact_fraud_alerts,analyst_decision_date,DATE,Date analyst closed the alert,2024-06-18,NULLABLE (legitimately NULL if Under_Investigation)
+fact_fraud_alerts,recovery_amount,NUMBER(12 2),Recovered funds on confirmed fraud,95.40,NULLABLE (legitimately NULL if False_Positive or Under_Investigation); >= 0

@@ -1,0 +1,2501 @@
+cardholder_id,customer_segment,age_group,gender,home_region,home_city,credit_score_band,credit_limit,account_open_date,kyc_verified_flag
+CH_00001,Student,18-25,F,Midwest,Chicago,Prime,2200.0,2023-04-09,1
+CH_00002,Mass Market,36-45,M,Southwest,Phoenix,Super-Prime,8300.0,2017-05-18,1
+CH_00003,Small Business,60+,M,Northeast,New York,Near-Prime,13400.0,2022-01-16,1
+CH_00004,Affluent,46-60,F,Midwest,Minneapolis,Near-Prime,10800.0,2021-07-30,1
+CH_00005,Mass Market,26-35,F,Midwest,Detroit,Prime,5900.0,2021-08-11,1
+CH_00006,Premium,26-35,F,Southwest,Dallas,Subprime,18300.0,2019-08-30,1
+CH_00007,Student,26-35,M,West,Los Angeles,Near-Prime,1800.0,2018-07-19,1
+CH_00008,Student,26-35,M,West,San Francisco,Prime,2100.0,2016-07-24,1
+CH_00009,Mass Market,36-45,M,Southwest,Phoenix,Prime,5600.0,2016-04-11,1
+CH_00010,Mass Market,36-45,F,Midwest,Chicago,Near-Prime,4400.0,2017-05-30,1
+CH_00011,Mass Market,36-45,F,Midwest,Detroit,Prime,6400.0,2020-03-13,1
+CH_00012,Premium,36-45,M,Midwest,Chicago,Super-Prime,42000.0,2017-02-13,1
+CH_00013,Affluent,18-25,F,Northeast,Boston,Prime,17000.0,2021-06-17,1
+CH_00014,Small Business,18-25,M,Southwest,Houston,Near-Prime,10500.0,2020-12-05,1
+CH_00015,Mass Market,26-35,F,Southwest,Dallas,Subprime,3300.0,2018-09-28,1
+CH_00016,Mass Market,46-60,F,Midwest,Minneapolis,,4800.0,2016-09-10,1
+CH_00017,Affluent,26-35,M,West,San Francisco,Prime,20200.0,2020-02-12,1
+CH_00018,Mass Market,26-35,M,Southwest,Dallas,Prime,6100.0,2022-07-18,1
+CH_00019,Small Business,36-45,M,Southeast,Miami,Subprime,7300.0,2019-02-17,1
+CH_00020,Affluent,26-35,F,Northeast,New York,Near-Prime,12300.0,2022-06-01,1
+CH_00021,Student,18-25,M,Northeast,Boston,Near-Prime,1800.0,2018-04-11,1
+CH_00022,Mass Market,36-45,M,Southeast,Charlotte,Near-Prime,4300.0,2016-08-20,1
+CH_00023,Premium,36-45,M,Midwest,Chicago,Super-Prime,43600.0,2021-03-03,1
+CH_00024,Small Business,36-45,M,Northeast,Boston,Near-Prime,11600.0,2023-01-24,1
+CH_00025,Student,26-35,M,Northeast,New York,Subprime,1200.0,2023-01-10,1
+CH_00026,Mass Market,26-35,M,Northeast,New York,Prime,6100.0,2023-08-18,1
+CH_00027,Mass Market,60+,F,Southwest,Dallas,Near-Prime,4400.0,2016-11-09,1
+CH_00028,Mass Market,60+,F,Southwest,Dallas,Near-Prime,5200.0,2016-05-06,1
+CH_00029,Mass Market,46-60,M,Southeast,Miami,Prime,5500.0,2020-07-12,1
+CH_00030,Affluent,36-45,F,Northeast,Philadelphia,Near-Prime,13700.0,2023-07-23,1
+CH_00031,Student,18-25,F,Northeast,Philadelphia,Subprime,1000.0,2023-12-08,1
+CH_00032,Premium,46-60,M,Northeast,New York,Prime,40000.0,2018-03-22,1
+CH_00033,Mass Market,46-60,F,Southeast,Charlotte,Prime,7100.0,2018-12-25,1
+CH_00034,Mass Market,18-25,M,Northeast,Boston,Subprime,2400.0,2021-04-15,1
+CH_00035,Mass Market,60+,M,Southeast,Miami,Super-Prime,9400.0,2023-04-08,1
+CH_00036,Mass Market,36-45,F,West,Seattle,Near-Prime,4900.0,2017-05-22,1
+CH_00037,Mass Market,46-60,M,Midwest,Detroit,Super-Prime,8400.0,2023-10-05,1
+CH_00038,Mass Market,26-35,F,West,San Francisco,Super-Prime,7200.0,2022-07-02,1
+CH_00039,Mass Market,18-25,M,Northeast,Boston,Prime,5500.0,2016-07-16,1
+CH_00040,Affluent,36-45,M,Southeast,Charlotte,Near-Prime,13900.0,2022-09-11,1
+CH_00041,Mass Market,36-45,F,West,Seattle,Super-Prime,8000.0,2021-02-06,1
+CH_00042,Small Business,36-45,F,Southeast,Atlanta,Prime,19100.0,2023-10-13,1
+CH_00043,Student,18-25,F,Southwest,Phoenix,Near-Prime,1300.0,2017-08-31,1
+CH_00044,Mass Market,26-35,F,West,San Francisco,Prime,6900.0,2023-11-23,1
+CH_00045,Small Business,36-45,F,Midwest,Minneapolis,Prime,14700.0,2016-05-18,1
+CH_00046,Student,18-25,Other,Southeast,Atlanta,Super-Prime,2800.0,2016-08-08,1
+CH_00047,Mass Market,60+,F,Midwest,Chicago,Prime,5200.0,2019-07-24,1
+CH_00048,Mass Market,26-35,M,Northeast,Philadelphia,Super-Prime,7800.0,2021-03-26,1
+CH_00049,Affluent,26-35,F,Northeast,Boston,Prime,16100.0,2017-04-29,1
+CH_00050,Mass Market,26-35,Other,Northeast,New York,Prime,6800.0,2018-03-04,1
+CH_00051,mass market,36-45,F,West,San Francisco,Prime,6000.0,2019-02-06,1
+CH_00052,Mass Market,36-45,F,Southwest,Dallas,Super-Prime,9100.0,30-Dec-2016,1
+CH_00053,Student,18-25,M,Southeast,Atlanta,Super-Prime,2200.0,2017-05-26,1
+CH_00054,Affluent,60+,F,Northeast,Philadelphia,Super-Prime,24400.0,2017-03-08,True
+CH_00055,Student,18-25,M,Southwest,Dallas,Super-Prime,2800.0,2023-08-03,1
+CH_00056,Student,18-25,F,West,San Francisco,Prime,1700.0,2023-06-13,1
+CH_00057,Mass Market,18-25,M,Southeast,Charlotte,Near-Prime,3600.0,2020-12-30,1
+CH_00058,Affluent,26-35,M,Southeast,Charlotte,Super-Prime,21800.0,2021-06-09,1
+CH_00059,Mass Market,36-45,M,West,San Francisco,Subprime,3200.0,2017-02-02,1
+CH_00060,Mass Market,18-25,F,West,Los Angeles,Near-Prime,5400.0,2016-05-26,1
+CH_00061,Affluent,36-45,F,West,Los Angeles,Prime,15500.0,2018-12-31,1
+CH_00062,Mass Market,36-45,F,Southeast,Miami,Prime,7100.0,2023-10-30,1
+CH_00063,Affluent,46-60,F,Northeast,New York,Prime,20500.0,2019-10-20,1
+CH_00064,Student,18-25,F,Southeast,Charlotte,Near-Prime,1600.0,2022-06-04,1
+CH_00065,Affluent,36-45,M,Southeast,Charlotte,Subprime,-9100.0,2018-12-10,1
+CH_00066,Affluent,26-35,M,West,Seattle,Near-Prime,15800.0,17-Jun-2018,1
+CH_00067,Affluent,18-25,M,Northeast,Philadelphia,Near-Prime,13100.0,2022-06-17,1
+CH_00068,Mass Market,18-25,F,Southwest,Dallas,Subprime,3600.0,2019-09-29,1
+CH_00069,Mass Market,36-45,F,West,Los Angeles,Prime,5800.0,2021-10-27,1
+CH_00070,Mass Market,60+,M,West,Seattle,Near-Prime,5100.0,2021-10-11,1
+CH_00071,Mass Market,18-25,F,Southwest,Houston,Prime,7900.0,2021-10-13,1
+CH_00072,Mass Market,36-45,F,West,Seattle,Near-Prime,5300.0,2021-05-17,1
+CH_00073,Small Business,46-60,F,Northeast,Boston,Prime,15100.0,2022-06-09,1
+CH_00074,Mass Market,46-60,M,Southeast,Charlotte,Super-Prime,9400.0,2019-09-07,1
+CH_00075,Mass Market,36-45,Other,Northeast,Philadelphia,Near-Prime,3700.0,2018-05-30,1
+CH_00076,Mass Market,36-45,F,West,Los Angeles,Near-Prime,4900.0,2020-01-28,Y
+CH_00077,Mass Market,46-60,M,West,Seattle,Prime,6000.0,2018-07-31,1
+CH_00078,Affluent,46-60,F,Northeast,Boston,Subprime,9600.0,2016-05-05,1
+CH_00079,Affluent,18-25,F,Northeast,New York,Super-Prime,22900.0,2018-11-17,1
+CH_00080,Student,26-35,M,Southeast,Miami,Super-Prime,2100.0,2019-12-25,1
+CH_00081,Affluent,18-25,F,Southeast,Charlotte,Prime,16600.0,2020-02-20,1
+CH_00082,Mass Market,46-60,M,West,San Francisco,Super-Prime,6500.0,2018-09-15,0
+CH_00083,Student,18-25,F,Northeast,New York,Prime,2100.0,2021-10-08,1
+CH_00084,Mass Market,26-35,F,Southwest,Houston,Prime,7500.0,2018-04-08,1
+CH_00085,Mass Market,18-25,M,Midwest,Detroit,Subprime,3400.0,2021-02-24,1
+CH_00086,Mass Market,36-45,F,Southeast,Miami,Subprime,3500.0,2018-02-22,0
+CH_00087,Student,18-25,M,Northeast,Boston,Near-Prime,1700.0,2023-11-06,1
+CH_00088,Mass Market,26-35,F,West,Los Angeles,Prime,6100.0,2021-02-28,1
+CH_00089,Mass Market,36-45,M,Midwest,Chicago,Prime,6500.0,2020-06-05,1
+CH_00090,Affluent,26-35,F,Southeast,Atlanta,Near-Prime,13200.0,2019-05-31,1
+CH_00091,Mass Market,46-60,F,Southeast,Charlotte,Prime,5400.0,2022-01-05,1
+CH_00092,Affluent,46-60,M,West,Los Angeles,Near-Prime,13700.0,2019-05-21,yes
+CH_00093,Mass Market,36-45,F,West,Seattle,Near-Prime,4900.0,2022-05-22,1
+CH_00094,Mass Market,18-25,F,West,Los Angeles,Near-Prime,4700.0,2017-04-07,1
+CH_00095,Mass Market,26-35,Other,Midwest,Chicago,Prime,7200.0,2022-07-10,1
+CH_00096,Affluent,60+,M,West,Los Angeles,Prime,15700.0,2023-08-26,Y
+CH_00097,Mass Market,18-25,M,Southeast,Charlotte,Prime,7200.0,2017-12-05,1
+CH_00098,Mass Market,26-35,M,Southwest,Phoenix,Subprime,2700.0,2017-10-12,1
+CH_00099,Mass Market,60+,M,Southeast,Atlanta,Prime,7600.0,2023-08-05,1
+CH_00100,Premium,60+,M,Midwest,Minneapolis,Super-Prime,37000.0,2019-03-25,1
+CH_00101,Small Business,26-35,M,West,Los Angeles,Subprime,7900.0,2021-07-13,1
+CH_00102,Affluent,36-45,F,West,San Francisco,Prime,18800.0,2017-07-06,1
+CH_00103,Mass Market,36-45,F,Midwest,Detroit,Subprime,2800.0,2019-05-27,1
+CH_00104,Premium,46-60,M,Midwest,Chicago,Near-Prime,21600.0,2021-08-04,1
+CH_00105,Student,18-25,M,West,San Francisco,Prime,1800.0,2023-02-12,1
+CH_00106,Student,18-25,F,West,Seattle,Near-Prime,1500.0,2019-06-20,1
+CH_00107,Mass Market,36-45,F,Southwest,Phoenix,Prime,7700.0,2016-08-06,1
+CH_00108,Mass Market,26-35,F,Northeast,Boston,Super-Prime,7500.0,2019-04-16,1
+CH_00109,Mass Market,36-45,M,Southeast,Charlotte,Near-Prime,4500.0,2021-02-10,1
+CH_00110,Small Business,26-35,M,West,Seattle,Subprime,9100.0,2022-12-17,1
+CH_00111,Mass Market,46-60,F,Southwest,Houston,Super-Prime,8000.0,2022-08-19,1
+CH_00112,Mass Market,46-60,M,Southwest,Dallas,Prime,7400.0,2022-01-15,1
+CH_00113,Mass Market,36-45,M,Southwest,Houston,Super-Prime,8000.0,2017-04-25,1
+CH_00114,Affluent,46-60,M,Southeast,Atlanta,Near-Prime,12800.0,2020-02-19,1
+CH_00115,Mass Market,26-35,F,Southeast,Charlotte,Prime,5500.0,2020-07-31,1
+CH_00116,Small Business,36-45,M,West,Los Angeles,Super-Prime,17400.0,2019-09-23,1
+CH_00117,Student,18-25,M,Southeast,Charlotte,Near-Prime,1500.0,2023-05-05,1
+CH_00118,Student,26-35,M,Southwest,Phoenix,Super-Prime,3100.0,2023-08-20,1
+CH_00119,Mass Market,46-60,F,Southwest,Houston,Prime,5400.0,2017-09-02,1
+CH_00120,Affluent,60+,M,West,Seattle,Super-Prime,28100.0,2023-08-10,1
+CH_00121,Affluent,46-60,M,Southeast,Charlotte,Near-Prime,12300.0,2022-09-25,1
+CH_00122,Affluent,60+,F,Southwest,Phoenix,Prime,18200.0,2021-08-09,1
+CH_00123,Mass Market,26-35,F,Northeast,New York,Near-Prime,5300.0,2019-01-13,1
+CH_00124,Mass Market,60+,M,Northeast,Boston,Super-Prime,9600.0,2022-01-17,1
+CH_00125,Mass Market,36-45,M,Southeast,Charlotte,Subprime,3100.0,2020-08-29,0
+CH_00126,Affluent,26-35,F,Northeast,Philadelphia,Subprime,8100.0,2023-02-24,1
+CH_00127,Mass Market,36-45,F,West,Los Angeles,Super-Prime,7000.0,2021-08-28,1
+CH_00128,Mass Market,26-35,F,West,San Francisco,Near-Prime,4100.0,2023-09-02,1
+CH_00129,Mass Market,26-35,M,Northeast,New York,Prime,7300.0,2019-05-02,1
+CH_00130,Affluent,26-35,Other,West,Los Angeles,Near-Prime,12100.0,2016-08-27,1
+CH_00131,Mass Market,18-25,F,Midwest,Detroit,Prime,7000.0,2019-11-30,1
+CH_00132,Premium,36-45,F,Southwest,Phoenix,Near-Prime,19900.0,07-Dec-2023,1
+CH_00133,Affluent,46-60,F,West,San Francisco,Prime,18700.0,2021-03-17,1
+CH_00134,Mass Market,36-45,F,Midwest,Detroit,Prime,6100.0,2021-08-04,1
+CH_00135,Affluent,36-45,M,Northeast,New York,Near-Prime,13100.0,2020-12-21,0
+CH_00136,Mass Market,26-35,M,Northeast,Philadelphia,Near-Prime,4600.0,2020-09-17,1
+CH_00137,Premium,36-45,F,Midwest,Chicago,Near-Prime,27900.0,2016-06-27,1
+CH_00138,Affluent,26-35,F,West,San Francisco,Prime,22200.0,2019-04-15,1
+CH_00139,Student,26-35,F,Midwest,Chicago,Near-Prime,1600.0,2016-09-08,Y
+CH_00140,Mass Market,26-35,M,Southeast,Atlanta,Near-Prime,3800.0,2018-09-04,1
+CH_00141,Affluent,46-60,M,Northeast,Boston,Near-Prime,15500.0,2021-09-22,1
+CH_00142,Affluent,46-60,M,West,Los Angeles,Prime,22100.0,2022-05-25,True
+CH_00143,Premium,46-60,F,Southeast,Miami,Prime,38600.0,2017-10-11,1
+CH_00144,Affluent,46-60,M,Southwest,Phoenix,Prime,18700.0,2021-03-16,1
+CH_00145,Mass Market,26-35,F,Southwest,Houston,Super-Prime,7000.0,2017-10-19,1
+CH_00146,Mass Market,46-60,M,Southeast,Atlanta,Prime,7200.0,2017-08-06,1
+CH_00147,Mass Market,46-60,M,Northeast,Boston,Super-Prime,7800.0,2023-08-20,1
+CH_00148,Affluent,46-60,M,Southeast,Charlotte,Prime,17600.0,2020-11-06,1
+CH_00149,Mass Market,36-45,M,Southeast,Miami,Near-Prime,-4300.0,2017-07-27,1
+CH_00150,Mass Market,46-60,F,Southwest,Dallas,Super-Prime,-8400.0,2017-02-14,1
+CH_00151,Small Business,60+,M,West,Seattle,Super-Prime,19300.0,2016-05-23,1
+CH_00152,Small Business,26-35,F,Northeast,Philadelphia,Prime,17900.0,2019-12-14,1
+CH_00153,Mass Market,46-60,F,Midwest,Chicago,Near-Prime,4800.0,2016-10-21,1
+CH_00154,Affluent,46-60,F,Northeast,Boston,Near-Prime,13200.0,2020-08-21,1
+CH_00155,Mass Market,36-45,F,Northeast,Boston,Prime,5200.0,2019-06-14,1
+CH_00156,Affluent,60+,F,Southwest,Dallas,Prime,22500.0,2021-01-20,1
+CH_00157,Mass Market,26-35,F,Southwest,Dallas,Prime,6200.0,2017-08-25,1
+CH_00158,Affluent,36-45,M,Southwest,Phoenix,Prime,18400.0,2017-02-25,1
+CH_00159,Student,18-25,F,Northeast,Boston,Prime,2100.0,2016-10-19,1
+CH_00160,Student,18-25,F,Midwest,Minneapolis,Near-Prime,1400.0,2016-10-04,1
+CH_00161,Mass Market,46-60,Other,Southeast,Miami,Near-Prime,4900.0,2016-07-29,1
+CH_00162,Small Business,26-35,M,West,Los Angeles,Subprime,6200.0,2018-01-21,1
+CH_00163,Mass Market,26-35,F,Southwest,Phoenix,Super-Prime,9500.0,2022-05-14,1
+CH_00164,Mass Market,26-35,F,West,San Francisco,Prime,5400.0,2020-10-29,1
+CH_00165,Affluent,36-45,M,Northeast,Boston,Super-Prime,29000.0,2017-12-28,Y
+CH_00166,Mass Market,46-60,M,Midwest,Chicago,Prime,6800.0,2023-05-30,1
+CH_00167,Small Business,46-60,F,Southwest,Dallas,,13400.0,2022-01-19,1
+CH_00168,Student,18-25,M,Southeast,Charlotte,Prime,2200.0,2022-03-13,1
+CH_00169,Mass Market,36-45,F,Southwest,Dallas,Super-Prime,7600.0,2023-02-23,1
+CH_00170,Premium,36-45,F,Midwest,Detroit,Super-Prime,49900.0,2021-12-06,1
+CH_00171,Mass Market,36-45,M,West,Los Angeles,Prime,7200.0,2023-08-11,1
+CH_00172,Affluent,36-45,M,Northeast,Philadelphia,Subprime,9000.0,2018-08-17,1
+CH_00173,Mass Market,26-35,M,West,Los Angeles,Prime,6300.0,2022-10-23,1
+CH_00174,Premium,36-45,F,Southeast,Charlotte,Near-Prime,28000.0,2016-11-20,1
+CH_00175,Mass Market,36-45,F,Midwest,Minneapolis,Subprime,3300.0,2018-05-21,1
+CH_00176,Mass Market,36-45,F,Midwest,Minneapolis,Prime,6500.0,2023-02-04,1
+CH_00177,Mass Market,36-45,F,Southeast,Charlotte,Super-Prime,7800.0,2017-01-22,1
+CH_00178,Premium,46-60,F,West,San Francisco,Near-Prime,21200.0,2019-12-25,1
+CH_00179,Small Business,46-60,M,West,San Francisco,Subprime,8600.0,2018-09-16,True
+CH_00180,Student,18-25,M,West,Los Angeles,Super-Prime,2800.0,2016-10-18,1
+CH_00181,Small Business,46-60,M,West,Los Angeles,Near-Prime,13200.0,2017-11-16,1
+CH_00182,Small Business,46-60,F,Southwest,Phoenix,Subprime,8100.0,2020-04-03,1
+CH_00183,Affluent,26-35,F,Midwest,Minneapolis,Prime,19500.0,2021-01-06,1
+CH_00184,Mass Market,36-45,M,West,San Francisco,Super-Prime,8100.0,2021-05-16,1
+CH_00185,Student,18-25,F,Northeast,New York,Prime,2400.0,2017-01-16,1
+CH_00186,Affluent,46-60,M,West,San Francisco,Prime,18200.0,2018-07-18,1
+CH_00187,Mass_Market,26-35,F,Midwest,Detroit,Near-Prime,5200.0,2016-10-29,1
+CH_00188,Mass Market,36-45,M,Southwest,Houston,Near-Prime,4200.0,2016-01-27,1
+CH_00189,Student,18-25,M,Southeast,Atlanta,Prime,2300.0,2019-02-08,1
+CH_00190,Mass Market,36-45,M,Southeast,Charlotte,Super-Prime,9600.0,2020-12-10,1
+CH_00191,Premium,60+,M,Northeast,New York,Near-Prime,25700.0,2018-12-13,1
+CH_00192,Mass Market,26-35,M,Southeast,Miami,Near-Prime,4200.0,2016-04-26,1
+CH_00193,Mass Market,46-60,F,Southeast,Charlotte,Near-Prime,4900.0,2017-09-30,0
+CH_00194,Small Business,60+,M,Northeast,New York,Subprime,6900.0,2019-06-11,1
+CH_00195,Mass Market,46-60,M,Southeast,Charlotte,Near-Prime,3600.0,2018-10-30,1
+CH_00196,Mass Market,26-35,Other,Midwest,Minneapolis,Subprime,3500.0,2022-07-23,1
+CH_00197,Affluent,46-60,F,Southeast,Charlotte,Super-Prime,27000.0,2020-10-03,1
+CH_00198,Small Business,18-25,F,West,San Francisco,Near-Prime,9100.0,2023-12-11,1
+CH_00199,Mass Market,26-35,M,Northeast,Boston,Prime,7800.0,2017-05-24,1
+CH_00200,Mass Market,46-60,M,Midwest,Chicago,Prime,6300.0,2018-12-11,True
+CH_00201,Student,18-25,F,Northeast,Boston,Super-Prime,3200.0,2016-09-10,1
+CH_00202,Premium,36-45,F,Midwest,Minneapolis,Super-Prime,46900.0,2016-02-28,1
+CH_00203,Affluent,26-35,F,Midwest,Minneapolis,Prime,22200.0,2023-05-08,1
+CH_00204,Mass Market,46-60,F,Southwest,Phoenix,Subprime,3600.0,2019-12-02,1
+CH_00205,Mass Market,46-60,F,Southeast,Miami,Prime,7800.0,2021-03-31,1
+CH_00206,Mass Market,36-45,F,Midwest,Minneapolis,Subprime,3300.0,2018-03-13,1
+CH_00207,Mass Market,46-60,F,Northeast,Philadelphia,Near-Prime,4000.0,2016-05-29,1
+CH_00208,Affluent,26-35,M,Midwest,Minneapolis,Subprime,8600.0,2023-02-06,1
+CH_00209,Mass Market,26-35,F,Southeast,Charlotte,Super-Prime,9100.0,2021-03-27,1
+CH_00210,Affluent,36-45,F,Southwest,Houston,Subprime,7700.0,2021-08-28,1
+CH_00211,Affluent,60+,F,Southeast,Atlanta,Prime,22400.0,2020-03-29,1
+CH_00212,Affluent,26-35,F,Southwest,Dallas,Prime,16400.0,2019-03-20,1
+CH_00213,Mass Market,26-35,M,Southeast,Charlotte,Prime,7600.0,2019-05-11,no
+CH_00214,Student,18-25,M,Northeast,New York,Near-Prime,1500.0,2022-01-22,1
+CH_00215,Student,26-35,F,Southeast,Atlanta,Super-Prime,3100.0,2017-10-22,1
+CH_00216,Student,18-25,F,Northeast,Philadelphia,Prime,2500.0,2018-09-18,1
+CH_00217,Mass Market,36-45,F,Midwest,Detroit,Prime,6300.0,2018-06-12,1
+CH_00218,Mass Market,60+,F,West,Seattle,Prime,7000.0,2020-02-24,1
+CH_00219,Premium,18-25,F,Southwest,Dallas,Super-Prime,36600.0,2023-09-12,1
+CH_00220,Mass Market,36-45,F,Southeast,Miami,Prime,7300.0,2023-05-04,1
+CH_00221,Mass Market,36-45,F,Northeast,Boston,Prime,7400.0,2020-05-01,1
+CH_00222,Affluent,46-60,M,West,Los Angeles,Near-Prime,11900.0,2017-08-04,1
+CH_00223,Affluent,26-35,F,Northeast,Boston,Subprime,7100.0,2023-06-24,1
+CH_00224,Premium,36-45,F,Southeast,Atlanta,Subprime,15300.0,2018-06-28,1
+CH_00225,Mass Market,26-35,M,West,Seattle,Subprime,2700.0,2018-11-01,1
+CH_00226,Premium,46-60,F,Southeast,Atlanta,Subprime,18000.0,2023-01-16,1
+CH_00227,Mass Market,46-60,F,Northeast,Boston,Near-Prime,4000.0,2018-02-03,1
+CH_00228,Affluent,18-25,F,Southeast,Charlotte,Super-Prime,28400.0,2019-09-03,1
+CH_00229,Affluent,26-35,F,Midwest,Detroit,Super-Prime,28700.0,2023-04-17,0
+CH_00230,Mass Market,46-60,F,Northeast,New York,Super-Prime,9600.0,2018-07-12,1
+CH_00231,Mass Market,18-25,M,Southwest,Dallas,Prime,6800.0,2020-12-18,1
+CH_00232,Mass Market,26-35,M,Southeast,Miami,Prime,5800.0,2016-04-18,1
+CH_00233,Premium,46-60,F,Southeast,Miami,Near-Prime,26100.0,2023-12-02,1
+CH_00234,Affluent,26-35,F,Southeast,Charlotte,Prime,20500.0,2019-05-02,1
+CH_00235,Premium,36-45,M,West,San Francisco,Near-Prime,27800.0,2021-05-01,1
+CH_00236,Student,18-25,M,Southeast,Miami,Prime,2000.0,2019-12-25,0
+CH_00237,Mass Market,26-35,F,Southwest,Dallas,Super-Prime,6600.0,2019-06-14,1
+CH_00238,Student,18-25,F,Midwest,Detroit,Super-Prime,3300.0,2019-03-26,1
+CH_00239,Mass Market,46-60,F,Northeast,Boston,Near-Prime,5200.0,2016-02-21,1
+CH_00240,Mass Market,36-45,M,Midwest,Chicago,Prime,5700.0,2018-03-17,1
+CH_00241,Small Business,18-25,F,Midwest,Chicago,Subprime,8700.0,2019-01-10,1
+CH_00242,Student,26-35,F,Midwest,Chicago,Subprime,800.0,2018-12-08,1
+CH_00243,Mass Market,26-35,F,West,Los Angeles,Subprime,-3200.0,2018-03-05,1
+CH_00244,Affluent,46-60,F,West,San Francisco,Near-Prime,-12300.0,2021-02-09,1
+CH_00245,Affluent,26-35,F,Southwest,Dallas,Prime,17900.0,2022-08-05,1
+CH_00246,Small Business,46-60,M,Midwest,Chicago,Prime,14700.0,2023-02-02,1
+CH_00247,Affluent,26-35,M,Midwest,Chicago,Subprime,8100.0,2023-09-25,1
+CH_00248,Mass Market,26-35,F,Southwest,Dallas,Super-Prime,8000.0,2021-03-02,Y
+CH_00249,Mass Market,36-45,F,Southeast,Miami,Prime,5800.0,2019-04-09,1
+CH_00250,Mass Market,18-25,M,West,San Francisco,Prime,6400.0,2021-02-20,1
+CH_00251,Affluent,26-35,F,West,San Francisco,Prime,19500.0,2017-01-19,1
+CH_00252,Small Business,46-60,F,Southeast,Atlanta,Prime,18000.0,2022-07-01,1
+CH_00253,Mass Market,46-60,F,West,San Francisco,Prime,7000.0,2020-04-03,1
+CH_00254,Mass Market,18-25,M,West,San Francisco,Prime,5700.0,2017-04-24,1
+CH_00255,Mass Market,46-60,M,Southeast,Atlanta,Super-Prime,6500.0,2019-05-22,1
+CH_00256,Student,26-35,M,West,Seattle,Near-Prime,1700.0,2018-05-24,1
+CH_00257,Student,26-35,M,Northeast,Philadelphia,Prime,2500.0,2018-10-12,1
+CH_00258,Mass Market,46-60,F,Northeast,New York,Subprime,3800.0,2016-05-26,1
+CH_00259,Mass Market,36-45,F,Southeast,Atlanta,Super-Prime,9800.0,2016-02-16,1
+CH_00260,Affluent,36-45,F,Midwest,Detroit,Near-Prime,13900.0,2018-10-12,1
+CH_00261,Mass Market,36-45,M,Southeast,Charlotte,Near-Prime,5300.0,2018-05-26,1
+CH_00262,Small Business,60+,M,West,Seattle,Super-Prime,20300.0,2023-12-11,1
+CH_00263,Mass Market,18-25,F,Southeast,Charlotte,Prime,7300.0,2018-02-01,1
+CH_00264,Mass Market,26-35,M,Southeast,Atlanta,Near-Prime,5400.0,2018-08-14,1
+CH_00265,Premium,26-35,F,Southwest,Houston,Near-Prime,25900.0,2023-04-12,1
+CH_00266,Mass Market,60+,F,Northeast,Boston,Prime,6200.0,2022-11-02,1
+CH_00267,Mass Market,36-45,F,Southwest,Houston,Super-Prime,7700.0,2016-06-14,1
+CH_00268,Mass Market,36-45,M,Southeast,Charlotte,Prime,5900.0,2016-09-06,1
+CH_00269,Mass Market,46-60,M,West,San Francisco,Near-Prime,4200.0,2016-10-02,1
+CH_00270,Mass Market,60+,M,Southwest,Houston,,7400.0,2019-08-28,1
+CH_00271,Mass Market,26-35,M,Northeast,New York,Prime,7100.0,2020-07-21,1
+CH_00272,Mass Market,46-60,M,Northeast,New York,Subprime,2800.0,2018-10-17,1
+CH_00273,Mass Market,46-60,M,Northeast,New York,Super-Prime,8900.0,2016-02-07,1
+CH_00274,Affluent,18-25,M,West,Seattle,Subprime,8500.0,08-Aug-2017,1
+CH_00275,Affluent,46-60,F,Southwest,Houston,Super-Prime,24400.0,20-Nov-2020,1
+CH_00276,Mass Market,26-35,M,Southeast,Charlotte,Super-Prime,7700.0,2018-12-18,1
+CH_00277,Mass Market,36-45,M,Northeast,Philadelphia,Subprime,3100.0,2016-12-24,1
+CH_00278,Affluent,36-45,M,West,Los Angeles,Prime,20800.0,2021-03-06,1
+CH_00279,Small Business,26-35,F,Northeast,Philadelphia,Super-Prime,22900.0,2020-11-16,1
+CH_00280,Small Business,18-25,M,Southwest,Dallas,Prime,18300.0,2019-11-25,1
+CH_00281,Mass Market,18-25,M,Southwest,Phoenix,Prime,6200.0,2023-06-24,1
+CH_00282,Mass Market,18-25,F,Southeast,Atlanta,Subprime,3400.0,2022-09-18,1
+CH_00283,Mass Market,36-45,Other,Midwest,Detroit,Subprime,2700.0,2016-04-25,1
+CH_00284,Mass Market,26-35,F,Northeast,Philadelphia,Prime,6400.0,2023-03-13,0
+CH_00285,Affluent,26-35,F,Southeast,Charlotte,Subprime,9300.0,2016-05-24,1
+CH_00286,Mass Market,46-60,F,West,San Francisco,Near-Prime,4900.0,31-Oct-2019,1
+CH_00287,Mass Market,36-45,M,Southwest,Phoenix,Prime,7700.0,2023-03-04,1
+CH_00288,Mass Market,36-45,M,West,San Francisco,Near-Prime,4100.0,2023-10-22,1
+CH_00289,Affluent,60+,F,Midwest,Minneapolis,Super-Prime,27400.0,2016-03-06,1
+CH_00290,Mass Market,26-35,M,Northeast,Boston,Super-Prime,7500.0,2016-07-28,1
+CH_00291,Small Business,46-60,F,Southwest,Dallas,Super-Prime,21300.0,2017-12-01,1
+CH_00292,Mass Market,18-25,F,Midwest,Minneapolis,Subprime,3500.0,2018-03-13,1
+CH_00293,Premium,46-60,M,Northeast,Philadelphia,Prime,36200.0,2018-03-22,1
+CH_00294,Mass Market,60+,M,Southeast,Atlanta,Super-Prime,9500.0,2019-04-25,1
+CH_00295,Small Business,46-60,M,Southwest,Dallas,Prime,18800.0,2018-07-15,1
+CH_00296,Small Business,36-45,M,Southwest,Dallas,Prime,14900.0,2020-08-19,1
+CH_00297,Premium,46-60,Other,Southeast,Miami,Prime,40100.0,2022-10-16,1
+CH_00298,Student,18-25,F,West,Los Angeles,Near-Prime,1800.0,2020-05-04,1
+CH_00299,Student,18-25,F,Southeast,Charlotte,Near-Prime,1400.0,2018-08-22,1
+CH_00300,Affluent,46-60,F,Southeast,Charlotte,Prime,15100.0,2020-07-07,1
+CH_00301,Student,46-60,M,Northeast,New York,Near-Prime,1300.0,2020-12-07,1
+CH_00302,Mass Market,36-45,M,West,Los Angeles,Super-Prime,9400.0,2023-02-16,1
+CH_00303,Affluent,18-25,M,Southeast,Charlotte,Prime,22600.0,15-Jul-2023,1
+CH_00304,Affluent,36-45,F,Midwest,Minneapolis,Subprime,10300.0,2018-03-17,1
+CH_00305,Small Business,18-25,F,Northeast,New York,Prime,15800.0,2023-04-21,1
+CH_00306,Mass Market,26-35,M,Southwest,Dallas,Prime,5200.0,2022-06-30,0
+CH_00307,Mass Market,26-35,Other,Southwest,Dallas,Near-Prime,4500.0,2017-01-07,1
+CH_00308,Affluent,46-60,F,Southeast,Miami,Super-Prime,22500.0,2020-06-08,1
+CH_00309,Mass Market,26-35,F,West,Los Angeles,Prime,5400.0,2017-03-18,1
+CH_00310,Mass Market,26-35,F,Northeast,Boston,Prime,5400.0,2019-11-25,1
+CH_00311,Mass Market,18-25,F,Northeast,New York,Super-Prime,6900.0,2016-05-09,1
+CH_00312,Mass Market,46-60,F,Midwest,Detroit,Prime,5600.0,2018-05-19,1
+CH_00313,Mass Market,46-60,F,Southwest,Dallas,Prime,7200.0,2020-09-04,1
+CH_00314,Mass Market,18-25,M,Southeast,Miami,Near-Prime,4300.0,2018-06-02,1
+CH_00315,Mass Market,18-25,F,Midwest,Chicago,Near-Prime,4400.0,2016-01-30,1
+CH_00316,Mass Market,36-45,F,Southeast,Charlotte,Prime,6800.0,2019-02-02,1
+CH_00317,Mass Market,26-35,F,Midwest,Detroit,Prime,7800.0,2020-04-21,1
+CH_00318,Affluent,36-45,M,Southwest,Dallas,Prime,21000.0,2022-01-26,1
+CH_00319,Mass Market,36-45,F,West,Seattle,Prime,6900.0,2017-01-31,1
+CH_00320,Premium,60+,F,Midwest,Minneapolis,Prime,36500.0,2019-10-16,1
+CH_00321,Small Business,26-35,F,Southwest,Dallas,Super-Prime,22800.0,2017-07-31,1
+CH_00322,Affluent,36-45,M,Midwest,Chicago,Super-Prime,25800.0,2017-03-22,1
+CH_00323,Mass Market,18-25,M,Southeast,Atlanta,Near-Prime,4500.0,2016-12-20,1
+CH_00324,Affluent,60+,F,Southeast,Miami,Super-Prime,24500.0,2022-01-16,1
+CH_00325,Small Business,60+,F,West,Los Angeles,Super-Prime,20500.0,2023-04-25,1
+CH_00326,Affluent,46-60,F,Northeast,Boston,Subprime,8600.0,2021-04-11,1
+CH_00327,Student,18-25,M,Southwest,Houston,Near-Prime,1300.0,2019-01-04,Y
+CH_00328,Affluent,26-35,M,Northeast,Boston,Near-Prime,12300.0,2023-07-20,1
+CH_00329,Affluent,46-60,F,West,San Francisco,Prime,18300.0,2019-12-15,1
+CH_00330,Mass Market,46-60,F,Northeast,New York,Prime,6700.0,2020-03-17,1
+CH_00331,Student,18-25,M,West,Seattle,Prime,2100.0,2021-01-17,1
+CH_00332,Mass Market,36-45,M,Southwest,Phoenix,Prime,5400.0,2021-03-16,1
+CH_00333,Affluent,36-45,F,Northeast,Philadelphia,Near-Prime,12200.0,2019-11-30,1
+CH_00334,Small Business,46-60,F,Southwest,Phoenix,Prime,15600.0,2019-10-24,1
+CH_00335,Mass_Market,36-45,F,Midwest,Detroit,Super-Prime,8900.0,2018-07-12,1
+CH_00336,Affluent,36-45,M,Southeast,Charlotte,Super-Prime,22000.0,2021-05-31,1
+CH_00337,Mass Market,36-45,M,Southeast,Charlotte,Super-Prime,6400.0,2021-05-07,1
+CH_00338,Student,18-25,M,Southwest,Phoenix,Near-Prime,1200.0,2019-06-20,1
+CH_00339,Mass Market,26-35,M,Southwest,Dallas,Subprime,3100.0,2021-08-30,1
+CH_00340,Premium,26-35,F,Southeast,Atlanta,Near-Prime,19800.0,2017-02-04,1
+CH_00341,mass market,46-60,F,West,Los Angeles,Prime,6500.0,2019-04-24,1
+CH_00342,Premium,36-45,F,Southeast,Miami,Near-Prime,23700.0,2023-11-06,1
+CH_00343,Student,18-25,M,Northeast,Philadelphia,Super-Prime,3200.0,2021-11-01,1
+CH_00344,Affluent,26-35,M,Midwest,Chicago,Prime,20100.0,2021-09-23,1
+CH_00345,Student,18-25,F,Northeast,Philadelphia,Prime,1700.0,2022-11-12,1
+CH_00346,Student,18-25,F,Southeast,Charlotte,Near-Prime,1400.0,2020-11-03,1
+CH_00347,Premium,36-45,M,Midwest,Minneapolis,Prime,37300.0,2021-04-08,1
+CH_00348,Mass Market,18-25,M,Southeast,Atlanta,Prime,5800.0,2019-10-30,1
+CH_00349,Affluent,46-60,M,Northeast,New York,Prime,22400.0,2022-07-28,1
+CH_00350,Mass Market,26-35,F,Southwest,Dallas,Subprime,3100.0,2021-08-28,1
+CH_00351,Affluent,26-35,M,Midwest,Minneapolis,Super-Prime,19500.0,2020-02-29,1
+CH_00352,Mass Market,36-45,M,West,Seattle,Near-Prime,4000.0,2017-01-03,1
+CH_00353,Affluent,46-60,M,Midwest,Detroit,Near-Prime,15500.0,2022-05-30,1
+CH_00354,Affluent,26-35,M,Midwest,Chicago,Super-Prime,28900.0,2018-08-05,1
+CH_00355,Mass Market,46-60,M,Southeast,Miami,Near-Prime,5200.0,2018-11-08,1
+CH_00356,Affluent,60+,M,Southwest,Phoenix,Subprime,8300.0,2016-12-28,1
+CH_00357,Student,18-25,M,Northeast,Boston,Prime,2400.0,2017-09-22,1
+CH_00358,Student,18-25,F,Southeast,Atlanta,Prime,1900.0,2017-01-01,1
+CH_00359,Affluent,46-60,F,West,Los Angeles,Subprime,8600.0,2016-10-10,1
+CH_00360,Affluent,36-45,M,Southwest,Houston,Subprime,9800.0,2016-03-03,1
+CH_00361,Premium,36-45,M,Midwest,Detroit,Subprime,19000.0,2018-05-06,1
+CH_00362,Mass Market,36-45,F,Northeast,Philadelphia,Prime,6300.0,2022-01-04,1
+CH_00363,Mass Market,26-35,F,Northeast,New York,Near-Prime,4500.0,2022-11-14,1
+CH_00364,Mass Market,18-25,M,Midwest,Detroit,Super-Prime,7200.0,2017-10-22,1
+CH_00365,Affluent,26-35,M,Southwest,Phoenix,Super-Prime,22800.0,2019-05-16,1
+CH_00366,Mass Market,18-25,M,Midwest,Chicago,Near-Prime,3600.0,2022-08-13,1
+CH_00367,Student,18-25,F,Northeast,New York,Near-Prime,1700.0,2021-08-15,1
+CH_00368,Affluent,36-45,M,Northeast,New York,Near-Prime,10400.0,2023-03-12,1
+CH_00369,Mass Market,60+,M,Midwest,Detroit,Near-Prime,4900.0,2019-05-06,1
+CH_00370,Small Business,18-25,F,Southwest,Dallas,Near-Prime,10300.0,2017-05-04,1
+CH_00371,Student,18-25,F,Northeast,Philadelphia,Super-Prime,2600.0,2017-02-20,1
+CH_00372,Mass Market,36-45,Other,Northeast,New York,Near-Prime,4100.0,2021-08-21,1
+CH_00373,Mass Market,18-25,F,Southeast,Charlotte,Prime,6200.0,2016-03-17,1
+CH_00374,Mass Market,26-35,M,Northeast,Boston,Prime,6600.0,2019-08-30,1
+CH_00375,Mass Market,18-25,M,Midwest,Minneapolis,Super-Prime,8700.0,2018-10-23,1
+CH_00376,Mass Market,26-35,M,Northeast,Boston,Near-Prime,5400.0,2023-04-23,1
+CH_00377,Premium,36-45,F,Southwest,Houston,Near-Prime,21300.0,2023-12-09,1
+CH_00378,Mass Market,26-35,M,Southwest,Dallas,Super-Prime,8500.0,2019-11-08,1
+CH_00379,Mass Market,36-45,F,West,Los Angeles,Near-Prime,5300.0,2020-08-12,1
+CH_00380,Student,18-25,M,West,San Francisco,Prime,1900.0,2019-01-05,1
+CH_00381,Affluent,26-35,F,Southeast,Atlanta,Prime,21900.0,2022-03-06,1
+CH_00382,Premium,26-35,M,Northeast,Philadelphia,Prime,39600.0,2018-05-05,1
+CH_00383,Student,18-25,M,Southeast,Charlotte,,1700.0,2021-12-02,1
+CH_00384,Mass Market,26-35,F,Southwest,Dallas,Near-Prime,4600.0,2023-03-10,1
+CH_00385,Mass Market,36-45,F,Northeast,Boston,Prime,7100.0,2017-05-13,1
+CH_00386,Premium,36-45,M,Southeast,Atlanta,Prime,32700.0,2017-10-19,1
+CH_00387,Student,18-25,F,Southeast,Atlanta,Super-Prime,2800.0,2019-01-03,1
+CH_00388,Premium,60+,F,Northeast,Boston,Prime,39900.0,2022-08-01,1
+CH_00389,Mass Market,18-25,F,Southwest,Phoenix,Super-Prime,7300.0,2021-02-04,1
+CH_00390,Small Business,18-25,M,Southwest,Dallas,Super-Prime,23500.0,2017-07-18,1
+CH_00391,Affluent,26-35,M,Midwest,Detroit,Prime,18900.0,2018-12-05,1
+CH_00392,Mass Market,60+,F,West,Seattle,Subprime,2700.0,2021-02-12,1
+CH_00393,Affluent,36-45,Other,Northeast,Boston,Prime,20000.0,2023-09-03,1
+CH_00394,Affluent,36-45,F,Northeast,New York,Prime,21300.0,2019-08-03,1
+CH_00395,Mass Market,60+,F,Southeast,Miami,Prime,6700.0,2016-08-04,1
+CH_00396,Mass Market,18-25,F,Southwest,Phoenix,Near-Prime,5200.0,2016-10-30,1
+CH_00397,Small Business,60+,F,Midwest,Minneapolis,Prime,15500.0,2016-03-24,1
+CH_00398,Mass Market,26-35,F,Northeast,Boston,Near-Prime,5300.0,2016-12-31,1
+CH_00399,Mass Market,36-45,M,West,San Francisco,Near-Prime,4800.0,2019-04-13,1
+CH_00400,Mass Market,26-35,F,Southeast,Charlotte,Super-Prime,9300.0,2018-03-28,1
+CH_00401,Mass Market,26-35,M,Southeast,Charlotte,Prime,5800.0,2018-05-24,1
+CH_00402,Small Business,60+,F,Southwest,Houston,Prime,16100.0,2022-02-05,1
+CH_00403,Student,18-25,F,West,Seattle,Prime,2500.0,2019-10-18,1
+CH_00404,Mass Market,60+,F,Southwest,Phoenix,Prime,5200.0,2021-10-18,1
+CH_00405,Premium,36-45,M,West,San Francisco,Near-Prime,22000.0,2020-04-23,1
+CH_00406,Small Business,36-45,M,Northeast,Boston,Prime,18500.0,2017-08-18,1
+CH_00407,Mass Market,60+,F,Midwest,Detroit,Near-Prime,5000.0,2023-07-17,1
+CH_00408,Small Business,18-25,F,West,Los Angeles,Prime,19100.0,2019-10-15,1
+CH_00409,Mass Market,60+,F,Midwest,Detroit,Near-Prime,5000.0,2022-08-25,1
+CH_00410,Premium,46-60,M,Southeast,Charlotte,Super-Prime,49800.0,2016-10-08,1
+CH_00411,Affluent,46-60,F,West,San Francisco,Super-Prime,23800.0,2022-10-03,1
+CH_00412,Affluent,26-35,M,Northeast,Boston,Prime,19900.0,2021-09-10,1
+CH_00413,Mass Market,36-45,F,Southeast,Atlanta,Near-Prime,5200.0,2017-12-27,1
+CH_00414,Small Business,36-45,F,West,Los Angeles,Prime,18000.0,2022-04-23,0
+CH_00415,Mass Market,36-45,M,West,Los Angeles,Prime,5400.0,2021-11-27,1
+CH_00416,Mass Market,26-35,F,West,San Francisco,Prime,-6100.0,2023-02-08,1
+CH_00417,Mass Market,26-35,F,West,Seattle,Prime,6600.0,2017-09-01,1
+CH_00418,Student,26-35,M,Northeast,New York,Super-Prime,3000.0,2023-01-17,1
+CH_00419,Mass Market,18-25,F,West,San Francisco,Prime,6600.0,2022-01-22,1
+CH_00420,Small Business,46-60,F,Southeast,Miami,Prime,18500.0,2018-09-08,1
+CH_00421,Affluent,60+,F,Southwest,Phoenix,Prime,21700.0,2018-10-14,1
+CH_00422,Mass Market,18-25,M,Southeast,Atlanta,Prime,5800.0,2018-01-09,1
+CH_00423,Mass Market,26-35,M,West,Los Angeles,Prime,6800.0,2019-10-16,1
+CH_00424,Mass Market,36-45,F,Midwest,Detroit,Super-Prime,8400.0,2023-02-17,1
+CH_00425,Affluent,18-25,M,West,Seattle,Subprime,7900.0,2022-08-30,1
+CH_00426,Student,18-25,M,Northeast,New York,Near-Prime,1500.0,2017-02-28,1
+CH_00427,Mass Market,36-45,M,Northeast,New York,Near-Prime,4600.0,2017-01-16,1
+CH_00428,Small Business,36-45,M,Midwest,Detroit,Super-Prime,23700.0,2016-06-21,1
+CH_00429,Mass Market,26-35,M,Northeast,New York,Prime,6400.0,2020-11-18,1
+CH_00430,Student,18-25,M,Southwest,Phoenix,Prime,1700.0,2018-07-01,1
+CH_00431,Premium,46-60,F,Southeast,Atlanta,Prime,32800.0,2022-01-19,1
+CH_00432,Student,18-25,F,Midwest,Detroit,Prime,2400.0,2022-01-17,1
+CH_00433,Affluent,36-45,M,Northeast,New York,Super-Prime,24500.0,2017-07-28,1
+CH_00434,Small Business,46-60,F,Northeast,Philadelphia,Super-Prime,19200.0,2021-07-09,1
+CH_00435,Mass Market,36-45,M,Southwest,Houston,Super-Prime,9700.0,2022-01-29,1
+CH_00436,Mass Market,36-45,F,Southeast,Atlanta,Super-Prime,6900.0,2023-11-07,1
+CH_00437,Mass Market,26-35,M,Northeast,New York,Near-Prime,4200.0,2021-09-30,1
+CH_00438,Affluent,18-25,F,Northeast,New York,Near-Prime,12800.0,2018-11-10,1
+CH_00439,Student,18-25,M,Northeast,New York,Prime,2300.0,2023-12-14,1
+CH_00440,Affluent,18-25,F,Southwest,Phoenix,Prime,21600.0,2018-03-12,1
+CH_00441,Small Business,60+,F,Northeast,Boston,Near-Prime,9300.0,2022-05-28,1
+CH_00442,Mass Market,26-35,M,Southeast,Charlotte,Prime,7300.0,2019-01-03,1
+CH_00443,Student,26-35,M,Southwest,Dallas,Near-Prime,1600.0,2023-06-09,1
+CH_00444,Mass Market,26-35,M,Midwest,Minneapolis,Near-Prime,5300.0,2022-03-22,1
+CH_00445,Mass Market,26-35,M,Midwest,Detroit,Near-Prime,5300.0,2020-10-08,1
+CH_00446,Student,18-25,F,Southeast,Miami,Super-Prime,3000.0,2017-09-14,1
+CH_00447,Premium,36-45,M,West,Seattle,Prime,28500.0,2017-07-01,1
+CH_00448,Affluent,46-60,F,Southeast,Charlotte,Prime,17300.0,2023-07-16,1
+CH_00449,Mass Market,60+,M,Southeast,Charlotte,Super-Prime,9700.0,2022-05-17,1
+CH_00450,Affluent,46-60,F,West,Seattle,,24800.0,2020-01-28,1
+CH_00451,Mass Market,26-35,F,Southwest,Houston,Prime,6600.0,2022-12-23,1
+CH_00452,Small Business,46-60,M,Midwest,Minneapolis,Super-Prime,24600.0,2022-03-25,1
+CH_00453,Student,18-25,M,West,Seattle,Near-Prime,1700.0,2019-01-31,1
+CH_00454,Mass Market,60+,F,Northeast,Philadelphia,Prime,7100.0,2022-07-31,Y
+CH_00455,Mass Market,36-45,M,West,Los Angeles,Subprime,3600.0,2022-05-01,0
+CH_00456,Mass Market,26-35,M,Southwest,Dallas,Prime,5400.0,2019-10-22,1
+CH_00457,Premium,26-35,F,Southeast,Miami,Prime,36700.0,2016-02-26,1
+CH_00458,Mass Market,18-25,M,Southeast,Atlanta,Subprime,3700.0,2021-11-23,1
+CH_00459,Student,18-25,F,Northeast,New York,Prime,1700.0,2018-09-13,1
+CH_00460,Affluent,60+,F,West,Los Angeles,Prime,16600.0,2018-11-25,1
+CH_00461,Affluent,46-60,M,Northeast,Boston,Prime,21300.0,2021-09-04,1
+CH_00462,Mass Market,60+,F,Southeast,Miami,Subprime,3100.0,2022-06-13,1
+CH_00463,Premium,26-35,F,Southwest,Phoenix,Subprime,12900.0,2016-09-12,1
+CH_00464,Mass Market,36-45,M,Southwest,Phoenix,Prime,5800.0,2022-07-21,1
+CH_00465,Affluent,26-35,F,Northeast,Boston,Super-Prime,21900.0,2018-04-30,1
+CH_00466,Affluent,36-45,M,West,Los Angeles,Super-Prime,21900.0,2020-07-02,1
+CH_00467,Affluent,26-35,M,Midwest,Minneapolis,Near-Prime,15300.0,2022-11-28,1
+CH_00468,Premium,36-45,F,West,San Francisco,Prime,35400.0,2017-09-25,1
+CH_00469,Mass Market,36-45,M,Northeast,Philadelphia,Prime,7200.0,2017-10-03,1
+CH_00470,Affluent,26-35,F,Northeast,Philadelphia,Super-Prime,-18700.0,2023-09-19,1
+CH_00471,Mass Market,36-45,M,Southwest,Phoenix,Subprime,3000.0,2018-12-19,1
+CH_00472,Mass Market,36-45,F,Northeast,New York,Prime,6000.0,2023-07-13,1
+CH_00473,Mass Market,18-25,M,Midwest,Detroit,Prime,7500.0,03-Nov-2018,1
+CH_00474,Mass Market,60+,F,Northeast,Philadelphia,Near-Prime,5400.0,2020-12-05,1
+CH_00475,Mass Market,36-45,M,Southwest,Dallas,Subprime,3000.0,2020-01-22,1
+CH_00476,Mass Market,46-60,F,West,San Francisco,Subprime,3700.0,2023-10-29,1
+CH_00477,Mass Market,36-45,F,West,Los Angeles,Prime,5100.0,2020-05-17,1
+CH_00478,Affluent,46-60,F,West,Los Angeles,Prime,17400.0,2019-12-31,0
+CH_00479,Affluent,46-60,M,West,Seattle,Prime,21100.0,2019-09-16,1
+CH_00480,Mass Market,46-60,Other,Midwest,Detroit,Near-Prime,4200.0,2018-12-26,1
+CH_00481,Mass Market,36-45,F,Southeast,Charlotte,Super-Prime,9700.0,2019-07-02,0
+CH_00482,Mass Market,26-35,F,West,San Francisco,Prime,5700.0,2019-08-30,1
+CH_00483,Affluent,18-25,F,West,Los Angeles,Super-Prime,26900.0,2022-01-27,1
+CH_00484,Mass Market,36-45,F,West,San Francisco,Subprime,2700.0,2016-05-13,1
+CH_00485,Mass Market,18-25,M,Southwest,Dallas,Super-Prime,7100.0,2019-12-26,1
+CH_00486,Mass Market,26-35,M,Northeast,New York,Super-Prime,8000.0,2020-05-14,1
+CH_00487,Mass Market,18-25,M,West,Seattle,Super-Prime,9800.0,2021-12-28,1
+CH_00488,Mass Market,36-45,F,West,Los Angeles,Super-Prime,8500.0,2021-04-19,1
+CH_00489,Affluent,26-35,F,Southwest,Dallas,Prime,20000.0,2019-06-08,1
+CH_00490,Affluent,36-45,M,West,San Francisco,Prime,14800.0,2016-11-14,1
+CH_00491,Student,26-35,F,Midwest,Detroit,Prime,1700.0,2018-12-16,1
+CH_00492,Affluent,46-60,M,West,Seattle,Prime,15300.0,2018-01-12,1
+CH_00493,Affluent,26-35,F,Northeast,Philadelphia,Super-Prime,27100.0,2017-08-15,1
+CH_00494,Mass Market,36-45,F,West,San Francisco,Near-Prime,4000.0,2021-09-26,1
+CH_00495,Student,18-25,M,Northeast,Philadelphia,Prime,2000.0,2019-10-20,1
+CH_00496,Affluent,36-45,F,Southeast,Miami,Super-Prime,24900.0,2022-04-24,1
+CH_00497,Mass Market,36-45,M,Northeast,Philadelphia,Near-Prime,4700.0,2017-02-06,1
+CH_00498,Affluent,26-35,F,Midwest,Chicago,Near-Prime,12600.0,2023-11-03,1
+CH_00499,Mass Market,60+,F,Northeast,Boston,Near-Prime,3500.0,2019-10-07,1
+CH_00500,Affluent,18-25,F,West,Seattle,Prime,18400.0,2018-01-05,1
+CH_00501,Student,26-35,F,Midwest,Chicago,Super-Prime,3000.0,2018-11-20,1
+CH_00502,Small Business,36-45,M,West,Seattle,Subprime,7000.0,2022-09-10,1
+CH_00503,Premium,36-45,F,Southeast,Atlanta,Prime,36000.0,2021-08-24,0
+CH_00504,Affluent,46-60,M,Northeast,Philadelphia,Prime,14800.0,2017-05-14,1
+CH_00505,Affluent,18-25,M,Southwest,Phoenix,Prime,22200.0,2023-11-16,1
+CH_00506,Student,18-25,F,Southwest,Phoenix,Prime,2500.0,2017-01-15,1
+CH_00507,Mass Market,36-45,F,Midwest,Minneapolis,Super-Prime,6400.0,2018-03-10,1
+CH_00508,Small Business,18-25,F,West,San Francisco,Near-Prime,11300.0,2021-10-19,yes
+CH_00509,Affluent,18-25,M,West,Los Angeles,Near-Prime,12600.0,2020-03-18,1
+CH_00510,Mass Market,46-60,M,Midwest,Minneapolis,Prime,7500.0,2019-07-19,1
+CH_00511,Mass Market,26-35,F,West,San Francisco,Prime,6600.0,2023-05-14,1
+CH_00512,Small Business,46-60,M,Southwest,Dallas,Prime,17300.0,2022-04-25,1
+CH_00513,Mass Market,46-60,F,Southwest,Dallas,Subprime,2700.0,2023-08-27,1
+CH_00514,Mass Market,46-60,F,Southeast,Charlotte,Near-Prime,3700.0,2018-03-31,1
+CH_00515,Mass Market,26-35,F,Northeast,New York,Super-Prime,8900.0,2022-10-07,1
+CH_00516,Mass Market,46-60,Other,Southeast,Miami,Subprime,3300.0,2017-09-11,1
+CH_00517,Mass Market,60+,F,Southwest,Houston,Prime,7400.0,2022-05-30,1
+CH_00518,Student,18-25,F,Southwest,Houston,Prime,2400.0,2020-05-13,1
+CH_00519,Mass Market,26-35,F,Southeast,Charlotte,Subprime,3300.0,2020-10-02,1
+CH_00520,Small Business,26-35,M,Southwest,Phoenix,Near-Prime,11700.0,30-Nov-2016,1
+CH_00521,Small Business,26-35,F,Northeast,Boston,Prime,19500.0,2022-12-29,1
+CH_00522,Mass Market,46-60,F,Southeast,Charlotte,Prime,7300.0,2018-03-20,1
+CH_00523,Mass Market,36-45,F,West,San Francisco,Near-Prime,5300.0,2020-10-03,1
+CH_00524,Affluent,36-45,M,Southeast,Charlotte,Prime,23000.0,2017-04-27,1
+CH_00525,Mass Market,26-35,F,Southeast,Atlanta,Near-Prime,4300.0,2023-05-13,1
+CH_00526,Mass Market,26-35,M,Midwest,Chicago,Subprime,3400.0,2018-07-18,1
+CH_00527,Premium,36-45,F,Southeast,Atlanta,Subprime,17100.0,2022-01-24,1
+CH_00528,Premium,46-60,F,Southwest,Dallas,Near-Prime,19700.0,2022-02-01,1
+CH_00529,Student,18-25,M,West,Seattle,Prime,2200.0,2020-05-17,1
+CH_00530,Mass Market,26-35,M,Midwest,Chicago,Super-Prime,7900.0,2016-12-16,1
+CH_00531,Affluent,46-60,F,Midwest,Minneapolis,Subprime,8800.0,24-Mar-2018,1
+CH_00532,Student,18-25,M,Southeast,Miami,Prime,1800.0,2020-11-12,0
+CH_00533,Mass Market,26-35,M,Midwest,Chicago,Prime,7200.0,2020-04-05,1
+CH_00534,Affluent,26-35,F,Southeast,Miami,Prime,20500.0,2020-08-25,1
+CH_00535,Mass Market,60+,M,Northeast,New York,Prime,6600.0,2017-12-25,1
+CH_00536,Mass Market,46-60,M,West,San Francisco,Subprime,2600.0,2020-04-12,1
+CH_00537,Affluent,36-45,F,Southeast,Miami,Prime,19300.0,2016-09-04,1
+CH_00538,Mass Market,18-25,M,Midwest,Minneapolis,Near-Prime,3700.0,2019-11-07,1
+CH_00539,Mass Market,26-35,F,Northeast,Boston,Super-Prime,7600.0,2016-09-22,1
+CH_00540,Small Business,36-45,F,West,San Francisco,Near-Prime,10800.0,2021-04-12,1
+CH_00541,Premium,36-45,M,Northeast,Philadelphia,Prime,38600.0,2020-07-04,1
+CH_00542,Affluent,60+,M,Southeast,Charlotte,Prime,18200.0,2022-10-10,1
+CH_00543,Small Business,46-60,M,West,San Francisco,Prime,17200.0,2019-09-04,1
+CH_00544,Premium,36-45,M,Midwest,Minneapolis,Near-Prime,26700.0,2017-04-15,1
+CH_00545,Mass Market,46-60,M,West,Seattle,Prime,6300.0,2017-11-14,1
+CH_00546,Mass Market,60+,F,Northeast,Boston,Prime,7600.0,2022-06-23,1
+CH_00547,Mass Market,36-45,Other,Southwest,Dallas,Prime,5400.0,2023-08-15,1
+CH_00548,Mass Market,36-45,M,West,Los Angeles,Near-Prime,4200.0,2016-06-27,1
+CH_00549,Student,26-35,M,Midwest,Detroit,Near-Prime,1200.0,2021-05-18,1
+CH_00550,Mass Market,26-35,F,Southwest,Dallas,Near-Prime,4600.0,2019-11-01,1
+CH_00551,Mass Market,46-60,F,Southeast,Atlanta,Prime,7800.0,2018-01-19,1
+CH_00552,Mass Market,18-25,F,Southwest,Dallas,Prime,6900.0,2020-01-25,1
+CH_00553,Mass Market,36-45,F,West,San Francisco,Prime,6800.0,2023-06-11,0
+CH_00554,Small Business,46-60,F,Southwest,Phoenix,Prime,14900.0,2017-07-27,1
+CH_00555,Mass Market,36-45,M,West,San Francisco,Prime,7700.0,2022-08-28,yes
+CH_00556,Mass Market,36-45,M,Midwest,Detroit,Prime,6400.0,2016-09-17,1
+CH_00557,Mass Market,36-45,F,Midwest,Detroit,Prime,5800.0,2021-09-24,1
+CH_00558,Affluent,26-35,F,Southeast,Atlanta,Prime,22900.0,2016-08-05,1
+CH_00559,Affluent,26-35,M,Southwest,Phoenix,Near-Prime,12700.0,2016-06-25,1
+CH_00560,affluent,26-35,F,West,Seattle,Super-Prime,22400.0,2016-04-18,1
+CH_00561,Mass Market,36-45,M,Southwest,Houston,Super-Prime,6500.0,2022-05-26,Y
+CH_00562,Mass Market,36-45,F,Northeast,Philadelphia,Prime,5600.0,2020-07-24,1
+CH_00563,Small Business,26-35,F,Midwest,Chicago,Super-Prime,23600.0,2021-06-28,1
+CH_00564,Affluent,46-60,F,Southwest,Phoenix,Super-Prime,23600.0,2017-03-27,1
+CH_00565,Affluent,26-35,M,West,Seattle,Prime,-22600.0,2023-04-30,1
+CH_00566,Affluent,36-45,F,Northeast,Boston,Prime,15400.0,2022-06-07,1
+CH_00567,Student,18-25,M,Northeast,Philadelphia,Prime,2200.0,2019-11-20,1
+CH_00568,Mass Market,26-35,F,Southeast,Charlotte,Near-Prime,4900.0,2023-02-24,1
+CH_00569,Mass Market,46-60,F,Northeast,Boston,Subprime,3300.0,2017-02-19,1
+CH_00570,Affluent,36-45,M,West,San Francisco,Prime,19100.0,2018-04-29,1
+CH_00571,Mass Market,18-25,F,Southeast,Atlanta,Super-Prime,8500.0,2016-05-20,1
+CH_00572,Small Business,60+,F,Midwest,Chicago,Near-Prime,12400.0,2017-04-22,1
+CH_00573,Affluent,46-60,M,Northeast,New York,Super-Prime,27600.0,2022-09-10,1
+CH_00574,Student,18-25,M,Midwest,Minneapolis,Prime,2000.0,2019-04-04,1
+CH_00575,Small Business,46-60,F,West,San Francisco,Prime,16200.0,2021-02-17,1
+CH_00576,Affluent,60+,F,Midwest,Minneapolis,Near-Prime,13900.0,2023-01-04,1
+CH_00577,Small Business,26-35,Other,Northeast,New York,Prime,15200.0,2022-01-28,1
+CH_00578,Affluent,36-45,M,Southeast,Miami,Near-Prime,11300.0,2019-03-07,1
+CH_00579,Small Business,36-45,M,West,Los Angeles,Near-Prime,13800.0,2018-10-08,1
+CH_00580,Mass Market,26-35,M,West,San Francisco,Subprime,2700.0,2016-11-10,0
+CH_00581,Affluent,26-35,M,Northeast,New York,Near-Prime,11600.0,2022-08-07,1
+CH_00582,Affluent,18-25,F,Midwest,Chicago,Near-Prime,13800.0,2023-10-31,1
+CH_00583,Mass Market,36-45,F,Northeast,New York,Prime,5300.0,2019-12-23,1
+CH_00584,Mass Market,46-60,M,Midwest,Minneapolis,Prime,5200.0,2019-12-22,1
+CH_00585,Small Business,46-60,M,Northeast,Boston,Near-Prime,9300.0,2022-09-30,1
+CH_00586,Affluent,26-35,M,West,Seattle,Super-Prime,19800.0,2018-09-21,1
+CH_00587,Mass Market,26-35,M,West,Seattle,Prime,6300.0,2019-03-27,1
+CH_00588,Mass Market,36-45,F,Northeast,Boston,Super-Prime,9400.0,2023-02-08,1
+CH_00589,Mass Market,36-45,M,Midwest,Minneapolis,Prime,6000.0,2019-01-07,1
+CH_00590,Mass Market,60+,M,Northeast,New York,Subprime,3000.0,2023-05-18,1
+CH_00591,Premium,60+,F,Southeast,Miami,Super-Prime,43400.0,2017-04-13,1
+CH_00592,Mass Market,60+,M,Northeast,Boston,Super-Prime,7500.0,2019-12-14,1
+CH_00593,Mass Market,46-60,M,Southeast,Miami,Prime,6300.0,2019-11-23,True
+CH_00594,Affluent,60+,F,West,Seattle,Prime,17900.0,2018-06-10,1
+CH_00595,Mass Market,36-45,M,Northeast,Philadelphia,Prime,6000.0,2023-08-29,1
+CH_00596,mass market,18-25,M,West,Los Angeles,Prime,6200.0,2019-11-03,1
+CH_00597,Student,18-25,M,Northeast,New York,Prime,1700.0,2022-12-28,1
+CH_00598,Affluent,26-35,F,Midwest,Detroit,Prime,22100.0,2017-09-29,1
+CH_00599,Premium,36-45,M,Midwest,Minneapolis,Near-Prime,27800.0,2018-10-10,1
+CH_00600,Affluent,26-35,F,West,Seattle,Subprime,10500.0,2019-10-21,1
+CH_00601,Mass Market,60+,M,Northeast,Philadelphia,Near-Prime,3500.0,2020-06-26,1
+CH_00602,Student,18-25,F,Northeast,New York,Near-Prime,1600.0,2017-10-28,1
+CH_00603,Small Business,60+,M,Southwest,Dallas,Prime,17000.0,2018-06-28,1
+CH_00604,Student,18-25,M,Southwest,Houston,Super-Prime,2200.0,2020-12-12,1
+CH_00605,Premium,46-60,M,Southwest,Houston,Near-Prime,27300.0,2018-03-20,1
+CH_00606,Student,18-25,M,Northeast,Boston,Near-Prime,1700.0,2022-01-16,1
+CH_00607,Small Business,26-35,F,Southeast,Charlotte,Near-Prime,9700.0,2019-10-18,1
+CH_00608,Mass Market,36-45,M,West,Los Angeles,Prime,7800.0,2023-09-17,1
+CH_00609,Student,18-25,F,Midwest,Detroit,Prime,1800.0,2017-11-21,1
+CH_00610,Mass Market,60+,M,Midwest,Minneapolis,Prime,6400.0,2022-09-13,1
+CH_00611,Affluent,26-35,F,Southeast,Miami,Super-Prime,20200.0,2019-11-24,1
+CH_00612,Affluent,26-35,M,Southeast,Miami,Super-Prime,20100.0,2016-09-07,1
+CH_00613,Premium,46-60,F,West,San Francisco,Super-Prime,50200.0,2021-08-10,1
+CH_00614,Premium,46-60,M,Southwest,Houston,Super-Prime,42900.0,2017-09-06,1
+CH_00615,Mass Market,36-45,M,Northeast,Boston,Prime,5800.0,2017-02-06,1
+CH_00616,Student,18-25,F,West,San Francisco,Prime,2400.0,2020-03-24,1
+CH_00617,Student,18-25,F,Midwest,Chicago,Prime,2500.0,2022-04-01,1
+CH_00618,Mass Market,36-45,M,Southeast,Charlotte,Super-Prime,9700.0,2018-01-18,1
+CH_00619,Mass Market,26-35,M,Southeast,Atlanta,Near-Prime,5400.0,2020-12-14,1
+CH_00620,Mass Market,26-35,F,Southwest,Dallas,Near-Prime,5300.0,2016-02-11,1
+CH_00621,Student,18-25,F,Southeast,Atlanta,Subprime,1100.0,2017-06-20,1
+CH_00622,Affluent,26-35,F,Midwest,Chicago,Prime,17600.0,2022-01-01,1
+CH_00623,Premium,36-45,M,Southwest,Houston,Prime,39200.0,2016-02-07,1
+CH_00624,Mass Market,36-45,M,Northeast,Boston,Subprime,2600.0,2018-11-05,1
+CH_00625,Premium,26-35,F,West,Los Angeles,Prime,28200.0,2020-01-15,1
+CH_00626,Mass Market,26-35,M,Southeast,Miami,Prime,6300.0,2016-07-11,1
+CH_00627,Student,18-25,M,Southeast,Miami,Super-Prime,2400.0,2023-10-13,1
+CH_00628,mass market,18-25,M,Southwest,Phoenix,Subprime,3300.0,2020-01-18,1
+CH_00629,Affluent,36-45,F,Midwest,Chicago,Subprime,10600.0,2018-09-10,0
+CH_00630,Student,26-35,F,Midwest,Minneapolis,Prime,2100.0,2023-10-09,1
+CH_00631,Premium,36-45,F,Southwest,Dallas,Prime,33800.0,2020-06-10,1
+CH_00632,Small Business,60+,F,West,Seattle,Super-Prime,20100.0,2021-05-25,1
+CH_00633,Mass Market,18-25,F,West,Los Angeles,Prime,7100.0,2016-09-19,1
+CH_00634,Mass Market,18-25,F,West,Los Angeles,Super-Prime,6700.0,2017-04-06,1
+CH_00635,Mass Market,46-60,F,Southeast,Atlanta,Near-Prime,3600.0,2016-05-11,1
+CH_00636,Mass Market,46-60,M,Southeast,Miami,Prime,6900.0,2020-02-03,1
+CH_00637,Affluent,46-60,F,Midwest,Detroit,Super-Prime,24100.0,2022-08-26,1
+CH_00638,Student,18-25,M,Northeast,Philadelphia,Subprime,1000.0,2023-03-04,0
+CH_00639,Student,18-25,F,Southwest,Dallas,Super-Prime,2500.0,2020-07-26,1
+CH_00640,Small Business,26-35,M,Southeast,Miami,Subprime,6300.0,2016-06-06,1
+CH_00641,Student,18-25,F,Southeast,Charlotte,Prime,2300.0,2020-12-24,1
+CH_00642,Student,18-25,M,Southeast,Charlotte,Near-Prime,1400.0,2021-01-27,1
+CH_00643,Mass Market,60+,M,Southeast,Charlotte,Prime,6300.0,2020-09-30,1
+CH_00644,Mass Market,18-25,F,Southeast,Miami,Super-Prime,9600.0,2021-09-26,1
+CH_00645,Affluent,46-60,M,Midwest,Minneapolis,Subprime,10000.0,2020-06-06,1
+CH_00646,Small Business,36-45,F,Midwest,Chicago,Near-Prime,10100.0,2021-08-07,1
+CH_00647,Mass Market,46-60,M,Southeast,Charlotte,Near-Prime,4800.0,2019-11-13,1
+CH_00648,Affluent,46-60,F,Northeast,Boston,Near-Prime,11000.0,2017-03-12,1
+CH_00649,Affluent,46-60,F,West,Los Angeles,Prime,16300.0,2016-08-20,1
+CH_00650,Mass Market,26-35,F,Northeast,New York,Super-Prime,8900.0,2023-03-20,1
+CH_00651,Mass Market,18-25,M,Midwest,Detroit,Subprime,2600.0,2019-07-05,1
+CH_00652,Small Business,36-45,F,Midwest,Chicago,Prime,14900.0,2018-07-25,1
+CH_00653,Affluent,26-35,M,Midwest,Minneapolis,Prime,22200.0,2018-05-01,1
+CH_00654,Mass Market,18-25,F,West,San Francisco,Near-Prime,5000.0,2016-05-30,1
+CH_00655,Small Business,26-35,F,Southwest,Houston,Near-Prime,13600.0,2023-07-08,1
+CH_00656,Mass Market,26-35,F,West,San Francisco,Prime,7600.0,2016-08-29,1
+CH_00657,Small Business,18-25,M,West,Los Angeles,Prime,15100.0,2017-09-28,1
+CH_00658,Mass Market,18-25,M,Northeast,Boston,Super-Prime,8600.0,2019-08-22,1
+CH_00659,Affluent,60+,F,Southeast,Atlanta,Prime,17900.0,2018-11-06,0
+CH_00660,Mass Market,26-35,M,Southeast,Charlotte,Prime,7000.0,2016-04-26,1
+CH_00661,Mass Market,60+,F,Southeast,Charlotte,Super-Prime,7600.0,2018-08-14,1
+CH_00662,Small Business,60+,F,Midwest,Detroit,Super-Prime,16300.0,2022-03-14,1
+CH_00663,Mass Market,26-35,M,Northeast,New York,Super-Prime,6700.0,2017-12-28,0
+CH_00664,Mass Market,46-60,F,Northeast,Philadelphia,Near-Prime,5000.0,2022-11-20,1
+CH_00665,Mass Market,36-45,F,Southeast,Charlotte,Super-Prime,6700.0,2018-11-12,1
+CH_00666,Student,18-25,M,Southwest,Houston,Super-Prime,2800.0,2016-02-08,1
+CH_00667,Student,18-25,F,Southwest,Houston,Super-Prime,3100.0,2016-11-12,1
+CH_00668,Premium,26-35,M,West,San Francisco,Prime,36500.0,2022-06-11,1
+CH_00669,Mass Market,18-25,M,Northeast,Boston,Super-Prime,-7900.0,2019-03-24,1
+CH_00670,Mass Market,36-45,M,Southeast,Atlanta,Prime,5700.0,2023-10-21,1
+CH_00671,Mass Market,60+,M,West,Los Angeles,Prime,7700.0,2022-04-10,1
+CH_00672,Affluent,36-45,M,Southwest,Phoenix,Prime,19400.0,2016-03-29,1
+CH_00673,Premium,46-60,F,Midwest,Detroit,Prime,31600.0,2018-06-26,1
+CH_00674,Student,36-45,M,Midwest,Detroit,Prime,2500.0,2021-10-07,1
+CH_00675,Affluent,36-45,M,Northeast,Philadelphia,Near-Prime,11500.0,2016-07-02,1
+CH_00676,Mass Market,18-25,M,West,Seattle,Near-Prime,4400.0,2023-12-12,1
+CH_00677,Small Business,46-60,F,Southwest,Dallas,Prime,13700.0,2017-04-28,1
+CH_00678,Affluent,26-35,M,Midwest,Chicago,Prime,15800.0,2022-05-04,1
+CH_00679,Mass Market,18-25,M,Midwest,Chicago,Prime,6200.0,2022-09-07,1
+CH_00680,Mass Market,36-45,F,Southeast,Charlotte,Super-Prime,8900.0,2020-01-08,1
+CH_00681,Mass Market,60+,M,Southeast,Miami,Super-Prime,7600.0,2022-05-23,1
+CH_00682,mass market,26-35,F,Southwest,Phoenix,Prime,7000.0,2023-01-14,1
+CH_00683,Mass Market,36-45,F,Midwest,Detroit,Near-Prime,5100.0,2021-11-03,1
+CH_00684,Mass Market,26-35,M,Northeast,Philadelphia,Prime,7600.0,2021-08-18,1
+CH_00685,Affluent,18-25,F,Southeast,Charlotte,Super-Prime,19000.0,2019-02-02,1
+CH_00686,Mass Market,18-25,F,West,San Francisco,Prime,7300.0,2018-04-29,1
+CH_00687,Mass Market,46-60,F,Southeast,Charlotte,Super-Prime,6900.0,2022-11-25,1
+CH_00688,Premium,46-60,F,Southeast,Charlotte,Super-Prime,45200.0,2017-10-13,yes
+CH_00689,Student,18-25,M,Southwest,Dallas,Prime,2000.0,2019-04-19,1
+CH_00690,Affluent,26-35,M,West,Los Angeles,Prime,20600.0,2020-01-28,1
+CH_00691,Mass Market,26-35,M,Southwest,Phoenix,Prime,5700.0,2019-02-09,1
+CH_00692,Small Business,18-25,F,West,Seattle,Prime,17600.0,2018-12-19,1
+CH_00693,Mass Market,36-45,M,Northeast,Boston,Near-Prime,3800.0,2020-10-06,1
+CH_00694,Mass Market,46-60,M,West,Los Angeles,Near-Prime,3900.0,2018-08-15,1
+CH_00695,Small Business,36-45,M,West,San Francisco,Near-Prime,12100.0,2023-11-12,1
+CH_00696,Affluent,26-35,F,Midwest,Detroit,Prime,17500.0,2017-05-31,1
+CH_00697,Student,18-25,F,Southwest,Houston,Near-Prime,1600.0,2019-02-04,1
+CH_00698,Affluent,18-25,M,Northeast,Boston,Prime,20400.0,2022-09-21,1
+CH_00699,Affluent,26-35,M,Midwest,Chicago,Prime,19900.0,2019-10-13,1
+CH_00700,Mass Market,60+,F,Northeast,Philadelphia,Prime,7100.0,2021-08-10,1
+CH_00701,Mass Market,46-60,M,Northeast,Boston,Super-Prime,9200.0,2021-02-22,1
+CH_00702,Mass Market,60+,F,West,San Francisco,Prime,7700.0,2018-08-20,1
+CH_00703,Mass Market,60+,F,Southeast,Miami,Subprime,2500.0,2021-12-01,1
+CH_00704,Small Business,36-45,M,Midwest,Detroit,Super-Prime,21500.0,2017-11-21,1
+CH_00705,Mass Market,60+,M,Southeast,Atlanta,Super-Prime,9100.0,2021-12-18,1
+CH_00706,Affluent,26-35,F,Southeast,Miami,Prime,16500.0,2017-01-07,1
+CH_00707,Student,18-25,M,Southeast,Charlotte,Prime,1900.0,2021-07-09,1
+CH_00708,Student,18-25,M,Southeast,Charlotte,Near-Prime,1300.0,2016-11-22,1
+CH_00709,Mass Market,18-25,F,Southwest,Dallas,Prime,6700.0,2022-11-28,1
+CH_00710,Mass Market,18-25,M,West,Los Angeles,Near-Prime,4200.0,2020-12-22,1
+CH_00711,Premium,36-45,M,Southeast,Miami,Prime,35400.0,2016-04-27,1
+CH_00712,Affluent,46-60,M,West,Seattle,Near-Prime,13800.0,2016-11-12,1
+CH_00713,Student,26-35,Other,Southwest,Phoenix,Prime,2300.0,2017-06-28,1
+CH_00714,Small Business,36-45,M,Midwest,Detroit,Near-Prime,10200.0,2023-08-21,1
+CH_00715,Student,18-25,F,Northeast,New York,Near-Prime,1600.0,2020-09-08,1
+CH_00716,Mass Market,46-60,F,Northeast,Boston,Subprime,3300.0,2018-03-21,1
+CH_00717,Affluent,26-35,M,West,San Francisco,Prime,15800.0,2018-03-15,1
+CH_00718,Mass Market,18-25,Other,Midwest,Minneapolis,Near-Prime,3900.0,2016-03-15,1
+CH_00719,Affluent,26-35,F,Southeast,Charlotte,Prime,17200.0,2017-08-13,yes
+CH_00720,Premium,36-45,F,West,Seattle,Near-Prime,27400.0,2022-10-20,1
+CH_00721,Affluent,26-35,M,Southeast,Miami,,22000.0,2020-10-05,1
+CH_00722,Mass Market,46-60,F,Southwest,Phoenix,Near-Prime,3600.0,2018-12-03,1
+CH_00723,Mass Market,46-60,F,Southeast,Miami,Super-Prime,6900.0,2016-03-02,1
+CH_00724,Premium,46-60,M,West,Los Angeles,Near-Prime,18200.0,2018-09-23,1
+CH_00725,Mass Market,18-25,M,Southeast,Charlotte,Subprime,3000.0,2019-01-17,1
+CH_00726,Mass Market,46-60,M,Northeast,New York,Near-Prime,5100.0,2016-12-10,1
+CH_00727,Mass Market,36-45,M,Southwest,Phoenix,Subprime,3000.0,2020-10-29,1
+CH_00728,Mass Market,26-35,F,Northeast,Philadelphia,Prime,7400.0,2021-04-02,1
+CH_00729,Mass Market,36-45,M,West,Los Angeles,Near-Prime,3600.0,2023-12-09,1
+CH_00730,Affluent,36-45,F,Southwest,Dallas,Super-Prime,23500.0,2018-11-08,True
+CH_00731,Mass Market,36-45,F,Northeast,Philadelphia,Prime,7300.0,2018-03-12,1
+CH_00732,Mass Market,18-25,M,Northeast,New York,Near-Prime,4900.0,2022-07-18,1
+CH_00733,Mass Market,36-45,M,West,Seattle,Prime,7500.0,2018-10-14,1
+CH_00734,Mass Market,18-25,M,Midwest,Minneapolis,Near-Prime,4100.0,2021-01-05,1
+CH_00735,Mass Market,26-35,F,West,Los Angeles,Near-Prime,4500.0,2021-11-12,1
+CH_00736,Affluent,18-25,M,Northeast,Boston,Near-Prime,14100.0,2022-12-31,1
+CH_00737,Mass Market,60+,M,West,San Francisco,Subprime,2600.0,2018-07-14,1
+CH_00738,Mass Market,26-35,M,Midwest,Detroit,Near-Prime,5100.0,2020-12-13,1
+CH_00739,Mass Market,26-35,M,Southwest,Dallas,Super-Prime,7500.0,2017-01-15,1
+CH_00740,Mass Market,26-35,F,Southeast,Charlotte,Prime,5300.0,2022-03-13,1
+CH_00741,Mass Market,46-60,M,Northeast,Boston,Super-Prime,9100.0,2016-05-10,1
+CH_00742,Mass Market,36-45,M,West,San Francisco,Near-Prime,4900.0,2021-07-16,1
+CH_00743,Small Business,60+,M,West,Seattle,Super-Prime,24300.0,2017-08-30,1
+CH_00744,Mass Market,26-35,M,Southeast,Atlanta,Prime,7600.0,2019-09-05,1
+CH_00745,Affluent,18-25,M,West,Los Angeles,Near-Prime,11800.0,2016-08-09,1
+CH_00746,Affluent,36-45,F,Northeast,New York,Super-Prime,25300.0,2021-06-23,1
+CH_00747,Mass Market,26-35,F,Northeast,New York,Subprime,3800.0,2019-11-01,1
+CH_00748,Mass Market,46-60,M,Northeast,New York,Prime,5800.0,2021-04-11,1
+CH_00749,Student,26-35,M,Southeast,Atlanta,Super-Prime,2600.0,2018-10-06,1
+CH_00750,Small Business,36-45,M,Northeast,Philadelphia,Prime,19500.0,2016-01-20,1
+CH_00751,Mass Market,60+,F,Southeast,Charlotte,Prime,5400.0,2020-08-14,1
+CH_00752,Mass Market,36-45,F,Northeast,Philadelphia,Prime,7700.0,2021-07-22,1
+CH_00753,Mass Market,26-35,M,Southwest,Phoenix,Subprime,3100.0,2021-04-15,1
+CH_00754,Mass Market,36-45,M,West,Los Angeles,Super-Prime,9600.0,2018-01-31,1
+CH_00755,Affluent,18-25,F,Southwest,Houston,Near-Prime,13800.0,2021-09-12,1
+CH_00756,Mass Market,46-60,M,Northeast,New York,Near-Prime,4800.0,2020-04-22,1
+CH_00757,Mass Market,18-25,F,Southwest,Phoenix,Near-Prime,5100.0,2017-09-02,1
+CH_00758,Premium,36-45,M,Southeast,Miami,Super-Prime,33700.0,2016-11-19,1
+CH_00759,Mass Market,36-45,F,Southwest,Houston,Prime,6800.0,2018-08-03,1
+CH_00760,Mass Market,18-25,F,Midwest,Chicago,Prime,7700.0,2016-03-07,1
+CH_00761,Student,18-25,F,Southeast,Miami,Super-Prime,3200.0,2021-09-11,1
+CH_00762,Mass Market,46-60,M,Northeast,Philadelphia,Subprime,3700.0,2016-02-13,1
+CH_00763,Mass Market,18-25,M,West,Los Angeles,Super-Prime,8700.0,2016-05-20,1
+CH_00764,Mass Market,36-45,M,West,Los Angeles,Subprime,-3300.0,2017-04-04,1
+CH_00765,Small Business,26-35,F,Southwest,Phoenix,Prime,16900.0,2018-08-05,1
+CH_00766,Mass Market,26-35,F,West,San Francisco,Subprime,3200.0,2016-02-27,1
+CH_00767,Mass Market,26-35,F,West,Seattle,Super-Prime,8600.0,2021-01-03,1
+CH_00768,Mass Market,46-60,M,Northeast,Philadelphia,Super-Prime,6500.0,2017-01-19,1
+CH_00769,Mass Market,60+,F,Southwest,Houston,Prime,5300.0,22-May-2022,Y
+CH_00770,Affluent,26-35,M,Southeast,Charlotte,Near-Prime,13800.0,2020-06-12,1
+CH_00771,Mass Market,60+,M,Midwest,Chicago,Near-Prime,4100.0,2016-08-30,1
+CH_00772,Affluent,36-45,M,Northeast,New York,,17200.0,2019-03-08,0
+CH_00773,Affluent,36-45,F,West,San Francisco,Near-Prime,11400.0,2017-02-11,1
+CH_00774,Small Business,46-60,M,Southwest,Houston,Subprime,8900.0,2023-10-20,1
+CH_00775,Mass Market,46-60,F,Southeast,Charlotte,Prime,7800.0,2020-09-17,1
+CH_00776,Small Business,46-60,F,Southeast,Miami,Prime,17400.0,2022-06-07,1
+CH_00777,Affluent,36-45,M,Southeast,Charlotte,Super-Prime,28400.0,2018-12-23,1
+CH_00778,Mass Market,36-45,M,Southwest,Dallas,Prime,7600.0,2017-03-02,1
+CH_00779,Student,18-25,M,West,Seattle,Near-Prime,1300.0,2017-11-13,1
+CH_00780,Small Business,18-25,F,Southeast,Atlanta,Prime,14000.0,2019-04-25,1
+CH_00781,Mass Market,36-45,Other,Midwest,Detroit,Near-Prime,3900.0,2022-02-16,1
+CH_00782,Small Business,18-25,Other,Midwest,Minneapolis,Prime,13600.0,2019-06-05,1
+CH_00783,Mass Market,26-35,F,Southeast,Charlotte,,8500.0,2023-05-21,1
+CH_00784,Affluent,18-25,M,Midwest,Minneapolis,Near-Prime,11900.0,2018-11-17,1
+CH_00785,Premium,26-35,F,Northeast,Boston,Near-Prime,27100.0,2017-11-08,1
+CH_00786,Mass Market,36-45,M,Northeast,Boston,Super-Prime,8600.0,2019-12-10,yes
+CH_00787,Student,18-25,M,Southeast,Miami,Prime,2000.0,2016-11-18,1
+CH_00788,Mass Market,26-35,M,West,Los Angeles,Prime,7900.0,2021-04-29,1
+CH_00789,Student,18-25,M,Southeast,Charlotte,Prime,2500.0,2016-10-20,1
+CH_00790,Affluent,36-45,F,Southeast,Miami,Prime,21200.0,2021-02-04,1
+CH_00791,Mass Market,26-35,M,Southwest,Houston,Subprime,3500.0,2019-01-16,1
+CH_00792,Mass Market,46-60,M,West,Los Angeles,Super-Prime,9900.0,2018-11-03,1
+CH_00793,Mass Market,36-45,F,Midwest,Chicago,Super-Prime,8500.0,2020-11-09,1
+CH_00794,Mass Market,36-45,F,Northeast,New York,Subprime,3600.0,2021-08-10,1
+CH_00795,Mass Market,36-45,M,Southwest,Houston,Near-Prime,3600.0,2023-05-22,0
+CH_00796,Mass Market,60+,M,Southeast,Miami,Prime,6600.0,2018-04-20,1
+CH_00797,Mass Market,46-60,M,Southwest,Houston,Prime,6500.0,2022-06-16,1
+CH_00798,Mass Market,36-45,M,Southeast,Charlotte,Prime,5200.0,2022-08-24,1
+CH_00799,Student,18-25,M,Northeast,Philadelphia,Prime,1700.0,2023-12-02,1
+CH_00800,Student,18-25,F,Southeast,Charlotte,Prime,1700.0,2023-09-02,yes
+CH_00801,Student,26-35,F,Southwest,Houston,Prime,1900.0,2022-04-15,1
+CH_00802,Mass Market,26-35,M,Southeast,Charlotte,Near-Prime,3600.0,2018-05-06,1
+CH_00803,Small Business,26-35,M,Northeast,Philadelphia,,7600.0,2021-07-10,1
+CH_00804,Affluent,60+,M,Midwest,Chicago,Prime,21400.0,2022-03-29,1
+CH_00805,Mass Market,46-60,M,Southwest,Houston,Super-Prime,8600.0,2018-04-26,1
+CH_00806,Mass Market,18-25,M,Northeast,Boston,Prime,7000.0,2022-06-21,1
+CH_00807,Affluent,18-25,M,Southwest,Phoenix,Prime,15000.0,2021-08-01,1
+CH_00808,Mass Market,18-25,M,Southwest,Houston,Super-Prime,-9400.0,2019-11-26,1
+CH_00809,Affluent,36-45,F,Southeast,Atlanta,Prime,15900.0,2022-11-08,1
+CH_00810,Premium,26-35,M,West,San Francisco,Prime,30100.0,2016-09-11,1
+CH_00811,Mass Market,60+,M,West,San Francisco,Subprime,3100.0,2021-06-09,1
+CH_00812,Mass Market,60+,F,Southeast,Atlanta,Prime,7700.0,2022-04-02,1
+CH_00813,Premium,36-45,M,Northeast,New York,Prime,40200.0,2016-04-27,1
+CH_00814,Affluent,36-45,M,Southeast,Charlotte,Super-Prime,26700.0,2019-03-29,1
+CH_00815,Mass Market,26-35,M,Northeast,Boston,Near-Prime,5000.0,2020-02-10,1
+CH_00816,Small Business,18-25,M,Midwest,Minneapolis,Prime,16700.0,2017-08-27,1
+CH_00817,Small Business,46-60,F,West,Seattle,Near-Prime,12300.0,2022-12-29,1
+CH_00818,Affluent,18-25,F,West,Los Angeles,Super-Prime,20100.0,2020-12-25,0
+CH_00819,Affluent,18-25,F,Southeast,Miami,Subprime,8100.0,2018-03-10,1
+CH_00820,Mass Market,26-35,F,Southeast,Atlanta,Prime,7900.0,2019-06-23,1
+CH_00821,Mass Market,18-25,M,Northeast,Philadelphia,Prime,7800.0,2016-11-21,1
+CH_00822,Affluent,36-45,M,Midwest,Detroit,Near-Prime,12100.0,2016-09-11,1
+CH_00823,Mass Market,46-60,M,Northeast,Philadelphia,Prime,5700.0,2021-12-08,Y
+CH_00824,Affluent,46-60,F,West,San Francisco,Subprime,7900.0,2023-10-28,1
+CH_00825,Small Business,36-45,F,West,San Francisco,Prime,16400.0,2018-03-15,1
+CH_00826,Mass Market,46-60,F,Northeast,New York,Super-Prime,7200.0,2017-12-11,1
+CH_00827,Affluent,26-35,M,Southwest,Phoenix,Prime,20100.0,2021-06-09,1
+CH_00828,Mass Market,46-60,F,Midwest,Detroit,Super-Prime,6600.0,2020-01-24,1
+CH_00829,Small Business,36-45,M,West,San Francisco,Near-Prime,9500.0,2017-02-09,1
+CH_00830,Mass Market,26-35,M,Midwest,Chicago,Prime,5800.0,2021-04-22,1
+CH_00831,Affluent,60+,M,Northeast,Boston,Super-Prime,26700.0,2017-09-01,1
+CH_00832,Affluent,26-35,F,Southwest,Phoenix,Super-Prime,21900.0,2016-11-30,1
+CH_00833,Mass Market,18-25,F,Northeast,Philadelphia,Near-Prime,4500.0,2019-09-10,1
+CH_00834,Affluent,26-35,M,Midwest,Detroit,Prime,20200.0,2021-11-17,0
+CH_00835,Student,18-25,M,Northeast,Philadelphia,Super-Prime,3000.0,2020-02-22,1
+CH_00836,Affluent,26-35,F,Southwest,Dallas,Prime,17300.0,2021-02-26,1
+CH_00837,Student,18-25,M,West,Seattle,Prime,2300.0,2017-11-22,1
+CH_00838,Premium,60+,M,Northeast,New York,Near-Prime,20800.0,2019-12-05,1
+CH_00839,Mass Market,26-35,F,Southeast,Miami,Subprime,3300.0,2021-09-02,1
+CH_00840,Affluent,36-45,F,Southwest,Phoenix,Prime,18500.0,2020-03-14,1
+CH_00841,Mass Market,26-35,F,Northeast,Philadelphia,Prime,7700.0,2017-11-27,1
+CH_00842,Student,26-35,F,Midwest,Chicago,Near-Prime,1800.0,2023-08-05,1
+CH_00843,Affluent,26-35,F,Southwest,Houston,Near-Prime,14700.0,2016-07-14,1
+CH_00844,Mass Market,18-25,M,Southeast,Atlanta,Prime,7700.0,2023-03-31,1
+CH_00845,Mass Market,36-45,F,West,San Francisco,Prime,5400.0,2021-10-05,1
+CH_00846,Small Business,36-45,M,Midwest,Detroit,,17600.0,2016-11-21,1
+CH_00847,Mass Market,46-60,M,Southwest,Houston,Prime,5600.0,2018-01-11,1
+CH_00848,Affluent,36-45,F,Northeast,New York,Subprime,8100.0,2018-12-07,1
+CH_00849,Mass Market,46-60,F,Northeast,Philadelphia,Super-Prime,8300.0,2023-08-13,1
+CH_00850,Premium,36-45,M,Northeast,Boston,Prime,36500.0,2020-02-10,1
+CH_00851,Mass Market,18-25,Other,West,Los Angeles,Near-Prime,4900.0,2018-01-19,1
+CH_00852,Mass Market,18-25,M,West,Los Angeles,Prime,7500.0,2023-04-26,1
+CH_00853,Small Business,18-25,F,West,Los Angeles,Prime,16900.0,2016-12-08,1
+CH_00854,Small Business,26-35,F,Northeast,New York,Prime,19600.0,2022-06-30,1
+CH_00855,Mass Market,36-45,F,Midwest,Detroit,Prime,7600.0,2022-08-10,1
+CH_00856,Mass Market,26-35,M,Southwest,Phoenix,Prime,7500.0,2019-01-27,1
+CH_00857,Student,18-25,M,Southwest,Houston,Prime,1900.0,2016-05-05,1
+CH_00858,Small Business,36-45,M,Northeast,Boston,Subprime,8000.0,2023-01-18,1
+CH_00859,Mass Market,36-45,M,West,Seattle,Near-Prime,5000.0,2023-09-11,1
+CH_00860,Affluent,36-45,F,Northeast,Boston,Subprime,10900.0,2019-01-03,1
+CH_00861,Student,18-25,M,Northeast,New York,Prime,1700.0,2017-06-23,1
+CH_00862,Student,18-25,F,West,San Francisco,Prime,2000.0,2018-02-26,1
+CH_00863,Student,18-25,M,Midwest,Minneapolis,Prime,2000.0,2017-01-31,1
+CH_00864,Affluent,36-45,M,Southeast,Miami,Near-Prime,11900.0,2020-11-06,1
+CH_00865,Mass Market,26-35,M,Midwest,Detroit,Prime,7400.0,2020-02-15,1
+CH_00866,Small Business,26-35,F,West,San Francisco,Near-Prime,9200.0,2018-10-30,1
+CH_00867,Small Business,46-60,M,Northeast,New York,Prime,15500.0,2021-03-05,0
+CH_00868,Student,18-25,M,Southwest,Houston,Prime,2300.0,2020-12-13,1
+CH_00869,Mass Market,18-25,F,Southeast,Charlotte,Subprime,3000.0,2016-02-02,1
+CH_00870,mass market,36-45,F,Northeast,New York,Near-Prime,3800.0,2019-04-05,1
+CH_00871,Student,26-35,M,Southeast,Miami,Prime,2200.0,2022-11-13,1
+CH_00872,Mass Market,18-25,F,Midwest,Minneapolis,Prime,6500.0,2022-04-30,1
+CH_00873,Premium,46-60,F,Northeast,New York,Near-Prime,27800.0,2022-10-19,1
+CH_00874,Mass Market,26-35,F,Southeast,Atlanta,Super-Prime,9100.0,2023-08-04,1
+CH_00875,Student,18-25,F,Southwest,Dallas,Super-Prime,3200.0,2016-06-27,1
+CH_00876,Small Business,26-35,F,Midwest,Minneapolis,Super-Prime,17900.0,2018-02-24,1
+CH_00877,Mass Market,18-25,M,Southwest,Houston,Near-Prime,5000.0,2019-08-27,1
+CH_00878,Mass Market,60+,F,West,Seattle,Prime,6600.0,2020-01-21,1
+CH_00879,Affluent,36-45,M,Southeast,Charlotte,,9900.0,2022-04-03,1
+CH_00880,Affluent,60+,F,Southeast,Miami,Super-Prime,23400.0,2021-10-05,1
+CH_00881,Mass Market,26-35,F,Midwest,Chicago,Prime,5700.0,2021-08-13,1
+CH_00882,Affluent,46-60,F,Midwest,Chicago,Near-Prime,10500.0,2017-04-05,1
+CH_00883,Premium,60+,M,Northeast,Boston,Near-Prime,26400.0,2021-05-22,1
+CH_00884,Mass Market,36-45,M,Southeast,Miami,Super-Prime,9300.0,2022-05-01,1
+CH_00885,Mass Market,26-35,M,Northeast,New York,Super-Prime,7000.0,2021-12-24,1
+CH_00886,Mass Market,36-45,F,Southeast,Charlotte,Prime,6900.0,2020-08-20,1
+CH_00887,Mass Market,36-45,F,West,San Francisco,Prime,7200.0,2016-09-13,1
+CH_00888,Mass Market,60+,F,Midwest,Detroit,Prime,6600.0,2017-03-10,1
+CH_00889,Mass Market,36-45,M,Southeast,Charlotte,Super-Prime,7500.0,2021-11-28,1
+CH_00890,Affluent,26-35,F,Midwest,Detroit,Prime,22000.0,2022-11-27,1
+CH_00891,Mass Market,18-25,M,Southwest,Phoenix,Prime,6900.0,2022-07-25,1
+CH_00892,Premium,46-60,M,Southeast,Atlanta,Prime,36200.0,2019-05-24,1
+CH_00893,Mass Market,60+,M,Midwest,Minneapolis,Super-Prime,8700.0,2020-09-02,True
+CH_00894,Mass Market,18-25,M,Southwest,Phoenix,Near-Prime,4900.0,2017-05-28,1
+CH_00895,Student,18-25,F,Northeast,Philadelphia,Prime,1800.0,2020-09-15,1
+CH_00896,Small Business,60+,M,Midwest,Chicago,Subprime,9400.0,2017-07-21,1
+CH_00897,Mass Market,18-25,F,Midwest,Chicago,Prime,5900.0,28-Apr-2022,True
+CH_00898,Mass Market,18-25,M,Southwest,Dallas,Super-Prime,9400.0,2022-03-31,1
+CH_00899,Mass Market,46-60,M,West,Seattle,Near-Prime,5300.0,2016-05-28,1
+CH_00900,Affluent,36-45,F,Southwest,Dallas,Prime,20100.0,2023-06-11,1
+CH_00901,Mass Market,18-25,M,Midwest,Detroit,Subprime,3200.0,2022-05-01,1
+CH_00902,Mass Market,46-60,F,Northeast,Boston,Super-Prime,6800.0,2019-01-03,1
+CH_00903,Mass Market,36-45,F,Midwest,Minneapolis,Super-Prime,7900.0,2019-08-03,yes
+CH_00904,Affluent,60+,M,West,Seattle,Prime,19800.0,2016-08-16,1
+CH_00905,Premium,60+,F,West,San Francisco,Prime,26900.0,2023-06-13,1
+CH_00906,Affluent,46-60,M,West,Seattle,Subprime,7500.0,2016-10-19,1
+CH_00907,Affluent,36-45,M,Northeast,New York,Super-Prime,28900.0,2023-05-03,1
+CH_00908,Mass Market,26-35,M,Southwest,Dallas,Prime,6000.0,2021-03-16,1
+CH_00909,Mass Market,36-45,F,West,San Francisco,Subprime,2900.0,2023-04-22,1
+CH_00910,Mass Market,18-25,F,Southwest,Houston,Super-Prime,7300.0,2018-12-13,1
+CH_00911,Student,18-25,M,Southwest,Houston,Subprime,1100.0,2023-02-14,1
+CH_00912,Small Business,18-25,F,Midwest,Minneapolis,Prime,16300.0,2019-05-22,1
+CH_00913,Small Business,36-45,M,Southwest,Phoenix,Near-Prime,12900.0,2018-10-14,0
+CH_00914,Premium,26-35,F,Southeast,Miami,Prime,33200.0,2018-09-06,1
+CH_00915,Premium,36-45,F,Northeast,Boston,Subprime,12400.0,2023-07-28,1
+CH_00916,Premium,36-45,M,West,San Francisco,Subprime,15700.0,2019-09-14,1
+CH_00917,Mass Market,36-45,M,West,Seattle,Prime,5200.0,2019-10-22,1
+CH_00918,Mass Market,46-60,M,West,Los Angeles,Super-Prime,9300.0,2021-02-12,1
+CH_00919,Mass Market,18-25,M,Southeast,Charlotte,Near-Prime,3700.0,2020-06-02,1
+CH_00920,Affluent,46-60,F,Northeast,Boston,Prime,16500.0,2020-04-21,1
+CH_00921,Mass Market,46-60,F,Southeast,Charlotte,Prime,6400.0,2019-01-06,1
+CH_00922,Small Business,26-35,F,West,Seattle,Super-Prime,18000.0,2017-04-22,1
+CH_00923,Affluent,36-45,M,Southwest,Phoenix,Near-Prime,13300.0,2023-11-29,1
+CH_00924,affluent,26-35,F,West,Los Angeles,Prime,18500.0,2019-11-28,1
+CH_00925,Mass Market,26-35,M,Southeast,Atlanta,Super-Prime,9800.0,2023-09-25,1
+CH_00926,Mass Market,36-45,F,Midwest,Chicago,Near-Prime,3700.0,2019-08-31,1
+CH_00927,Mass Market,18-25,M,Southwest,Houston,Prime,6700.0,2020-10-07,1
+CH_00928,Small Business,46-60,M,Northeast,Philadelphia,Super-Prime,22800.0,2020-05-04,1
+CH_00929,Affluent,60+,M,West,Seattle,Near-Prime,11000.0,2023-09-06,1
+CH_00930,Student,26-35,F,Midwest,Chicago,Prime,2200.0,2016-11-17,1
+CH_00931,Mass Market,36-45,Other,Northeast,Boston,Near-Prime,5200.0,2020-02-12,1
+CH_00932,Mass Market,36-45,F,Northeast,Philadelphia,Super-Prime,9200.0,2017-03-21,1
+CH_00933,Mass Market,60+,F,West,San Francisco,Super-Prime,9700.0,2022-11-26,1
+CH_00934,Student,18-25,F,Southwest,Houston,Prime,2300.0,2020-03-20,1
+CH_00935,Student,18-25,F,Southwest,Phoenix,Prime,2000.0,2023-05-05,1
+CH_00936,Mass Market,36-45,M,Southwest,Dallas,Prime,7700.0,2018-03-11,1
+CH_00937,Premium,36-45,F,Southeast,Atlanta,Subprime,13900.0,2017-04-18,1
+CH_00938,Mass Market,26-35,F,Southwest,Houston,Near-Prime,4700.0,2021-01-01,1
+CH_00939,Small Business,18-25,M,West,Seattle,Near-Prime,12800.0,2017-02-27,1
+CH_00940,Mass Market,36-45,M,Northeast,New York,Subprime,3600.0,2018-12-18,1
+CH_00941,Mass Market,26-35,M,Southwest,Phoenix,Prime,7700.0,2018-06-30,0
+CH_00942,Small Business,26-35,M,Southeast,Atlanta,Near-Prime,9400.0,2017-10-03,1
+CH_00943,Mass Market,18-25,F,Southeast,Miami,Subprime,3400.0,2017-01-14,1
+CH_00944,Mass Market,26-35,M,Southeast,Miami,Prime,5600.0,2021-03-21,1
+CH_00945,Mass Market,46-60,F,West,San Francisco,Near-Prime,5100.0,2022-01-11,1
+CH_00946,Mass Market,26-35,F,Northeast,Philadelphia,Near-Prime,4900.0,2019-02-18,1
+CH_00947,Student,18-25,F,Southeast,Charlotte,Near-Prime,1300.0,2018-03-27,1
+CH_00948,Small Business,46-60,M,Southwest,Phoenix,Near-Prime,13200.0,2017-04-02,1
+CH_00949,Small Business,26-35,F,Northeast,New York,Prime,16200.0,2021-05-20,1
+CH_00950,Mass Market,46-60,M,Southwest,Houston,Prime,6600.0,2022-06-07,1
+CH_00951,Affluent,46-60,F,West,Seattle,Super-Prime,28700.0,2020-05-11,1
+CH_00952,Mass Market,36-45,F,Northeast,New York,Prime,6900.0,2019-06-08,1
+CH_00953,Mass Market,18-25,F,Northeast,Boston,Prime,6700.0,2021-02-26,1
+CH_00954,Mass Market,18-25,F,West,Los Angeles,Super-Prime,6400.0,2023-04-12,1
+CH_00955,Premium,60+,F,Northeast,Boston,Prime,28600.0,2023-11-15,1
+CH_00956,Small Business,46-60,M,Northeast,Boston,Prime,13100.0,2017-07-15,1
+CH_00957,Student,26-35,M,West,Seattle,Prime,2000.0,2019-10-16,1
+CH_00958,Affluent,60+,F,West,San Francisco,Near-Prime,12200.0,2022-12-20,1
+CH_00959,Affluent,18-25,M,Southwest,Phoenix,Near-Prime,13300.0,2021-01-12,1
+CH_00960,Affluent,46-60,F,Midwest,Minneapolis,Near-Prime,14200.0,2022-06-28,1
+CH_00961,Affluent,36-45,F,West,San Francisco,Super-Prime,20400.0,2023-12-02,1
+CH_00962,Mass Market,46-60,F,Southwest,Phoenix,Subprime,3200.0,2016-10-28,1
+CH_00963,Mass Market,18-25,M,Southwest,Dallas,Prime,7700.0,2020-11-13,1
+CH_00964,Mass Market,26-35,F,West,San Francisco,Super-Prime,7000.0,2020-03-24,Y
+CH_00965,Premium,46-60,M,Southwest,Houston,Prime,35300.0,2018-04-07,1
+CH_00966,Affluent,46-60,F,Midwest,Minneapolis,Subprime,7200.0,2021-03-13,1
+CH_00967,Premium,46-60,M,Southeast,Charlotte,Prime,33500.0,2016-10-28,1
+CH_00968,Mass Market,26-35,F,Midwest,Detroit,Near-Prime,5000.0,2019-12-10,1
+CH_00969,Affluent,26-35,M,Midwest,Minneapolis,Super-Prime,18900.0,2019-04-19,1
+CH_00970,Mass Market,60+,M,Southeast,Atlanta,Prime,6000.0,2019-02-07,1
+CH_00971,Mass Market,36-45,F,Midwest,Minneapolis,Prime,7600.0,2020-11-19,1
+CH_00972,Mass Market,36-45,F,West,Los Angeles,Prime,5700.0,2023-07-04,1
+CH_00973,Mass Market,36-45,M,Southeast,Atlanta,Prime,7100.0,2023-07-15,1
+CH_00974,Small Business,26-35,Other,Northeast,New York,Prime,17300.0,2021-07-28,1
+CH_00975,Mass Market,36-45,M,Southeast,Atlanta,Subprime,2600.0,2018-08-19,1
+CH_00976,Affluent,36-45,F,Northeast,New York,Near-Prime,14500.0,2023-09-06,1
+CH_00977,Mass Market,46-60,M,Southwest,Dallas,Subprime,3100.0,2023-12-10,1
+CH_00978,Mass Market,60+,F,Midwest,Minneapolis,Prime,5400.0,2022-09-24,1
+CH_00979,Affluent,60+,F,Southeast,Atlanta,Super-Prime,28500.0,2022-12-11,1
+CH_00980,Mass Market,36-45,M,West,Los Angeles,Prime,6500.0,2022-07-01,1
+CH_00981,Premium,36-45,M,Northeast,Philadelphia,Prime,36600.0,2022-01-17,1
+CH_00982,Student,18-25,M,Northeast,New York,Super-Prime,2300.0,2021-10-08,1
+CH_00983,Student,26-35,M,West,Seattle,Near-Prime,1200.0,2021-01-28,1
+CH_00984,Mass Market,36-45,F,Midwest,Detroit,Subprime,3400.0,2021-02-19,1
+CH_00985,Mass Market,46-60,M,Southwest,Dallas,Super-Prime,8800.0,2019-02-06,1
+CH_00986,Premium,46-60,F,West,Seattle,Super-Prime,37500.0,2023-01-20,1
+CH_00987,Mass Market,36-45,F,West,Los Angeles,Prime,7200.0,2021-01-17,1
+CH_00988,Mass Market,46-60,F,Northeast,Boston,Near-Prime,4500.0,2020-11-16,1
+CH_00989,Mass Market,26-35,M,Southwest,Phoenix,Super-Prime,7600.0,2021-11-25,1
+CH_00990,Student,18-25,M,Southwest,Phoenix,Prime,2400.0,2016-08-06,1
+CH_00991,Affluent,36-45,F,Northeast,Philadelphia,Prime,19800.0,2023-04-23,1
+CH_00992,Student,18-25,M,West,Seattle,Near-Prime,1500.0,2020-08-19,1
+CH_00993,Student,26-35,M,Southeast,Atlanta,Prime,2400.0,2023-07-06,1
+CH_00994,Mass Market,36-45,M,West,Los Angeles,Super-Prime,8300.0,2016-10-25,1
+CH_00995,Premium,26-35,M,Midwest,Chicago,Super-Prime,49600.0,2017-11-09,1
+CH_00996,Mass Market,46-60,F,Midwest,Minneapolis,Prime,7400.0,2023-07-20,1
+CH_00997,Affluent,46-60,M,Northeast,Philadelphia,Prime,17700.0,2021-07-05,1
+CH_00998,Mass Market,46-60,M,West,Los Angeles,Prime,6400.0,2021-02-21,1
+CH_00999,Premium,36-45,M,Midwest,Detroit,Prime,39600.0,2019-03-20,1
+CH_01000,Mass Market,46-60,M,Northeast,Philadelphia,Prime,7600.0,2020-06-02,1
+CH_01001,Mass Market,26-35,F,Northeast,New York,Subprime,2700.0,2020-05-05,1
+CH_01002,Mass Market,36-45,F,Southwest,Houston,Near-Prime,4100.0,2017-07-28,1
+CH_01003,Mass Market,18-25,M,Northeast,Philadelphia,Prime,6100.0,2020-07-03,1
+CH_01004,Mass Market,36-45,F,Midwest,Chicago,Subprime,3600.0,2020-02-07,1
+CH_01005,Affluent,46-60,F,Southwest,Phoenix,,10700.0,2018-06-28,1
+CH_01006,Mass Market,36-45,M,Southeast,Atlanta,Super-Prime,9300.0,2018-09-22,1
+CH_01007,Premium,36-45,M,Midwest,Minneapolis,Prime,29800.0,2022-02-08,1
+CH_01008,Mass Market,46-60,M,Southeast,Miami,Subprime,3600.0,2021-05-15,1
+CH_01009,Student,18-25,M,West,Seattle,Near-Prime,1200.0,2019-09-27,1
+CH_01010,Mass Market,26-35,M,West,Seattle,Prime,6300.0,2020-10-21,1
+CH_01011,Affluent,60+,M,Southeast,Miami,Prime,17800.0,2017-12-01,1
+CH_01012,Affluent,46-60,M,Midwest,Minneapolis,Prime,19200.0,2019-12-21,1
+CH_01013,Mass Market,60+,F,Midwest,Detroit,Prime,6700.0,2020-06-19,0
+CH_01014,Premium,60+,M,West,Los Angeles,Near-Prime,20200.0,2018-01-04,1
+CH_01015,Mass Market,60+,F,Southeast,Charlotte,Prime,5600.0,2017-05-07,1
+CH_01016,Mass Market,46-60,F,Midwest,Chicago,Subprime,3500.0,2020-03-07,1
+CH_01017,affluent,36-45,F,West,Los Angeles,Prime,15400.0,2023-06-25,1
+CH_01018,Small Business,26-35,M,Northeast,New York,Near-Prime,11400.0,2019-09-03,1
+CH_01019,Mass Market,36-45,M,Midwest,Detroit,Subprime,2700.0,2023-03-03,1
+CH_01020,Mass Market,46-60,M,Northeast,Philadelphia,Near-Prime,4200.0,2022-10-08,1
+CH_01021,Small Business,36-45,Other,Midwest,Chicago,Super-Prime,18800.0,2021-12-03,True
+CH_01022,Student,26-35,M,Southeast,Miami,Near-Prime,1600.0,2023-02-11,1
+CH_01023,Premium,26-35,F,West,Los Angeles,Near-Prime,22500.0,2019-04-09,1
+CH_01024,Affluent,26-35,M,Southeast,Charlotte,Near-Prime,12000.0,2022-01-14,1
+CH_01025,Affluent,36-45,M,Northeast,New York,Prime,21600.0,2017-02-24,1
+CH_01026,Mass Market,36-45,M,West,San Francisco,Prime,5300.0,2018-07-17,1
+CH_01027,Premium,26-35,F,West,San Francisco,Super-Prime,46500.0,2020-07-04,1
+CH_01028,Mass Market,26-35,F,Southwest,Houston,Prime,5800.0,2016-04-20,1
+CH_01029,Student,26-35,M,Southwest,Houston,Prime,2500.0,2022-02-01,1
+CH_01030,Mass Market,36-45,F,Southeast,Charlotte,Prime,5100.0,2023-05-12,1
+CH_01031,Affluent,18-25,F,Southwest,Houston,Subprime,9200.0,2016-11-01,1
+CH_01032,Student,18-25,F,Northeast,New York,Super-Prime,2800.0,2023-11-21,1
+CH_01033,Affluent,36-45,F,Northeast,Philadelphia,Super-Prime,24600.0,2016-09-13,1
+CH_01034,Small Business,26-35,F,West,San Francisco,Near-Prime,13100.0,2017-01-03,1
+CH_01035,Mass Market,46-60,Other,Southwest,Houston,Prime,5400.0,2022-01-23,1
+CH_01036,Affluent,46-60,M,Northeast,Boston,Near-Prime,12600.0,2021-06-14,1
+CH_01037,Mass Market,26-35,M,Northeast,New York,Prime,7500.0,2023-06-12,1
+CH_01038,Mass Market,36-45,F,West,Los Angeles,Super-Prime,9600.0,2019-05-20,1
+CH_01039,Mass Market,26-35,F,Northeast,Boston,Super-Prime,8200.0,2020-07-21,1
+CH_01040,Mass Market,26-35,F,Southeast,Charlotte,Near-Prime,4600.0,2017-03-07,1
+CH_01041,Mass Market,46-60,F,Northeast,New York,Prime,7200.0,2021-07-02,1
+CH_01042,Affluent,36-45,F,Northeast,Philadelphia,Prime,21200.0,2023-12-09,1
+CH_01043,Affluent,46-60,M,Southeast,Miami,Near-Prime,15400.0,2020-09-29,1
+CH_01044,Affluent,26-35,Other,West,Seattle,Prime,21700.0,2023-06-04,1
+CH_01045,Mass Market,26-35,M,Southeast,Atlanta,Prime,6200.0,2019-02-17,1
+CH_01046,Mass Market,36-45,F,Midwest,Chicago,Prime,6900.0,2023-10-25,1
+CH_01047,Mass Market,36-45,F,Southwest,Phoenix,Super-Prime,8100.0,2020-04-08,1
+CH_01048,Student,46-60,F,Midwest,Detroit,Subprime,800.0,2017-02-22,1
+CH_01049,Small Business,18-25,F,Southwest,Dallas,Near-Prime,13100.0,2018-11-19,1
+CH_01050,Mass Market,46-60,M,Southwest,Phoenix,Near-Prime,4700.0,2019-11-30,1
+CH_01051,Affluent,46-60,F,Midwest,Chicago,Near-Prime,10600.0,2016-07-13,1
+CH_01052,Mass Market,36-45,M,Southwest,Houston,Prime,7000.0,2023-02-15,1
+CH_01053,Mass Market,26-35,M,Southwest,Phoenix,Super-Prime,7400.0,2017-11-25,1
+CH_01054,Mass Market,36-45,F,Southwest,Phoenix,Prime,5300.0,2021-05-15,1
+CH_01055,Mass Market,26-35,F,Southwest,Phoenix,Prime,6800.0,2023-04-26,1
+CH_01056,Affluent,46-60,F,Northeast,Boston,Prime,20800.0,2019-06-16,1
+CH_01057,Small Business,36-45,F,Southwest,Dallas,Near-Prime,11600.0,2020-11-05,1
+CH_01058,Mass Market,60+,M,Southwest,Dallas,Super-Prime,6400.0,2020-02-09,1
+CH_01059,Affluent,36-45,M,Southeast,Charlotte,Prime,19500.0,2022-01-28,1
+CH_01060,Student,18-25,M,West,Los Angeles,Prime,1700.0,2016-04-22,1
+CH_01061,Premium,46-60,M,Southeast,Atlanta,Super-Prime,49400.0,2018-11-10,1
+CH_01062,Affluent,36-45,F,Southeast,Charlotte,Prime,16900.0,2020-11-11,1
+CH_01063,Mass Market,60+,F,West,Seattle,Near-Prime,5200.0,22-Sep-2016,1
+CH_01064,Affluent,26-35,F,Southeast,Atlanta,Prime,14800.0,2022-11-02,True
+CH_01065,Mass Market,60+,F,Southeast,Charlotte,Prime,5300.0,2021-01-10,1
+CH_01066,Premium,46-60,M,Southeast,Miami,Prime,32300.0,2016-01-09,1
+CH_01067,Mass Market,46-60,M,West,Los Angeles,Super-Prime,9100.0,2016-02-05,1
+CH_01068,Affluent,36-45,F,Midwest,Minneapolis,Prime,22500.0,2017-04-09,1
+CH_01069,Mass Market,46-60,F,Southwest,Dallas,Prime,6500.0,2021-04-12,1
+CH_01070,Mass Market,26-35,F,Southwest,Dallas,,7700.0,2020-02-13,1
+CH_01071,Small Business,46-60,M,Southwest,Phoenix,Prime,13200.0,2019-11-02,1
+CH_01072,Affluent,26-35,F,West,Los Angeles,Prime,19600.0,2020-06-17,1
+CH_01073,Mass Market,26-35,F,West,San Francisco,Subprime,2900.0,2019-12-08,1
+CH_01074,Premium,36-45,F,Southeast,Charlotte,Prime,38900.0,2018-09-24,1
+CH_01075,Small Business,26-35,M,West,San Francisco,Prime,16400.0,2016-01-22,1
+CH_01076,Mass Market,26-35,M,Midwest,Minneapolis,Near-Prime,5000.0,2016-03-22,1
+CH_01077,Affluent,46-60,M,Northeast,New York,Prime,21700.0,2021-06-24,1
+CH_01078,Affluent,26-35,F,Southeast,Miami,Near-Prime,10800.0,2021-11-30,1
+CH_01079,Affluent,46-60,F,Southwest,Houston,Near-Prime,12800.0,2017-11-27,1
+CH_01080,Mass Market,18-25,M,Northeast,Philadelphia,Prime,7600.0,2017-12-06,1
+CH_01081,Mass Market,46-60,F,Midwest,Detroit,Near-Prime,4400.0,2019-03-30,1
+CH_01082,small business,46-60,F,Southeast,Charlotte,Prime,17000.0,2021-02-15,1
+CH_01083,Premium,36-45,M,Midwest,Chicago,Prime,38400.0,2020-09-20,1
+CH_01084,Small Business,46-60,F,Northeast,Boston,Near-Prime,10100.0,2020-06-12,0
+CH_01085,Premium,60+,F,West,Seattle,Subprime,18500.0,2016-04-16,1
+CH_01086,Student,26-35,M,Southeast,Atlanta,Prime,2000.0,2019-06-05,1
+CH_01087,Student,18-25,M,Northeast,Philadelphia,Subprime,1100.0,2021-12-26,1
+CH_01088,Student,18-25,F,Southeast,Charlotte,Prime,2000.0,2020-09-10,1
+CH_01089,Affluent,46-60,F,Midwest,Minneapolis,Prime,19100.0,2022-06-02,1
+CH_01090,Mass Market,26-35,M,Southwest,Dallas,Prime,5200.0,2021-07-12,1
+CH_01091,Mass Market,46-60,F,Midwest,Minneapolis,Prime,5200.0,2023-02-26,1
+CH_01092,Affluent,26-35,F,Northeast,Philadelphia,Super-Prime,22900.0,2020-07-20,1
+CH_01093,Mass Market,46-60,M,West,San Francisco,Subprime,2900.0,2020-07-11,1
+CH_01094,Mass Market,18-25,M,Midwest,Detroit,Super-Prime,8600.0,2020-06-07,1
+CH_01095,Affluent,18-25,Other,Northeast,New York,Super-Prime,19000.0,2018-02-07,1
+CH_01096,Mass Market,60+,F,Southwest,Houston,Prime,5500.0,2019-06-20,1
+CH_01097,Mass Market,46-60,F,Southwest,Dallas,Near-Prime,3900.0,2017-05-05,1
+CH_01098,Student,26-35,M,Southwest,Houston,Near-Prime,1400.0,2019-06-03,1
+CH_01099,Small Business,60+,M,Southeast,Miami,Super-Prime,18500.0,2017-03-11,1
+CH_01100,Mass Market,36-45,F,Southeast,Miami,Near-Prime,3800.0,2019-11-27,1
+CH_01101,Mass Market,26-35,M,Midwest,Minneapolis,Super-Prime,8500.0,2023-08-03,1
+CH_01102,Mass Market,18-25,F,Northeast,Philadelphia,Prime,7200.0,2019-08-06,1
+CH_01103,Student,18-25,M,Southeast,Atlanta,Prime,2300.0,2021-11-15,1
+CH_01104,Small Business,26-35,M,West,San Francisco,Prime,14900.0,2019-06-29,1
+CH_01105,Mass Market,60+,F,Southwest,Dallas,Near-Prime,5200.0,2023-03-16,1
+CH_01106,Student,18-25,M,Southeast,Charlotte,Prime,2200.0,2017-09-03,1
+CH_01107,Mass Market,26-35,Other,Northeast,New York,Super-Prime,8600.0,2022-08-20,1
+CH_01108,Mass Market,26-35,F,Southwest,Dallas,Near-Prime,3900.0,2021-10-06,1
+CH_01109,Premium,26-35,F,Southeast,Atlanta,Super-Prime,36900.0,2023-01-25,0
+CH_01110,Mass Market,26-35,M,Northeast,Philadelphia,Super-Prime,8100.0,2017-01-21,1
+CH_01111,Mass Market,36-45,F,Northeast,Boston,Subprime,2700.0,2023-02-12,1
+CH_01112,Mass Market,26-35,F,Southwest,Phoenix,Prime,7000.0,2023-03-24,1
+CH_01113,Affluent,36-45,F,Southwest,Dallas,Near-Prime,12000.0,2018-05-09,1
+CH_01114,Premium,60+,M,Northeast,Boston,Prime,28000.0,2020-12-20,1
+CH_01115,Premium,46-60,F,Northeast,Boston,Super-Prime,35200.0,2020-08-31,1
+CH_01116,Mass Market,46-60,M,Southwest,Dallas,Super-Prime,6800.0,2016-05-22,1
+CH_01117,Mass Market,26-35,F,Midwest,Minneapolis,,8000.0,2020-03-05,1
+CH_01118,Student,18-25,F,Southwest,Phoenix,Near-Prime,1200.0,29-Mar-2021,1
+CH_01119,Mass Market,26-35,M,Northeast,New York,Prime,6600.0,2017-08-18,1
+CH_01120,Small Business,60+,F,Southwest,Phoenix,Near-Prime,10500.0,2018-11-16,1
+CH_01121,Affluent,36-45,F,West,Los Angeles,Super-Prime,24300.0,2020-08-27,1
+CH_01122,Mass Market,26-35,F,Midwest,Detroit,Near-Prime,5400.0,2023-05-24,1
+CH_01123,Small Business,36-45,M,Northeast,Philadelphia,Near-Prime,13300.0,2016-06-25,1
+CH_01124,Mass Market,46-60,F,Southwest,Houston,Subprime,3200.0,2023-06-12,1
+CH_01125,Mass Market,36-45,F,Southeast,Atlanta,Near-Prime,4300.0,2022-06-28,1
+CH_01126,Affluent,36-45,F,Northeast,Philadelphia,Near-Prime,14300.0,2022-09-23,1
+CH_01127,Affluent,46-60,F,Southeast,Charlotte,Subprime,10700.0,2016-05-18,1
+CH_01128,Affluent,36-45,F,West,San Francisco,Super-Prime,23700.0,2020-07-07,1
+CH_01129,Affluent,36-45,M,Southeast,Charlotte,Super-Prime,19600.0,2018-12-06,1
+CH_01130,Premium,26-35,F,West,Los Angeles,Near-Prime,25600.0,2023-04-24,1
+CH_01131,Premium,26-35,F,Midwest,Chicago,Super-Prime,32700.0,2021-11-22,1
+CH_01132,Affluent,60+,M,Midwest,Detroit,Prime,21100.0,2021-03-02,1
+CH_01133,Mass Market,36-45,M,Northeast,Philadelphia,Super-Prime,6700.0,2016-03-21,1
+CH_01134,Student,18-25,F,Southwest,Dallas,Near-Prime,1200.0,2022-12-17,1
+CH_01135,Premium,46-60,F,Northeast,Philadelphia,Prime,37100.0,2019-11-23,1
+CH_01136,Mass Market,18-25,F,Midwest,Minneapolis,Prime,7000.0,2017-04-09,1
+CH_01137,Mass Market,46-60,M,Southeast,Charlotte,Near-Prime,4600.0,2022-12-14,1
+CH_01138,Mass Market,26-35,F,Southeast,Atlanta,Prime,7400.0,2023-03-11,1
+CH_01139,Mass Market,46-60,F,Midwest,Chicago,Prime,7500.0,2019-12-13,1
+CH_01140,Affluent,36-45,F,Northeast,Philadelphia,Prime,18500.0,2021-04-05,0
+CH_01141,Mass Market,26-35,F,Southeast,Miami,Prime,7900.0,2020-11-08,1
+CH_01142,Student,18-25,F,West,Los Angeles,Prime,2000.0,2018-05-31,1
+CH_01143,Small Business,46-60,F,Northeast,Boston,Prime,14100.0,2021-12-14,True
+CH_01144,Small Business,26-35,M,Southeast,Miami,Subprime,9100.0,2023-12-08,1
+CH_01145,Mass Market,18-25,M,Southeast,Miami,Subprime,3000.0,2023-06-06,1
+CH_01146,Mass Market,46-60,M,Southeast,Miami,Prime,7500.0,2021-06-18,1
+CH_01147,Student,18-25,M,Southwest,Houston,Near-Prime,1200.0,2018-11-12,1
+CH_01148,Student,18-25,F,Southeast,Miami,Prime,1800.0,2023-03-23,1
+CH_01149,Affluent,26-35,M,Midwest,Detroit,Subprime,-7200.0,2023-05-18,1
+CH_01150,Small Business,46-60,M,Southwest,Phoenix,Prime,17200.0,2016-01-17,1
+CH_01151,Mass Market,26-35,M,Southeast,Miami,Prime,7400.0,2018-09-10,1
+CH_01152,Small Business,26-35,M,West,Seattle,Super-Prime,19900.0,2020-05-23,1
+CH_01153,Mass Market,26-35,F,West,Los Angeles,Prime,5300.0,2020-08-05,1
+CH_01154,Mass Market,26-35,F,Northeast,Philadelphia,Prime,6100.0,2021-08-31,1
+CH_01155,Affluent,26-35,F,Southeast,Miami,Super-Prime,22200.0,2020-02-01,1
+CH_01156,Mass Market,18-25,F,Northeast,Boston,Prime,6900.0,2016-02-09,1
+CH_01157,Mass Market,26-35,F,Northeast,New York,Prime,6900.0,2017-04-26,1
+CH_01158,Mass Market,26-35,F,Midwest,Chicago,Near-Prime,3700.0,2022-01-24,1
+CH_01159,Mass Market,46-60,F,Midwest,Minneapolis,Prime,6300.0,2021-07-07,1
+CH_01160,Student,18-25,M,Southeast,Atlanta,Prime,2300.0,2021-03-07,1
+CH_01161,Mass Market,26-35,M,Southeast,Atlanta,Prime,5800.0,2019-07-04,1
+CH_01162,Affluent,60+,M,Southeast,Charlotte,Super-Prime,22800.0,2018-03-09,1
+CH_01163,Small Business,46-60,F,West,Seattle,Super-Prime,21800.0,2018-06-13,1
+CH_01164,Mass Market,36-45,M,West,Los Angeles,Super-Prime,7800.0,2021-06-24,yes
+CH_01165,Mass Market,26-35,M,Northeast,Boston,Prime,5100.0,2020-01-04,1
+CH_01166,Small Business,26-35,M,Southwest,Houston,Super-Prime,18300.0,2017-01-15,1
+CH_01167,Small Business,26-35,M,Midwest,Minneapolis,Super-Prime,23300.0,2019-03-06,1
+CH_01168,Affluent,18-25,F,Southwest,Houston,Subprime,8000.0,2022-07-21,1
+CH_01169,Student,18-25,F,Midwest,Chicago,Prime,2400.0,2020-10-06,1
+CH_01170,Mass Market,36-45,M,West,Los Angeles,Near-Prime,4400.0,2022-11-21,1
+CH_01171,Mass Market,26-35,Other,Northeast,New York,Near-Prime,4500.0,2020-01-17,True
+CH_01172,Student,18-25,F,Southeast,Charlotte,Near-Prime,1700.0,2019-11-11,1
+CH_01173,Mass Market,26-35,F,West,San Francisco,Prime,6200.0,2023-07-20,1
+CH_01174,Student,18-25,F,Northeast,Boston,Subprime,900.0,2020-01-14,1
+CH_01175,Affluent,46-60,F,Northeast,New York,Near-Prime,10800.0,2017-01-27,1
+CH_01176,Student,26-35,Other,Southwest,Phoenix,Subprime,1100.0,2019-03-13,1
+CH_01177,Mass Market,26-35,M,Southwest,Houston,Prime,6400.0,2021-02-24,1
+CH_01178,Mass Market,36-45,F,Southwest,Dallas,Super-Prime,9300.0,2018-09-30,1
+CH_01179,Mass Market,26-35,F,Southwest,Phoenix,Super-Prime,8000.0,2019-04-06,1
+CH_01180,Mass Market,18-25,F,Southwest,Houston,Prime,6200.0,2022-12-10,1
+CH_01181,Student,18-25,F,Northeast,Boston,Near-Prime,1300.0,2019-06-18,1
+CH_01182,Mass Market,26-35,M,Midwest,Chicago,Super-Prime,7100.0,2018-06-04,1
+CH_01183,Mass Market,26-35,M,Southwest,Dallas,Subprime,3600.0,2016-11-09,1
+CH_01184,Mass Market,36-45,M,West,Seattle,Super-Prime,6700.0,2019-03-16,1
+CH_01185,Mass Market,26-35,F,Southeast,Miami,Prime,7600.0,2022-02-05,1
+CH_01186,Small Business,18-25,M,Northeast,Boston,Prime,13100.0,2018-05-21,1
+CH_01187,Mass Market,26-35,M,Southwest,Phoenix,Subprime,3100.0,2019-09-29,1
+CH_01188,Premium,60+,F,Southeast,Miami,Subprime,-12700.0,2021-03-22,1
+CH_01189,Mass Market,36-45,M,Northeast,Boston,Prime,7300.0,2023-05-19,1
+CH_01190,Affluent,26-35,M,West,Seattle,Prime,16500.0,2022-06-23,1
+CH_01191,Mass Market,18-25,M,Midwest,Chicago,Super-Prime,8400.0,2018-04-11,1
+CH_01192,Mass Market,36-45,F,Southeast,Miami,Prime,7700.0,2017-04-22,1
+CH_01193,Small Business,18-25,F,Northeast,Philadelphia,Prime,17600.0,2021-05-02,1
+CH_01194,Premium,36-45,M,Northeast,New York,Near-Prime,19700.0,2018-01-10,1
+CH_01195,Small Business,46-60,F,Southwest,Dallas,,18700.0,2019-02-14,1
+CH_01196,Mass Market,26-35,F,Midwest,Detroit,Near-Prime,4400.0,2016-10-29,1
+CH_01197,Mass Market,26-35,M,Northeast,New York,Prime,5100.0,2022-02-27,1
+CH_01198,Affluent,18-25,F,Southeast,Atlanta,Prime,18800.0,2017-04-10,1
+CH_01199,Mass Market,18-25,F,Northeast,New York,Super-Prime,9300.0,2019-01-10,1
+CH_01200,Student,18-25,Other,Northeast,Philadelphia,Prime,2100.0,2019-03-27,1
+CH_01201,Affluent,46-60,M,Southeast,Atlanta,Near-Prime,14600.0,2016-05-03,1
+CH_01202,Affluent,26-35,M,Midwest,Minneapolis,Super-Prime,25900.0,2022-03-03,1
+CH_01203,Small Business,36-45,M,Northeast,Boston,Prime,16200.0,2020-12-01,1
+CH_01204,Student,18-25,F,Southeast,Charlotte,Prime,2000.0,2020-04-22,1
+CH_01205,Mass Market,18-25,F,Midwest,Chicago,,7100.0,2017-06-01,1
+CH_01206,Mass Market,26-35,M,Southeast,Charlotte,Super-Prime,7700.0,2016-06-03,1
+CH_01207,Affluent,26-35,F,Northeast,Boston,Near-Prime,11200.0,2016-06-10,1
+CH_01208,Affluent,36-45,F,Northeast,Philadelphia,Prime,17400.0,2020-12-20,1
+CH_01209,Mass Market,36-45,F,Northeast,Philadelphia,Super-Prime,9500.0,2021-12-12,1
+CH_01210,Mass Market,46-60,M,Southeast,Miami,Near-Prime,4100.0,2022-04-29,1
+CH_01211,Student,26-35,F,Southwest,Phoenix,Super-Prime,2400.0,2022-05-14,1
+CH_01212,Small Business,46-60,M,Northeast,New York,Prime,13800.0,2019-02-17,1
+CH_01213,Affluent,60+,F,Southwest,Houston,Near-Prime,10600.0,2016-01-04,1
+CH_01214,Mass Market,46-60,M,Southwest,Houston,Subprime,3700.0,2017-12-12,1
+CH_01215,Mass Market,46-60,F,Northeast,Philadelphia,Super-Prime,8300.0,2022-04-05,1
+CH_01216,Affluent,46-60,F,Northeast,Philadelphia,Super-Prime,26200.0,2022-01-28,1
+CH_01217,Mass Market,46-60,M,Northeast,Philadelphia,Near-Prime,5100.0,2020-01-14,1
+CH_01218,Affluent,46-60,M,Northeast,Philadelphia,Subprime,8400.0,2016-03-10,1
+CH_01219,Affluent,60+,F,Midwest,Minneapolis,Near-Prime,14800.0,2022-03-06,1
+CH_01220,Mass Market,36-45,F,Northeast,Philadelphia,Near-Prime,5400.0,2022-06-27,1
+CH_01221,Mass Market,36-45,F,West,Los Angeles,Prime,7200.0,2017-10-21,1
+CH_01222,Mass Market,36-45,F,Midwest,Chicago,Near-Prime,4900.0,2022-05-25,1
+CH_01223,Small Business,46-60,M,Southwest,Phoenix,Near-Prime,11100.0,2021-02-01,1
+CH_01224,Affluent,36-45,F,Southwest,Dallas,Subprime,10400.0,2023-01-23,1
+CH_01225,Mass Market,46-60,M,Midwest,Chicago,Prime,5300.0,2020-12-24,1
+CH_01226,Small Business,46-60,F,West,Seattle,Prime,18300.0,2016-09-16,1
+CH_01227,Mass Market,60+,M,West,San Francisco,Prime,6100.0,2021-02-22,1
+CH_01228,Mass Market,26-35,F,Southeast,Atlanta,Prime,6700.0,2016-11-09,1
+CH_01229,Premium,46-60,F,Northeast,Boston,Super-Prime,48800.0,2018-01-21,1
+CH_01230,Mass Market,46-60,F,Southeast,Miami,Prime,6800.0,2022-12-10,1
+CH_01231,Mass Market,60+,M,Northeast,New York,Super-Prime,6500.0,2023-09-13,1
+CH_01232,Affluent,60+,M,Midwest,Detroit,Prime,20700.0,2019-10-12,1
+CH_01233,Mass Market,36-45,M,Southeast,Atlanta,Subprime,3700.0,2018-04-25,1
+CH_01234,Affluent,36-45,F,Midwest,Chicago,Super-Prime,25300.0,2019-02-13,1
+CH_01235,Mass Market,26-35,F,Southwest,Dallas,Prime,7500.0,2017-12-04,1
+CH_01236,Mass Market,60+,F,Southeast,Charlotte,Prime,7400.0,2020-07-23,1
+CH_01237,mass market,26-35,F,Midwest,Detroit,Near-Prime,5200.0,2019-05-08,1
+CH_01238,Mass Market,46-60,M,Southeast,Charlotte,Prime,6000.0,2016-06-19,1
+CH_01239,Mass Market,46-60,M,Southwest,Dallas,Super-Prime,8100.0,2020-11-07,1
+CH_01240,Mass Market,36-45,M,Southwest,Phoenix,Near-Prime,5200.0,2021-02-12,1
+CH_01241,Small Business,26-35,M,Northeast,Philadelphia,Subprime,9300.0,2021-04-21,1
+CH_01242,Mass Market,26-35,F,Southwest,Houston,Near-Prime,3800.0,2023-07-08,1
+CH_01243,Mass Market,46-60,F,Northeast,Philadelphia,Prime,5600.0,2021-08-07,1
+CH_01244,Mass Market,36-45,M,Southwest,Houston,Super-Prime,7600.0,2021-05-16,1
+CH_01245,Mass Market,18-25,F,Midwest,Detroit,Prime,7300.0,2017-09-06,1
+CH_01246,Mass Market,46-60,F,Southeast,Charlotte,Super-Prime,9500.0,2019-09-11,1
+CH_01247,Affluent,26-35,M,Southwest,Houston,Prime,19500.0,2019-06-16,1
+CH_01248,Mass Market,46-60,M,West,Los Angeles,Prime,5400.0,2023-08-23,1
+CH_01249,Small Business,26-35,M,Southwest,Phoenix,Near-Prime,10500.0,2019-10-10,1
+CH_01250,Premium,36-45,F,Midwest,Detroit,Near-Prime,26600.0,2021-06-23,1
+CH_01251,Mass Market,18-25,M,Southwest,Dallas,Prime,6000.0,2020-04-19,1
+CH_01252,Mass Market,36-45,F,Southeast,Charlotte,Subprime,2600.0,2016-06-14,1
+CH_01253,Mass Market,36-45,F,Southwest,Phoenix,Near-Prime,4100.0,2023-06-10,1
+CH_01254,Affluent,46-60,F,West,San Francisco,Super-Prime,27000.0,2021-04-30,1
+CH_01255,Mass Market,36-45,M,Northeast,Philadelphia,Prime,6500.0,2017-10-31,1
+CH_01256,Small Business,26-35,M,Northeast,New York,Subprime,6800.0,2016-06-22,1
+CH_01257,Student,18-25,M,Southeast,Atlanta,Prime,1900.0,2023-06-14,1
+CH_01258,Student,18-25,F,Northeast,Philadelphia,Prime,2500.0,2018-06-11,1
+CH_01259,Affluent,60+,M,Southeast,Miami,Super-Prime,23100.0,2016-02-19,1
+CH_01260,Premium,26-35,F,Northeast,Boston,Prime,32200.0,2020-11-23,1
+CH_01261,Mass Market,60+,M,Midwest,Detroit,Subprime,2600.0,2016-02-17,1
+CH_01262,Mass Market,26-35,F,Northeast,New York,Near-Prime,4100.0,2017-09-18,1
+CH_01263,Mass Market,18-25,F,Southeast,Charlotte,Near-Prime,5100.0,2023-02-08,1
+CH_01264,Premium,36-45,M,Southwest,Dallas,Prime,37200.0,2016-04-20,1
+CH_01265,Affluent,18-25,F,Southeast,Charlotte,Prime,18300.0,2021-12-25,1
+CH_01266,Student,26-35,M,Southeast,Charlotte,Prime,2500.0,2020-11-30,1
+CH_01267,Mass Market,36-45,F,Southwest,Dallas,Prime,6100.0,2018-06-07,1
+CH_01268,Premium,36-45,M,West,Los Angeles,Near-Prime,26600.0,2018-04-10,1
+CH_01269,Affluent,36-45,F,Midwest,Chicago,Subprime,7200.0,2019-10-11,1
+CH_01270,Affluent,36-45,F,Northeast,Boston,Near-Prime,12200.0,2020-03-28,1
+CH_01271,Premium,60+,F,Northeast,Boston,Prime,38100.0,2023-01-30,1
+CH_01272,Mass Market,60+,F,West,San Francisco,Prime,7600.0,2018-01-28,1
+CH_01273,Mass Market,36-45,M,Southwest,Phoenix,Super-Prime,9100.0,2020-09-10,1
+CH_01274,Affluent,46-60,F,Southwest,Phoenix,Near-Prime,14100.0,2021-06-17,1
+CH_01275,Mass Market,46-60,F,Southwest,Dallas,Prime,7400.0,2016-02-06,1
+CH_01276,Mass Market,36-45,M,Northeast,Philadelphia,Near-Prime,4900.0,2023-02-15,1
+CH_01277,Mass Market,46-60,F,Midwest,Minneapolis,Prime,5800.0,2023-11-21,1
+CH_01278,Mass Market,18-25,M,Southwest,Houston,Subprime,3100.0,2016-09-08,1
+CH_01279,Small Business,46-60,M,West,Seattle,,17700.0,2018-01-30,1
+CH_01280,Affluent,60+,F,Northeast,New York,Near-Prime,13600.0,2022-04-03,1
+CH_01281,Mass Market,18-25,M,Midwest,Minneapolis,Near-Prime,5300.0,2022-06-08,1
+CH_01282,Mass Market,46-60,F,Northeast,Philadelphia,Prime,6400.0,2017-03-29,1
+CH_01283,Mass Market,60+,F,West,Los Angeles,Prime,5600.0,2023-04-19,1
+CH_01284,Affluent,26-35,F,Southeast,Charlotte,Prime,16500.0,2018-08-14,1
+CH_01285,Premium,36-45,M,Southwest,Phoenix,Near-Prime,26400.0,2018-05-02,1
+CH_01286,Premium,60+,M,Northeast,Philadelphia,,32600.0,2018-11-04,1
+CH_01287,Mass Market,60+,M,Midwest,Detroit,Near-Prime,5200.0,2021-05-04,1
+CH_01288,Mass Market,18-25,M,Southwest,Phoenix,Prime,5200.0,2017-08-22,1
+CH_01289,Mass Market,26-35,F,Southeast,Miami,,7800.0,2020-04-26,0
+CH_01290,Affluent,46-60,M,West,Los Angeles,Prime,21300.0,2016-08-06,1
+CH_01291,Mass Market,26-35,M,West,San Francisco,Near-Prime,4300.0,2017-03-02,1
+CH_01292,Affluent,26-35,M,West,San Francisco,Prime,21500.0,2022-02-10,1
+CH_01293,Affluent,18-25,M,Southeast,Charlotte,Subprime,7400.0,2019-01-19,1
+CH_01294,Mass Market,26-35,Other,Southwest,Houston,Prime,6500.0,2022-04-24,N
+CH_01295,Mass Market,36-45,F,Midwest,Detroit,Prime,6700.0,2021-11-12,1
+CH_01296,Mass Market,36-45,M,Midwest,Minneapolis,Prime,7600.0,2023-12-05,0
+CH_01297,Mass Market,36-45,M,Midwest,Chicago,Super-Prime,6700.0,2017-02-03,1
+CH_01298,Mass Market,46-60,M,Midwest,Chicago,Near-Prime,4200.0,2023-06-08,Y
+CH_01299,Student,18-25,F,Northeast,New York,Subprime,1100.0,2023-02-04,1
+CH_01300,Mass_Market,26-35,M,Southeast,Atlanta,Prime,7800.0,2019-06-16,yes
+CH_01301,Mass Market,18-25,F,Northeast,Boston,Prime,7500.0,2017-01-28,1
+CH_01302,Affluent,26-35,M,Southeast,Charlotte,Prime,21700.0,2017-01-22,1
+CH_01303,Student,18-25,M,Northeast,New York,Prime,2100.0,2020-01-23,1
+CH_01304,Mass Market,26-35,F,Northeast,Boston,Prime,6700.0,2016-02-01,1
+CH_01305,Small Business,18-25,M,Southwest,Dallas,Super-Prime,24100.0,2016-10-04,1
+CH_01306,Premium,26-35,F,Midwest,Minneapolis,Prime,38400.0,2020-03-24,1
+CH_01307,Affluent,36-45,M,Northeast,Boston,Subprime,10200.0,2020-06-24,1
+CH_01308,Affluent,36-45,M,Southwest,Dallas,Near-Prime,15000.0,2022-11-04,1
+CH_01309,Mass Market,60+,F,West,Los Angeles,Prime,7600.0,2023-10-01,1
+CH_01310,Premium,46-60,M,West,Los Angeles,Near-Prime,19100.0,2018-02-17,1
+CH_01311,Mass Market,36-45,F,West,Seattle,Near-Prime,4100.0,2018-08-17,1
+CH_01312,Premium,26-35,M,West,San Francisco,Near-Prime,27800.0,2017-07-31,1
+CH_01313,Affluent,36-45,M,Midwest,Minneapolis,Prime,19200.0,2017-10-14,1
+CH_01314,Mass Market,18-25,F,West,Seattle,Super-Prime,7000.0,2019-06-29,1
+CH_01315,Mass Market,36-45,M,West,San Francisco,Prime,6500.0,2023-11-25,1
+CH_01316,Affluent,26-35,M,Southeast,Charlotte,Near-Prime,14000.0,2023-02-08,1
+CH_01317,Affluent,26-35,M,West,Seattle,Prime,21600.0,2023-04-06,1
+CH_01318,Mass Market,26-35,M,Southwest,Houston,Prime,7400.0,2019-08-05,1
+CH_01319,Student,18-25,M,Southwest,Dallas,Super-Prime,2100.0,2021-03-24,1
+CH_01320,Small Business,46-60,M,West,Los Angeles,Prime,16200.0,2021-09-30,1
+CH_01321,Affluent,46-60,F,Southeast,Miami,Prime,14900.0,07-Dec-2017,1
+CH_01322,Mass Market,36-45,F,Southeast,Atlanta,Super-Prime,9600.0,2019-09-05,1
+CH_01323,Mass Market,36-45,M,Southwest,Houston,Prime,5600.0,2020-05-17,1
+CH_01324,Student,18-25,F,Southwest,Phoenix,Near-Prime,1600.0,2018-12-19,1
+CH_01325,Mass Market,46-60,M,West,Los Angeles,Prime,6700.0,2019-10-06,1
+CH_01326,Small Business,36-45,F,West,Seattle,Prime,17400.0,2019-07-04,1
+CH_01327,Mass Market,26-35,M,Southwest,Dallas,Prime,6700.0,2016-06-26,1
+CH_01328,Affluent,26-35,M,West,Seattle,Super-Prime,26000.0,2022-02-10,1
+CH_01329,Mass Market,60+,F,Northeast,Boston,Near-Prime,4800.0,2023-02-28,1
+CH_01330,Mass Market,36-45,F,West,San Francisco,Prime,5300.0,2021-12-31,1
+CH_01331,Student,18-25,F,Northeast,Philadelphia,Near-Prime,1400.0,2023-06-05,1
+CH_01332,Affluent,36-45,M,Midwest,Detroit,Near-Prime,13400.0,2019-06-08,1
+CH_01333,Affluent,26-35,M,Northeast,Boston,Prime,17400.0,2016-06-11,1
+CH_01334,Premium,36-45,F,Midwest,Chicago,Prime,36800.0,2018-02-16,1
+CH_01335,Premium,36-45,M,Southeast,Charlotte,Prime,30400.0,2022-10-16,1
+CH_01336,Small Business,36-45,F,Northeast,New York,Near-Prime,13100.0,2017-02-08,1
+CH_01337,Mass Market,36-45,F,Southwest,Dallas,Subprime,2600.0,2020-05-08,1
+CH_01338,Affluent,18-25,F,Southwest,Dallas,Prime,21100.0,2016-01-04,1
+CH_01339,Small Business,46-60,F,Northeast,Boston,Prime,14200.0,2018-07-29,1
+CH_01340,Mass Market,26-35,M,Southwest,Dallas,Super-Prime,8300.0,2016-11-25,1
+CH_01341,Mass Market,36-45,M,Northeast,Philadelphia,Prime,6000.0,2016-11-25,1
+CH_01342,Student,18-25,M,Northeast,New York,Super-Prime,2800.0,2017-04-23,1
+CH_01343,Affluent,36-45,M,Northeast,Philadelphia,Super-Prime,20800.0,2020-04-12,1
+CH_01344,Affluent,36-45,F,Midwest,Minneapolis,Prime,21300.0,2021-06-27,1
+CH_01345,Premium,60+,F,Southwest,Phoenix,Prime,34100.0,2018-04-17,1
+CH_01346,Affluent,36-45,M,Midwest,Chicago,Prime,22600.0,2022-07-04,1
+CH_01347,Mass Market,46-60,M,West,San Francisco,Super-Prime,8900.0,2019-02-12,1
+CH_01348,Mass_Market,46-60,M,Midwest,Minneapolis,Prime,6800.0,2021-11-10,1
+CH_01349,Mass Market,26-35,M,Southwest,Houston,Prime,7400.0,2020-03-18,1
+CH_01350,Mass Market,26-35,M,West,Seattle,Prime,5700.0,2021-10-01,1
+CH_01351,Student,18-25,M,Southeast,Atlanta,Prime,2200.0,2023-10-14,1
+CH_01352,Small Business,26-35,M,Northeast,Boston,Super-Prime,19800.0,2023-11-28,1
+CH_01353,Mass Market,26-35,M,Northeast,New York,Super-Prime,9000.0,2020-09-01,1
+CH_01354,Mass Market,26-35,F,Midwest,Detroit,Near-Prime,3600.0,2023-08-28,1
+CH_01355,Small Business,36-45,F,Midwest,Chicago,Near-Prime,11100.0,2021-07-30,1
+CH_01356,Mass Market,26-35,M,Northeast,Philadelphia,Prime,6900.0,2018-02-20,1
+CH_01357,Affluent,46-60,F,West,Los Angeles,Prime,18500.0,2023-06-09,1
+CH_01358,Mass Market,36-45,M,West,San Francisco,Super-Prime,7200.0,2017-02-25,1
+CH_01359,Affluent,46-60,M,Southeast,Miami,Near-Prime,12900.0,2019-09-22,1
+CH_01360,Mass Market,18-25,F,Northeast,Boston,Super-Prime,9400.0,2017-03-21,1
+CH_01361,Affluent,36-45,F,Northeast,Philadelphia,Prime,16400.0,2022-03-28,1
+CH_01362,mass market,18-25,M,Southeast,Miami,Near-Prime,4200.0,2023-02-14,1
+CH_01363,Affluent,36-45,M,West,Los Angeles,Near-Prime,15900.0,2022-07-06,1
+CH_01364,Mass Market,26-35,F,Midwest,Minneapolis,Prime,7700.0,2016-10-24,1
+CH_01365,Mass Market,60+,M,Northeast,Boston,Near-Prime,3600.0,2018-02-25,1
+CH_01366,Affluent,26-35,F,Midwest,Minneapolis,Super-Prime,24100.0,2018-09-15,1
+CH_01367,Mass Market,36-45,F,Northeast,Philadelphia,Prime,5200.0,2016-12-01,1
+CH_01368,Mass Market,26-35,F,Southeast,Charlotte,Prime,7700.0,2020-03-20,1
+CH_01369,Mass Market,36-45,M,Southeast,Charlotte,Near-Prime,4400.0,2016-04-08,1
+CH_01370,Mass Market,36-45,M,Southwest,Phoenix,Super-Prime,7900.0,2020-11-17,1
+CH_01371,Mass Market,26-35,M,Midwest,Detroit,Prime,5800.0,2020-07-27,1
+CH_01372,Premium,36-45,F,West,Los Angeles,Super-Prime,42900.0,2020-09-26,1
+CH_01373,Mass Market,18-25,Other,Northeast,New York,Prime,5500.0,2023-04-05,1
+CH_01374,Student,18-25,M,Southwest,Phoenix,Prime,2400.0,2022-04-03,1
+CH_01375,Premium,60+,F,Northeast,Philadelphia,Super-Prime,41500.0,2018-01-24,1
+CH_01376,Mass Market,26-35,F,Southeast,Charlotte,Prime,6700.0,2020-07-18,1
+CH_01377,Affluent,18-25,F,West,Seattle,Prime,21700.0,2022-05-20,1
+CH_01378,Small Business,60+,M,Southwest,Houston,Near-Prime,9900.0,2022-10-08,1
+CH_01379,Affluent,18-25,F,Northeast,New York,Near-Prime,11200.0,2021-02-11,True
+CH_01380,Mass Market,26-35,F,Midwest,Minneapolis,Prime,6300.0,2016-09-02,1
+CH_01381,Mass Market,46-60,M,Southwest,Phoenix,Near-Prime,5100.0,2019-06-16,1
+CH_01382,Mass Market,60+,M,West,Seattle,Prime,5200.0,2022-10-31,1
+CH_01383,Affluent,46-60,M,Southwest,Houston,Super-Prime,-26900.0,2016-08-02,1
+CH_01384,Premium,36-45,M,Northeast,Boston,Prime,33000.0,2020-09-09,1
+CH_01385,Premium,60+,F,Midwest,Chicago,Subprime,16200.0,2020-04-19,1
+CH_01386,Mass Market,18-25,M,Northeast,New York,Prime,6700.0,2017-10-09,1
+CH_01387,Student,36-45,F,Northeast,Philadelphia,Subprime,800.0,2018-09-26,1
+CH_01388,Mass Market,46-60,F,Midwest,Chicago,Super-Prime,7300.0,2023-10-11,1
+CH_01389,Small Business,60+,Other,Southwest,Dallas,Prime,18400.0,2020-09-26,1
+CH_01390,Mass Market,26-35,F,Northeast,Philadelphia,Prime,6200.0,2023-06-22,1
+CH_01391,Premium,26-35,F,Southwest,Houston,Prime,33900.0,2019-10-01,1
+CH_01392,Small Business,36-45,M,Southwest,Dallas,Prime,19700.0,2022-09-22,1
+CH_01393,Mass Market,36-45,F,Southwest,Houston,Near-Prime,3600.0,2020-12-05,1
+CH_01394,Mass Market,36-45,F,Southeast,Miami,Near-Prime,4400.0,2023-04-02,1
+CH_01395,Small Business,60+,M,Southeast,Atlanta,Prime,15500.0,2018-08-07,1
+CH_01396,Mass Market,36-45,M,Northeast,Boston,Super-Prime,6800.0,2019-01-15,1
+CH_01397,Affluent,26-35,M,Northeast,Boston,Near-Prime,15700.0,2016-04-27,1
+CH_01398,Small Business,26-35,F,Southeast,Charlotte,Near-Prime,13800.0,2017-10-23,1
+CH_01399,Affluent,18-25,M,Southeast,Atlanta,Near-Prime,12000.0,2017-02-06,0
+CH_01400,Mass Market,26-35,M,Northeast,Philadelphia,Prime,7800.0,2017-06-15,1
+CH_01401,Mass Market,26-35,F,Northeast,New York,Near-Prime,3600.0,2018-06-14,1
+CH_01402,Mass Market,46-60,F,West,Seattle,Prime,7900.0,2022-12-13,1
+CH_01403,Premium,46-60,F,Southwest,Phoenix,Subprime,18100.0,2019-01-04,1
+CH_01404,Mass Market,36-45,M,Southeast,Miami,Prime,5700.0,2022-07-29,1
+CH_01405,Mass Market,26-35,F,West,San Francisco,Near-Prime,4700.0,2022-06-24,1
+CH_01406,Mass Market,36-45,M,Northeast,New York,Prime,7300.0,2023-10-20,1
+CH_01407,Premium,46-60,M,Southeast,Miami,Near-Prime,21100.0,2020-01-17,1
+CH_01408,Mass Market,46-60,F,West,Seattle,Prime,6100.0,2022-09-30,1
+CH_01409,Small Business,36-45,M,Midwest,Minneapolis,Super-Prime,22000.0,2019-05-03,1
+CH_01410,Student,26-35,F,Northeast,New York,Near-Prime,1200.0,2021-01-11,1
+CH_01411,Small Business,36-45,F,Southeast,Atlanta,Super-Prime,17300.0,2022-06-13,1
+CH_01412,Premium,36-45,M,Midwest,Detroit,Near-Prime,20400.0,2017-02-17,1
+CH_01413,Small Business,46-60,F,Southwest,Houston,Prime,18300.0,2016-06-16,0
+CH_01414,Premium,36-45,M,Southeast,Charlotte,Prime,31100.0,2017-04-23,1
+CH_01415,Mass Market,26-35,M,Southeast,Charlotte,Near-Prime,4500.0,2021-09-25,1
+CH_01416,Student,18-25,F,Southeast,Miami,Prime,1800.0,2019-10-08,1
+CH_01417,Affluent,36-45,F,Midwest,Detroit,Subprime,7800.0,2018-03-24,1
+CH_01418,Affluent,36-45,F,Northeast,Boston,Prime,20100.0,2022-02-08,Y
+CH_01419,Small Business,36-45,M,West,Los Angeles,Prime,13700.0,2016-02-13,1
+CH_01420,Premium,36-45,M,Southwest,Phoenix,Super-Prime,44700.0,2017-05-18,1
+CH_01421,Student,18-25,F,Southeast,Atlanta,Near-Prime,1400.0,2019-09-26,1
+CH_01422,Affluent,46-60,M,Southwest,Phoenix,Super-Prime,25600.0,2023-04-13,1
+CH_01423,Mass Market,26-35,M,Northeast,Philadelphia,Near-Prime,4300.0,2021-12-15,1
+CH_01424,Mass Market,60+,M,Southeast,Miami,Prime,7500.0,2021-06-09,1
+CH_01425,Mass Market,26-35,F,Midwest,Detroit,Near-Prime,3600.0,2021-08-27,1
+CH_01426,Mass Market,36-45,F,Midwest,Detroit,Near-Prime,-5300.0,26-Jun-2018,1
+CH_01427,Mass Market,36-45,F,Southwest,Phoenix,Subprime,2800.0,2019-07-25,1
+CH_01428,Mass Market,46-60,F,West,San Francisco,Prime,5200.0,2023-01-17,1
+CH_01429,Student,18-25,F,Southeast,Miami,Near-Prime,1500.0,2021-10-20,1
+CH_01430,Mass Market,60+,F,Southeast,Miami,Prime,5700.0,2020-10-05,1
+CH_01431,Premium,36-45,F,Midwest,Minneapolis,Super-Prime,40900.0,2016-08-28,1
+CH_01432,Affluent,36-45,F,Southeast,Atlanta,Near-Prime,14900.0,2021-10-30,1
+CH_01433,Mass Market,36-45,F,Northeast,New York,Subprime,3500.0,2018-11-28,1
+CH_01434,Mass Market,18-25,M,West,Los Angeles,Near-Prime,4700.0,24-Jan-2019,1
+CH_01435,Mass Market,36-45,M,West,Los Angeles,Subprime,3800.0,2021-05-11,1
+CH_01436,Premium,36-45,F,West,Seattle,Prime,32500.0,2019-02-17,1
+CH_01437,Mass Market,26-35,M,Northeast,New York,Prime,5200.0,2020-07-22,1
+CH_01438,Affluent,36-45,F,Northeast,New York,Near-Prime,15000.0,2016-02-06,1
+CH_01439,Premium,36-45,M,Southeast,Miami,Near-Prime,20200.0,2017-06-21,1
+CH_01440,Premium,26-35,M,West,Los Angeles,Prime,28300.0,2020-04-11,0
+CH_01441,Mass Market,18-25,M,Northeast,New York,Near-Prime,3700.0,2023-08-14,1
+CH_01442,Mass Market,26-35,M,Northeast,New York,Prime,6000.0,19-Jan-2022,1
+CH_01443,Mass Market,26-35,M,Northeast,Boston,Super-Prime,7600.0,2019-04-28,1
+CH_01444,Mass Market,36-45,M,Southwest,Dallas,Near-Prime,4100.0,2023-09-15,1
+CH_01445,Mass Market,26-35,F,Southwest,Phoenix,Prime,6700.0,2018-03-11,1
+CH_01446,Affluent,46-60,F,Southwest,Dallas,Super-Prime,26400.0,2023-02-04,1
+CH_01447,Small Business,26-35,M,Northeast,Philadelphia,Prime,19700.0,2019-03-17,1
+CH_01448,Affluent,18-25,F,Southwest,Dallas,Prime,15500.0,2016-09-09,1
+CH_01449,Affluent,46-60,M,Midwest,Detroit,Super-Prime,20100.0,2016-01-08,1
+CH_01450,Mass Market,26-35,M,Northeast,Philadelphia,Prime,6700.0,2023-10-19,1
+CH_01451,Student,18-25,F,Southeast,Miami,Prime,1700.0,2021-02-08,1
+CH_01452,Affluent,60+,F,Midwest,Minneapolis,Prime,17800.0,2017-03-10,1
+CH_01453,Small Business,60+,M,Southeast,Atlanta,Prime,17400.0,2023-11-21,1
+CH_01454,Premium,46-60,F,West,Seattle,Prime,37100.0,2016-04-29,1
+CH_01455,Mass Market,18-25,M,Midwest,Chicago,Prime,5700.0,2018-08-30,1
+CH_01456,Mass Market,36-45,M,Southeast,Miami,Super-Prime,8800.0,2021-12-15,1
+CH_01457,Mass Market,60+,F,Southwest,Dallas,Near-Prime,4800.0,2016-06-03,1
+CH_01458,Mass Market,60+,M,Southwest,Phoenix,Near-Prime,5200.0,2023-03-16,1
+CH_01459,Premium,26-35,M,Northeast,New York,,21100.0,2021-05-23,1
+CH_01460,Mass Market,26-35,M,Midwest,Minneapolis,Near-Prime,5000.0,2023-07-22,1
+CH_01461,Student,18-25,F,Southeast,Miami,Prime,2400.0,2022-08-29,1
+CH_01462,Affluent,18-25,M,Southeast,Miami,Near-Prime,11600.0,2022-07-24,1
+CH_01463,Mass Market,46-60,M,Southwest,Houston,Prime,6800.0,2017-10-22,1
+CH_01464,Mass Market,26-35,F,Midwest,Chicago,Prime,7000.0,2017-08-18,yes
+CH_01465,Affluent,26-35,M,Southeast,Atlanta,Near-Prime,11800.0,2017-12-04,1
+CH_01466,Affluent,18-25,M,Northeast,Philadelphia,Near-Prime,12800.0,2017-03-23,0
+CH_01467,Mass Market,36-45,F,Midwest,Minneapolis,Prime,6300.0,2021-04-13,1
+CH_01468,Mass Market,26-35,M,Southeast,Charlotte,Prime,7300.0,2016-06-20,1
+CH_01469,Student,18-25,M,West,Los Angeles,Prime,1700.0,2019-05-29,1
+CH_01470,Mass_Market,26-35,M,Midwest,Chicago,Near-Prime,4500.0,2020-08-17,1
+CH_01471,Premium,60+,F,West,Los Angeles,Near-Prime,19800.0,2020-04-14,1
+CH_01472,Mass Market,26-35,M,Southeast,Miami,Subprime,3300.0,2019-11-16,1
+CH_01473,Mass Market,36-45,Other,West,Los Angeles,Subprime,3300.0,2017-10-10,1
+CH_01474,Affluent,26-35,M,Northeast,Boston,Super-Prime,23800.0,2016-11-13,1
+CH_01475,Affluent,18-25,F,Southeast,Charlotte,Subprime,9200.0,2023-11-10,1
+CH_01476,Affluent,26-35,F,Northeast,Boston,Near-Prime,12100.0,2019-09-12,1
+CH_01477,Mass Market,18-25,M,Northeast,New York,Super-Prime,7500.0,2020-09-24,1
+CH_01478,Premium,26-35,F,West,Seattle,Prime,36600.0,2020-07-06,1
+CH_01479,Affluent,36-45,F,Southwest,Houston,Prime,15800.0,2018-12-07,1
+CH_01480,Mass Market,36-45,F,Southwest,Houston,Prime,7300.0,2021-10-01,1
+CH_01481,Mass Market,18-25,M,Midwest,Detroit,Super-Prime,8700.0,2018-12-28,1
+CH_01482,Mass Market,36-45,F,Midwest,Minneapolis,Subprime,3600.0,2019-04-18,1
+CH_01483,Affluent,36-45,M,Southwest,Phoenix,Near-Prime,11700.0,2022-05-23,1
+CH_01484,Mass Market,26-35,M,West,Seattle,Super-Prime,8200.0,2018-07-13,1
+CH_01485,Affluent,26-35,Other,Midwest,Detroit,Super-Prime,19000.0,2021-07-25,1
+CH_01486,Mass Market,18-25,M,Southwest,Dallas,Super-Prime,9700.0,2021-04-17,1
+CH_01487,Premium,36-45,F,Southeast,Miami,Near-Prime,24700.0,2016-03-29,1
+CH_01488,Mass Market,36-45,M,West,Seattle,Super-Prime,8600.0,2021-06-10,1
+CH_01489,Small Business,60+,F,Northeast,Philadelphia,Near-Prime,12700.0,2022-05-16,1
+CH_01490,Mass Market,60+,Other,Southeast,Charlotte,Prime,5900.0,2018-02-24,1
+CH_01491,Mass Market,60+,F,West,Seattle,Super-Prime,8500.0,2023-04-10,1
+CH_01492,Small Business,26-35,M,Northeast,Boston,Near-Prime,13000.0,2016-02-27,1
+CH_01493,Affluent,18-25,M,Northeast,New York,Near-Prime,-10800.0,2017-06-06,1
+CH_01494,Student,18-25,F,Southeast,Miami,Prime,-2500.0,2023-07-10,1
+CH_01495,Mass Market,26-35,M,Southeast,Atlanta,Super-Prime,9600.0,2022-10-21,1
+CH_01496,Affluent,18-25,F,West,Seattle,Subprime,10900.0,2022-01-03,1
+CH_01497,Small Business,18-25,F,West,Seattle,Super-Prime,23600.0,2020-10-20,1
+CH_01498,Affluent,36-45,F,Midwest,Detroit,Near-Prime,11900.0,2017-08-07,1
+CH_01499,Mass Market,26-35,F,West,Los Angeles,Prime,6700.0,2019-11-22,1
+CH_01500,Affluent,26-35,M,Southwest,Dallas,Near-Prime,10900.0,2020-07-01,1
+CH_01501,Affluent,46-60,M,West,San Francisco,Super-Prime,26400.0,2016-09-17,1
+CH_01502,Premium,36-45,F,Southeast,Atlanta,Near-Prime,19500.0,2020-09-24,0
+CH_01503,Mass Market,46-60,M,Midwest,Chicago,Prime,7500.0,2016-09-16,1
+CH_01504,Mass Market,26-35,M,Northeast,New York,,4000.0,2016-12-31,1
+CH_01505,Student,18-25,M,Northeast,Philadelphia,Super-Prime,2300.0,2017-05-08,1
+CH_01506,Affluent,26-35,F,Southwest,Phoenix,Super-Prime,19300.0,2017-07-10,1
+CH_01507,Student,18-25,M,Northeast,Boston,Near-Prime,1600.0,2016-08-26,1
+CH_01508,Mass Market,26-35,F,Midwest,Chicago,Near-Prime,3900.0,2023-08-11,1
+CH_01509,mass market,26-35,M,Southwest,Phoenix,Prime,5600.0,2022-05-20,1
+CH_01510,Student,18-25,M,Northeast,Boston,Prime,1800.0,2020-01-15,1
+CH_01511,Mass Market,26-35,M,Midwest,Detroit,Super-Prime,7500.0,2018-12-06,1
+CH_01512,Mass Market,26-35,F,Southwest,Houston,,7700.0,2017-07-10,1
+CH_01513,Affluent,60+,F,West,Los Angeles,Prime,18700.0,2023-07-19,1
+CH_01514,Student,18-25,M,Southeast,Charlotte,Prime,1900.0,2022-05-05,1
+CH_01515,Small Business,36-45,F,West,Seattle,Prime,14100.0,2021-12-24,1
+CH_01516,Mass Market,36-45,F,West,Los Angeles,Near-Prime,3600.0,2019-09-29,1
+CH_01517,Mass Market,26-35,M,Southwest,Phoenix,Subprime,2900.0,2016-03-20,1
+CH_01518,Premium,36-45,M,Southeast,Charlotte,Near-Prime,19000.0,2021-01-28,1
+CH_01519,Mass Market,18-25,F,Southwest,Dallas,Prime,5100.0,2019-11-17,1
+CH_01520,Mass Market,46-60,F,West,Seattle,Near-Prime,3700.0,2018-05-14,1
+CH_01521,Mass Market,26-35,M,Southeast,Miami,Prime,6000.0,2018-07-04,1
+CH_01522,Affluent,26-35,F,West,San Francisco,Near-Prime,14600.0,2016-06-17,1
+CH_01523,Small Business,26-35,F,West,Seattle,Prime,13400.0,2022-12-07,1
+CH_01524,Student,26-35,F,Midwest,Minneapolis,Subprime,1100.0,2017-04-24,1
+CH_01525,Student,26-35,F,Southwest,Houston,Prime,2200.0,2022-06-20,1
+CH_01526,Mass Market,60+,Other,Midwest,Chicago,Subprime,3600.0,2023-09-27,1
+CH_01527,Mass Market,36-45,F,Southwest,Phoenix,Near-Prime,3900.0,2016-05-13,1
+CH_01528,Mass Market,36-45,F,West,Seattle,Subprime,3500.0,2020-12-16,1
+CH_01529,Mass Market,36-45,M,Northeast,New York,Prime,7500.0,2016-07-12,1
+CH_01530,Mass Market,60+,F,Northeast,Boston,Prime,7800.0,2022-08-11,1
+CH_01531,Mass Market,36-45,F,Southeast,Atlanta,Subprime,3500.0,2020-01-13,1
+CH_01532,Mass Market,26-35,Other,West,San Francisco,Prime,5400.0,2016-03-03,1
+CH_01533,Affluent,36-45,M,Southeast,Miami,Prime,22600.0,2022-02-21,1
+CH_01534,Student,18-25,F,West,San Francisco,Prime,2400.0,2022-02-01,1
+CH_01535,Mass Market,18-25,F,Midwest,Detroit,Prime,5700.0,2023-05-10,0
+CH_01536,Affluent,26-35,F,Southeast,Miami,Near-Prime,11200.0,2019-11-09,1
+CH_01537,Student,18-25,F,West,Los Angeles,Prime,2500.0,2023-06-03,1
+CH_01538,Student,26-35,M,Midwest,Minneapolis,Super-Prime,2300.0,2021-04-16,1
+CH_01539,Student,18-25,M,Southeast,Atlanta,Super-Prime,3000.0,2020-03-07,1
+CH_01540,Mass Market,46-60,M,Northeast,Philadelphia,Near-Prime,4300.0,2018-11-06,1
+CH_01541,Small Business,36-45,M,Northeast,New York,Prime,18100.0,2018-05-01,1
+CH_01542,Mass Market,46-60,F,Northeast,New York,Near-Prime,3700.0,2020-12-08,1
+CH_01543,Mass Market,18-25,M,Southeast,Miami,Prime,7100.0,2021-11-18,1
+CH_01544,Mass Market,60+,M,Midwest,Chicago,Subprime,3100.0,2016-04-13,1
+CH_01545,Mass Market,36-45,F,Southeast,Atlanta,Near-Prime,5300.0,2019-04-11,1
+CH_01546,Mass Market,26-35,M,Northeast,Boston,Prime,5600.0,2016-05-12,1
+CH_01547,Mass Market,26-35,F,Southeast,Charlotte,Super-Prime,6800.0,2019-02-26,1
+CH_01548,Student,18-25,M,Southeast,Miami,Subprime,900.0,2022-05-09,1
+CH_01549,Mass Market,26-35,M,West,Seattle,Prime,5300.0,2021-06-29,1
+CH_01550,Mass Market,46-60,F,Southeast,Atlanta,Prime,7800.0,2016-12-27,1
+CH_01551,Mass Market,60+,M,Northeast,New York,Super-Prime,6800.0,2021-09-13,1
+CH_01552,Mass Market,36-45,F,Midwest,Detroit,Prime,5600.0,2016-02-10,1
+CH_01553,Mass Market,36-45,M,West,Seattle,Subprime,3500.0,2016-02-05,True
+CH_01554,Mass Market,36-45,F,Southwest,Phoenix,Near-Prime,4000.0,2023-04-04,1
+CH_01555,Mass Market,46-60,F,West,San Francisco,Prime,5700.0,2016-04-05,1
+CH_01556,Student,26-35,F,West,Los Angeles,Near-Prime,1600.0,2018-02-10,1
+CH_01557,Premium,36-45,M,Southwest,Houston,Super-Prime,39800.0,2017-01-18,1
+CH_01558,Affluent,60+,F,West,Seattle,Super-Prime,27300.0,2020-08-18,1
+CH_01559,Affluent,26-35,M,Northeast,New York,Super-Prime,25200.0,2020-02-26,1
+CH_01560,Small Business,46-60,F,West,Los Angeles,Near-Prime,10400.0,2022-09-03,1
+CH_01561,Premium,60+,F,West,Seattle,Prime,34400.0,2023-11-07,1
+CH_01562,Affluent,46-60,F,West,Los Angeles,Prime,21900.0,2021-12-06,1
+CH_01563,Small Business,26-35,F,Midwest,Minneapolis,Subprime,7400.0,2019-09-17,1
+CH_01564,Small Business,36-45,M,Southwest,Houston,Near-Prime,12700.0,2016-05-15,0
+CH_01565,Student,18-25,F,Northeast,Boston,Near-Prime,1400.0,2023-05-03,1
+CH_01566,Mass Market,46-60,M,Midwest,Chicago,Prime,6600.0,2020-06-17,1
+CH_01567,Mass Market,26-35,M,Southeast,Charlotte,Super-Prime,9000.0,2017-09-23,1
+CH_01568,Mass Market,46-60,M,Midwest,Chicago,Super-Prime,6600.0,2020-04-22,1
+CH_01569,Mass Market,60+,M,Southwest,Phoenix,Near-Prime,4400.0,2019-02-12,1
+CH_01570,Affluent,26-35,M,Southeast,Charlotte,Prime,15500.0,2018-10-13,Y
+CH_01571,Mass Market,26-35,M,Northeast,Boston,Near-Prime,5000.0,2019-08-09,1
+CH_01572,Affluent,36-45,M,Southeast,Charlotte,Near-Prime,13700.0,2021-12-29,1
+CH_01573,Affluent,26-35,M,Southwest,Phoenix,Subprime,8300.0,2017-04-20,1
+CH_01574,Small Business,26-35,M,Southwest,Phoenix,Prime,13400.0,2023-09-01,0
+CH_01575,Mass Market,18-25,F,Southwest,Dallas,Prime,7700.0,2016-06-30,1
+CH_01576,Mass Market,26-35,M,Northeast,New York,Super-Prime,7500.0,2017-03-03,1
+CH_01577,Student,18-25,F,West,San Francisco,Super-Prime,2400.0,2021-05-18,1
+CH_01578,Small Business,36-45,M,Southwest,Dallas,Near-Prime,9500.0,2017-02-25,1
+CH_01579,Premium,26-35,M,Northeast,Philadelphia,Prime,34100.0,2022-03-09,1
+CH_01580,Small Business,36-45,M,Southeast,Atlanta,Near-Prime,10300.0,2021-11-04,1
+CH_01581,Small Business,26-35,M,Midwest,Chicago,Prime,19000.0,2019-06-02,1
+CH_01582,Mass Market,26-35,M,Southeast,Charlotte,Prime,7000.0,2019-08-13,1
+CH_01583,Mass Market,46-60,M,Northeast,New York,Subprime,2400.0,2023-12-14,1
+CH_01584,Mass Market,26-35,F,Northeast,Philadelphia,Near-Prime,4600.0,2022-04-29,1
+CH_01585,Affluent,36-45,F,Northeast,Philadelphia,Near-Prime,11600.0,2021-01-10,1
+CH_01586,Premium,60+,F,Northeast,Boston,Near-Prime,18100.0,2017-02-13,1
+CH_01587,Mass Market,36-45,F,Southeast,Charlotte,Super-Prime,8600.0,2020-09-08,1
+CH_01588,Affluent,36-45,M,West,Seattle,Near-Prime,11400.0,2016-04-25,1
+CH_01589,Mass Market,18-25,M,Midwest,Chicago,Prime,7600.0,2018-01-01,1
+CH_01590,Mass Market,26-35,M,Southeast,Atlanta,Super-Prime,8400.0,2021-07-20,1
+CH_01591,Mass Market,18-25,F,Southwest,Houston,Prime,5700.0,2019-03-30,1
+CH_01592,Mass Market,46-60,M,Midwest,Detroit,Prime,7800.0,2023-11-29,1
+CH_01593,Premium,46-60,F,Northeast,Philadelphia,Super-Prime,42500.0,21-Jun-2023,1
+CH_01594,Mass Market,26-35,M,Northeast,New York,Near-Prime,3800.0,2016-10-02,1
+CH_01595,Small Business,26-35,Other,Northeast,New York,Near-Prime,11600.0,2023-01-10,1
+CH_01596,Affluent,26-35,F,Midwest,Chicago,Prime,22700.0,2022-11-15,1
+CH_01597,Mass Market,36-45,F,Midwest,Chicago,Prime,6300.0,2016-11-04,1
+CH_01598,Mass Market,36-45,F,Southeast,Charlotte,Super-Prime,7900.0,2019-01-24,1
+CH_01599,Student,18-25,F,Midwest,Detroit,Subprime,1000.0,2023-07-18,1
+CH_01600,Mass Market,60+,F,West,Seattle,Prime,5900.0,2016-02-18,1
+CH_01601,Small Business,26-35,F,Southeast,Atlanta,Prime,14100.0,2016-06-19,1
+CH_01602,Mass Market,36-45,F,Midwest,Chicago,Super-Prime,8500.0,2020-01-21,1
+CH_01603,Affluent,36-45,F,Midwest,Minneapolis,Near-Prime,15400.0,2023-07-31,1
+CH_01604,Student,18-25,F,Southwest,Dallas,Near-Prime,1600.0,2018-03-21,1
+CH_01605,Mass Market,60+,M,Southwest,Dallas,Super-Prime,6700.0,2022-02-23,1
+CH_01606,Mass Market,18-25,F,Southwest,Houston,Prime,6200.0,2021-07-07,1
+CH_01607,Premium,46-60,M,Northeast,New York,Subprime,12400.0,2017-02-28,1
+CH_01608,Mass Market,46-60,F,Midwest,Chicago,Subprime,2800.0,2018-04-16,1
+CH_01609,Mass Market,60+,F,West,Los Angeles,Super-Prime,8800.0,2020-12-18,1
+CH_01610,Mass Market,36-45,F,Southeast,Miami,Prime,5900.0,2019-10-31,1
+CH_01611,Mass Market,26-35,M,West,Los Angeles,Prime,7500.0,2017-11-20,1
+CH_01612,Student,26-35,F,Southeast,Miami,Super-Prime,2600.0,2017-08-05,1
+CH_01613,Student,18-25,M,Midwest,Chicago,Near-Prime,1600.0,2020-06-06,1
+CH_01614,Mass Market,36-45,F,Midwest,Chicago,,5300.0,2022-08-02,1
+CH_01615,Small Business,46-60,Other,Southeast,Miami,Prime,17800.0,2019-04-14,1
+CH_01616,Mass Market,26-35,F,West,San Francisco,Super-Prime,9600.0,2023-05-12,1
+CH_01617,Mass Market,36-45,F,Northeast,Boston,Near-Prime,5100.0,2021-04-22,1
+CH_01618,Affluent,46-60,M,Midwest,Chicago,Prime,19400.0,2019-03-17,1
+CH_01619,Premium,36-45,F,Midwest,Detroit,Near-Prime,20900.0,2021-08-15,1
+CH_01620,Mass Market,36-45,F,West,Seattle,Near-Prime,4100.0,2019-07-27,1
+CH_01621,Mass Market,60+,M,Midwest,Detroit,Super-Prime,9500.0,2022-01-07,1
+CH_01622,Affluent,46-60,F,West,Los Angeles,Subprime,7300.0,2023-10-25,1
+CH_01623,Student,26-35,F,West,Los Angeles,Subprime,1200.0,2022-04-07,0
+CH_01624,Mass Market,26-35,F,Southeast,Miami,Super-Prime,7600.0,2017-02-16,1
+CH_01625,Mass Market,60+,F,West,Seattle,Prime,7200.0,2016-07-27,1
+CH_01626,Student,18-25,M,West,San Francisco,Prime,2000.0,2022-06-07,1
+CH_01627,Mass Market,36-45,M,Southeast,Atlanta,Super-Prime,9800.0,2022-09-27,1
+CH_01628,Mass Market,36-45,M,Midwest,Minneapolis,Near-Prime,3600.0,2020-07-05,1
+CH_01629,Mass Market,46-60,F,Southeast,Miami,Prime,6100.0,2017-12-12,1
+CH_01630,Mass Market,60+,M,Southwest,Dallas,Near-Prime,5200.0,2023-01-02,1
+CH_01631,Mass Market,46-60,M,Northeast,Boston,Subprime,2800.0,2019-07-26,1
+CH_01632,Small Business,36-45,F,Southwest,Dallas,Prime,14900.0,2018-04-29,1
+CH_01633,Affluent,26-35,M,Southeast,Miami,Near-Prime,15400.0,2018-11-29,1
+CH_01634,Affluent,36-45,M,Midwest,Minneapolis,Super-Prime,27200.0,2018-05-10,1
+CH_01635,Premium,36-45,M,Northeast,New York,Super-Prime,34400.0,2018-03-31,1
+CH_01636,Mass Market,18-25,F,Southwest,Phoenix,Super-Prime,8500.0,2018-08-04,1
+CH_01637,Mass Market,36-45,F,Midwest,Chicago,Near-Prime,4000.0,2021-05-12,1
+CH_01638,Premium,46-60,M,Southwest,Dallas,Near-Prime,20100.0,2016-02-18,1
+CH_01639,Mass Market,46-60,M,Southeast,Charlotte,Super-Prime,8600.0,2018-11-20,1
+CH_01640,Student,26-35,F,Northeast,Boston,Prime,1800.0,2017-05-08,1
+CH_01641,Student,18-25,F,Southeast,Charlotte,Prime,2100.0,2021-02-25,1
+CH_01642,Mass Market,36-45,M,West,Seattle,Super-Prime,7300.0,2023-11-29,1
+CH_01643,Mass Market,18-25,F,Northeast,Philadelphia,Near-Prime,5200.0,2022-04-07,1
+CH_01644,Mass Market,26-35,F,Southwest,Dallas,Subprime,3200.0,2017-12-24,1
+CH_01645,Mass Market,36-45,M,Northeast,New York,Prime,5700.0,2020-01-30,1
+CH_01646,Mass Market,26-35,F,Southwest,Dallas,Prime,7700.0,2016-02-27,1
+CH_01647,Mass Market,18-25,F,Northeast,Boston,Near-Prime,5100.0,2019-04-14,1
+CH_01648,Student,18-25,F,Midwest,Detroit,Prime,1900.0,2018-03-20,1
+CH_01649,Small Business,36-45,M,Southeast,Charlotte,Super-Prime,25000.0,2019-12-28,1
+CH_01650,Student,18-25,F,Northeast,New York,Prime,1900.0,2019-04-01,1
+CH_01651,Mass Market,26-35,M,Southeast,Atlanta,Near-Prime,4100.0,2021-06-06,1
+CH_01652,Mass Market,36-45,Other,Southeast,Miami,Prime,6200.0,2020-05-10,Y
+CH_01653,Mass Market,36-45,M,Midwest,Detroit,Super-Prime,7000.0,2023-06-20,1
+CH_01654,Mass Market,36-45,M,West,Seattle,Super-Prime,-8800.0,2016-07-18,1
+CH_01655,Premium,46-60,M,Midwest,Chicago,Near-Prime,23500.0,2023-07-07,0
+CH_01656,Mass Market,18-25,F,West,Los Angeles,Super-Prime,9600.0,2022-04-15,1
+CH_01657,Mass Market,60+,M,Midwest,Minneapolis,Prime,5700.0,2021-09-01,1
+CH_01658,Small Business,18-25,M,Northeast,Boston,Prime,14100.0,2022-07-26,1
+CH_01659,Mass Market,36-45,M,Northeast,Philadelphia,Near-Prime,4200.0,2016-05-26,1
+CH_01660,Mass Market,26-35,F,Southeast,Miami,Subprime,2600.0,2017-09-11,1
+CH_01661,Mass Market,36-45,F,Southeast,Atlanta,Prime,7800.0,2016-01-03,1
+CH_01662,Affluent,26-35,M,West,Seattle,Near-Prime,14400.0,2022-05-08,1
+CH_01663,Student,26-35,F,Southwest,Houston,Near-Prime,1700.0,2018-10-27,1
+CH_01664,Mass Market,26-35,M,Midwest,Chicago,Super-Prime,9100.0,2018-11-15,1
+CH_01665,Small Business,36-45,F,Midwest,Chicago,Near-Prime,10200.0,2020-11-08,1
+CH_01666,Small Business,26-35,M,Southeast,Atlanta,Super-Prime,17500.0,2019-05-14,1
+CH_01667,Small Business,18-25,M,Midwest,Chicago,Prime,16000.0,2021-01-25,1
+CH_01668,Mass Market,26-35,F,Northeast,Philadelphia,Super-Prime,9400.0,2023-06-13,1
+CH_01669,Mass Market,36-45,F,Northeast,Boston,Near-Prime,4200.0,2018-08-22,1
+CH_01670,Small Business,36-45,M,Southeast,Atlanta,Prime,12900.0,2023-02-03,1
+CH_01671,Mass Market,60+,F,Northeast,New York,Prime,6900.0,2020-03-26,1
+CH_01672,Affluent,46-60,F,Southwest,Dallas,Super-Prime,20600.0,2018-12-25,1
+CH_01673,Student,46-60,M,Northeast,Philadelphia,Near-Prime,1500.0,2023-04-24,1
+CH_01674,Mass Market,26-35,F,Northeast,Boston,Near-Prime,3500.0,2019-11-18,1
+CH_01675,Student,26-35,M,West,San Francisco,Super-Prime,2700.0,2017-01-06,1
+CH_01676,Premium,46-60,F,West,Seattle,Subprime,15000.0,2018-04-12,1
+CH_01677,Student,18-25,F,Midwest,Minneapolis,Prime,2500.0,2022-09-22,1
+CH_01678,Mass Market,60+,M,Midwest,Chicago,Subprime,3400.0,2020-02-06,1
+CH_01679,Small Business,36-45,F,Southwest,Phoenix,Subprime,6300.0,2020-06-14,1
+CH_01680,Affluent,46-60,F,Northeast,Philadelphia,Prime,21300.0,2021-06-03,1
+CH_01681,Student,18-25,M,Southeast,Atlanta,Prime,2400.0,2017-07-18,1
+CH_01682,Small Business,18-25,M,Northeast,Philadelphia,Prime,17700.0,2016-09-26,yes
+CH_01683,Student,18-25,M,Southeast,Miami,Prime,2500.0,2019-07-03,1
+CH_01684,Mass Market,36-45,M,West,Los Angeles,Prime,7300.0,2023-04-26,1
+CH_01685,Mass Market,60+,F,Southwest,Dallas,Super-Prime,7200.0,2017-01-04,1
+CH_01686,Mass Market,46-60,F,West,San Francisco,Near-Prime,4300.0,2021-09-19,1
+CH_01687,Affluent,18-25,M,Southwest,Phoenix,Near-Prime,12300.0,2023-10-15,0
+CH_01688,Affluent,18-25,M,Midwest,Minneapolis,Near-Prime,13100.0,2016-10-08,1
+CH_01689,Affluent,18-25,M,Southwest,Dallas,Prime,22600.0,2017-01-21,1
+CH_01690,Mass Market,36-45,F,Southwest,Dallas,Near-Prime,4700.0,2022-11-29,1
+CH_01691,Student,18-25,F,Midwest,Detroit,Prime,1900.0,2016-11-11,1
+CH_01692,Small Business,46-60,F,Southeast,Charlotte,Prime,19700.0,2021-11-30,1
+CH_01693,Mass Market,36-45,M,Midwest,Minneapolis,Prime,7100.0,2022-05-04,1
+CH_01694,Student,26-35,M,Southeast,Charlotte,Super-Prime,2400.0,2018-06-28,1
+CH_01695,Affluent,26-35,F,Midwest,Detroit,Prime,22200.0,2018-04-27,1
+CH_01696,Affluent,36-45,F,Northeast,New York,Prime,17600.0,2020-02-23,1
+CH_01697,Mass Market,18-25,F,Midwest,Minneapolis,Near-Prime,4500.0,2020-01-11,1
+CH_01698,Student,26-35,F,Southeast,Charlotte,Prime,2100.0,2022-11-03,1
+CH_01699,Premium,26-35,M,Southeast,Miami,Near-Prime,27200.0,2020-09-16,1
+CH_01700,Student,18-25,M,Midwest,Detroit,Super-Prime,2400.0,2023-09-13,1
+CH_01701,Small Business,26-35,F,Northeast,New York,Prime,15300.0,2017-11-27,1
+CH_01702,Premium,46-60,M,West,Los Angeles,Near-Prime,24600.0,2018-03-27,1
+CH_01703,Mass Market,18-25,Other,Midwest,Chicago,Near-Prime,5300.0,2017-12-01,1
+CH_01704,Affluent,36-45,F,Southeast,Miami,Prime,15700.0,2021-03-04,1
+CH_01705,Mass Market,46-60,F,Northeast,New York,Super-Prime,7100.0,2016-04-07,1
+CH_01706,Premium,46-60,M,West,Los Angeles,Near-Prime,27500.0,2022-11-04,1
+CH_01707,Mass Market,26-35,F,Southwest,Dallas,Near-Prime,5100.0,2022-02-20,1
+CH_01708,Mass Market,18-25,M,Southeast,Charlotte,Prime,6000.0,2023-11-10,1
+CH_01709,Small Business,36-45,M,Southeast,Miami,Super-Prime,19500.0,2023-08-16,1
+CH_01710,Mass Market,26-35,F,Southwest,Phoenix,Super-Prime,8100.0,2016-07-24,1
+CH_01711,Student,18-25,F,West,San Francisco,Near-Prime,1600.0,2021-12-12,1
+CH_01712,Mass Market,26-35,M,Southeast,Atlanta,Prime,6700.0,2020-01-03,1
+CH_01713,Premium,36-45,F,Northeast,New York,Super-Prime,46700.0,2021-11-06,0
+CH_01714,Small Business,18-25,M,Northeast,Boston,Prime,13300.0,2022-12-12,1
+CH_01715,Mass Market,36-45,M,Northeast,New York,Prime,7400.0,2020-08-21,1
+CH_01716,Student,18-25,M,Southwest,Phoenix,Prime,1700.0,2016-01-10,1
+CH_01717,Mass Market,36-45,M,West,Seattle,Prime,7600.0,2022-11-17,1
+CH_01718,Affluent,18-25,M,West,Seattle,Near-Prime,10500.0,2019-06-24,1
+CH_01719,Affluent,60+,M,Southwest,Dallas,,7500.0,2019-08-25,0
+CH_01720,Small Business,36-45,F,Northeast,Boston,Prime,14200.0,2020-08-24,yes
+CH_01721,Mass Market,26-35,F,West,Los Angeles,Subprime,2700.0,2023-04-02,1
+CH_01722,Mass Market,18-25,F,Southeast,Miami,Prime,6200.0,2020-03-09,1
+CH_01723,Student,18-25,F,Southeast,Miami,Super-Prime,2900.0,2017-08-26,1
+CH_01724,Affluent,26-35,F,Southwest,Phoenix,Super-Prime,27900.0,2021-10-29,1
+CH_01725,Affluent,26-35,F,Northeast,Philadelphia,Subprime,9100.0,2021-01-12,1
+CH_01726,Mass Market,46-60,F,West,San Francisco,Subprime,3100.0,2016-07-09,1
+CH_01727,Mass Market,36-45,F,West,San Francisco,Prime,6000.0,2020-03-27,1
+CH_01728,Small Business,26-35,F,Southwest,Dallas,Prime,18700.0,2022-03-31,1
+CH_01729,Mass Market,36-45,M,Southwest,Houston,Near-Prime,3700.0,2023-01-12,1
+CH_01730,Mass Market,26-35,M,Southeast,Miami,Super-Prime,7500.0,2018-04-02,1
+CH_01731,Premium,60+,M,Northeast,Philadelphia,Near-Prime,18900.0,2020-02-26,True
+CH_01732,Mass Market,18-25,M,Southwest,Dallas,Subprime,2700.0,2022-07-22,1
+CH_01733,Student,18-25,M,Midwest,Chicago,Prime,2200.0,2020-08-22,1
+CH_01734,Mass Market,46-60,M,West,San Francisco,Prime,5400.0,2019-05-03,1
+CH_01735,Small Business,18-25,F,Northeast,New York,Prime,13600.0,2017-06-19,1
+CH_01736,Student,18-25,Other,Southeast,Atlanta,Prime,2400.0,2016-05-04,1
+CH_01737,Small Business,26-35,F,Southeast,Atlanta,Super-Prime,17300.0,2021-06-27,1
+CH_01738,Mass Market,46-60,M,Southwest,Phoenix,Subprime,3200.0,2023-09-01,1
+CH_01739,Affluent,36-45,M,Southwest,Phoenix,Prime,17600.0,2020-10-11,1
+CH_01740,Student,18-25,F,West,Seattle,Near-Prime,1700.0,2022-03-17,1
+CH_01741,Mass Market,46-60,M,Southeast,Miami,Prime,7100.0,2021-05-21,1
+CH_01742,Mass Market,46-60,F,Midwest,Detroit,Prime,5200.0,2018-10-07,1
+CH_01743,Mass Market,36-45,F,Northeast,Philadelphia,Prime,7600.0,2020-02-27,1
+CH_01744,Premium,36-45,F,Southeast,Atlanta,Near-Prime,22100.0,2018-02-23,1
+CH_01745,Student,18-25,F,Southeast,Miami,Super-Prime,2400.0,2017-10-10,1
+CH_01746,Affluent,26-35,F,Midwest,Minneapolis,Prime,20300.0,2020-09-06,1
+CH_01747,Student,26-35,M,Midwest,Detroit,Super-Prime,2900.0,2021-02-19,1
+CH_01748,Affluent,18-25,M,Southeast,Atlanta,Prime,17200.0,2023-11-08,1
+CH_01749,Mass Market,26-35,F,Southwest,Houston,Super-Prime,7600.0,2017-11-17,1
+CH_01750,Mass Market,46-60,M,West,Seattle,Prime,5500.0,2018-04-22,1
+CH_01751,Affluent,26-35,F,Southeast,Atlanta,Prime,19600.0,2017-04-27,1
+CH_01752,Mass Market,26-35,F,Southeast,Miami,Prime,7800.0,2023-07-17,1
+CH_01753,Small Business,26-35,M,Southwest,Dallas,Super-Prime,20000.0,2022-03-20,1
+CH_01754,Student,18-25,M,Southwest,Dallas,Prime,2600.0,2018-08-17,1
+CH_01755,Mass Market,46-60,F,West,Seattle,Prime,5600.0,2023-09-15,1
+CH_01756,Affluent,18-25,F,Northeast,Boston,Prime,21300.0,2021-08-07,1
+CH_01757,Mass Market,18-25,M,Midwest,Chicago,Prime,7700.0,2019-10-15,1
+CH_01758,Premium,36-45,M,West,Los Angeles,Prime,35700.0,2019-01-13,1
+CH_01759,Small Business,60+,F,Southeast,Atlanta,Prime,13700.0,2020-07-11,1
+CH_01760,Premium,36-45,F,Southeast,Charlotte,Prime,30500.0,2016-09-04,1
+CH_01761,Mass Market,60+,F,West,Seattle,Prime,5300.0,2017-05-14,1
+CH_01762,Mass Market,46-60,M,Northeast,New York,Prime,6800.0,2023-06-12,1
+CH_01763,Mass Market,26-35,M,Southwest,Dallas,Super-Prime,10000.0,2017-08-23,1
+CH_01764,Mass Market,46-60,M,West,Seattle,Near-Prime,4300.0,2017-04-21,1
+CH_01765,Mass Market,36-45,F,Northeast,Philadelphia,Near-Prime,3800.0,2022-11-03,1
+CH_01766,Mass Market,36-45,M,Southwest,Phoenix,Near-Prime,4100.0,2023-07-07,1
+CH_01767,Premium,36-45,M,Midwest,Minneapolis,Prime,34000.0,2022-07-04,1
+CH_01768,Mass Market,46-60,F,West,Seattle,Prime,6700.0,2016-10-27,1
+CH_01769,Mass Market,46-60,M,West,Los Angeles,Prime,5700.0,2022-09-03,1
+CH_01770,Small Business,46-60,F,West,Seattle,Near-Prime,12700.0,2018-02-14,1
+CH_01771,Affluent,60+,F,Northeast,Philadelphia,Super-Prime,19500.0,2016-02-01,Y
+CH_01772,Student,18-25,M,Southwest,Dallas,Prime,2200.0,2023-04-29,1
+CH_01773,Affluent,46-60,F,West,San Francisco,Prime,18200.0,2018-02-16,1
+CH_01774,Small Business,46-60,Other,Southwest,Houston,Subprime,6600.0,2021-03-28,1
+CH_01775,Affluent,26-35,M,Midwest,Minneapolis,Subprime,9600.0,2016-08-02,1
+CH_01776,Affluent,18-25,F,Northeast,Philadelphia,Subprime,9700.0,2017-07-04,1
+CH_01777,Student,18-25,F,West,San Francisco,Prime,2100.0,2023-01-02,1
+CH_01778,Mass Market,46-60,M,Northeast,Boston,Prime,7300.0,2020-09-16,1
+CH_01779,Mass Market,26-35,F,Southeast,Charlotte,Near-Prime,4500.0,2023-12-11,1
+CH_01780,Mass Market,46-60,M,West,San Francisco,Near-Prime,4100.0,2017-06-08,1
+CH_01781,Mass Market,18-25,F,West,Seattle,Subprime,3700.0,2023-01-31,1
+CH_01782,Student,18-25,F,West,San Francisco,,2500.0,2022-12-15,1
+CH_01783,Mass Market,36-45,M,Midwest,Chicago,Subprime,2600.0,2023-05-08,1
+CH_01784,Mass Market,18-25,F,Northeast,New York,Near-Prime,5400.0,2016-05-24,1
+CH_01785,Mass Market,46-60,M,Midwest,Minneapolis,Subprime,3500.0,2016-10-30,1
+CH_01786,Small Business,26-35,M,Northeast,Philadelphia,Prime,13700.0,2020-03-19,1
+CH_01787,Mass Market,60+,F,West,San Francisco,Super-Prime,8200.0,2016-12-02,1
+CH_01788,Affluent,26-35,M,Midwest,Detroit,Prime,15000.0,2016-07-03,Y
+CH_01789,Small Business,60+,M,Southeast,Atlanta,Subprime,8200.0,2022-06-15,1
+CH_01790,Mass Market,36-45,M,Northeast,Philadelphia,Super-Prime,9700.0,2021-07-12,1
+CH_01791,Student,18-25,F,Southeast,Charlotte,Super-Prime,2500.0,2022-09-17,1
+CH_01792,Mass Market,18-25,F,West,Seattle,Prime,6500.0,2023-06-11,1
+CH_01793,Mass Market,18-25,M,Southwest,Houston,Subprime,2700.0,2017-02-18,1
+CH_01794,Affluent,36-45,M,Northeast,New York,Prime,19200.0,2022-08-11,1
+CH_01795,Small Business,46-60,M,Northeast,New York,Super-Prime,23600.0,2016-05-07,1
+CH_01796,Mass_Market,26-35,M,Southeast,Charlotte,Super-Prime,7200.0,2018-12-15,True
+CH_01797,Affluent,36-45,M,Northeast,Boston,Prime,19300.0,2018-05-14,1
+CH_01798,Mass Market,36-45,F,West,San Francisco,Prime,6100.0,2017-11-19,1
+CH_01799,Affluent,36-45,M,Southwest,Phoenix,Super-Prime,26400.0,2021-09-18,1
+CH_01800,Affluent,36-45,F,Northeast,New York,Subprime,9800.0,2016-12-17,1
+CH_01801,Affluent,36-45,F,Southwest,Phoenix,Near-Prime,14300.0,2022-06-08,1
+CH_01802,Affluent,46-60,M,Southeast,Atlanta,Super-Prime,22500.0,2022-12-12,1
+CH_01803,Mass Market,60+,M,Southeast,Miami,Near-Prime,4700.0,2021-04-17,1
+CH_01804,Affluent,26-35,F,Midwest,Chicago,Prime,20100.0,2016-08-23,Y
+CH_01805,Affluent,18-25,M,Northeast,Philadelphia,Near-Prime,14200.0,2020-09-29,0
+CH_01806,Affluent,18-25,M,Midwest,Detroit,Near-Prime,13600.0,2020-12-31,1
+CH_01807,Mass Market,36-45,M,West,Los Angeles,Subprime,3600.0,2018-12-19,1
+CH_01808,Mass Market,26-35,M,West,Los Angeles,Prime,5800.0,2018-12-02,Y
+CH_01809,Mass Market,60+,F,Southeast,Charlotte,Prime,5200.0,2019-09-24,1
+CH_01810,Mass Market,36-45,M,Southwest,Dallas,Prime,7800.0,2023-12-02,1
+CH_01811,Mass Market,36-45,F,Northeast,New York,Near-Prime,3600.0,2016-01-11,1
+CH_01812,Mass Market,46-60,F,Midwest,Chicago,Super-Prime,9600.0,2020-01-18,1
+CH_01813,Student,18-25,F,Southeast,Charlotte,Prime,2200.0,2018-07-09,1
+CH_01814,Mass Market,46-60,F,Midwest,Minneapolis,Super-Prime,9700.0,2020-05-13,1
+CH_01815,Small Business,18-25,M,Northeast,Boston,Prime,17000.0,2016-01-12,1
+CH_01816,Affluent,36-45,F,West,San Francisco,Subprime,10300.0,2023-04-20,1
+CH_01817,Student,26-35,M,West,Seattle,Super-Prime,2900.0,2019-08-20,1
+CH_01818,Mass Market,46-60,F,Southeast,Charlotte,Super-Prime,8300.0,2023-09-17,1
+CH_01819,Affluent,46-60,F,Southwest,Phoenix,Subprime,8500.0,2017-03-24,1
+CH_01820,Affluent,26-35,M,Northeast,Philadelphia,Prime,14700.0,2020-08-22,1
+CH_01821,Premium,46-60,M,Southwest,Dallas,Prime,29400.0,2021-05-28,1
+CH_01822,Affluent,36-45,M,Southeast,Charlotte,Near-Prime,15700.0,2022-05-01,1
+CH_01823,Affluent,36-45,M,Northeast,Boston,Prime,17000.0,2016-01-27,1
+CH_01824,Affluent,18-25,F,Southwest,Houston,Near-Prime,14600.0,2021-01-17,1
+CH_01825,Student,18-25,M,Midwest,Chicago,Subprime,1000.0,2017-03-05,1
+CH_01826,Mass Market,36-45,M,Midwest,Detroit,Super-Prime,7500.0,2019-05-26,1
+CH_01827,Affluent,18-25,F,Midwest,Minneapolis,Prime,22900.0,2016-06-04,1
+CH_01828,Affluent,46-60,M,Northeast,Boston,Super-Prime,19100.0,2016-06-15,1
+CH_01829,Premium,46-60,M,Northeast,Philadelphia,Prime,34200.0,2022-02-04,1
+CH_01830,Affluent,60+,M,Midwest,Minneapolis,Super-Prime,23400.0,2021-09-16,0
+CH_01831,Mass Market,18-25,M,Southwest,Dallas,Prime,5300.0,2023-02-13,1
+CH_01832,Premium,60+,M,Northeast,Philadelphia,Prime,28900.0,2021-07-27,1
+CH_01833,Mass Market,18-25,F,Southeast,Charlotte,Near-Prime,4900.0,2020-09-26,Y
+CH_01834,Mass Market,36-45,Other,Midwest,Detroit,Prime,5400.0,2016-12-05,1
+CH_01835,Mass Market,46-60,F,Southwest,Houston,Prime,7300.0,2022-01-31,1
+CH_01836,Mass Market,18-25,F,West,Los Angeles,Prime,6800.0,2017-10-30,1
+CH_01837,Mass Market,18-25,F,Southeast,Charlotte,Prime,5300.0,2016-11-05,1
+CH_01838,Mass Market,18-25,M,Midwest,Minneapolis,Near-Prime,4100.0,2021-10-27,1
+CH_01839,Student,18-25,Other,Midwest,Chicago,Super-Prime,2200.0,2020-09-04,1
+CH_01840,Student,26-35,M,Southeast,Atlanta,Super-Prime,3000.0,2017-03-10,1
+CH_01841,Mass Market,18-25,M,Northeast,New York,Prime,6600.0,2020-05-14,1
+CH_01842,Affluent,18-25,Other,Northeast,Boston,Prime,14700.0,2021-06-30,1
+CH_01843,Mass Market,36-45,M,West,Seattle,Prime,6600.0,2019-12-20,1
+CH_01844,Premium,36-45,F,Northeast,Boston,Prime,32800.0,2021-09-16,1
+CH_01845,Mass Market,46-60,M,Southwest,Dallas,Prime,6900.0,2020-01-05,1
+CH_01846,Affluent,60+,F,Midwest,Minneapolis,Prime,15000.0,2018-10-23,1
+CH_01847,Mass Market,46-60,F,Southeast,Miami,Subprime,2500.0,2017-10-11,1
+CH_01848,Affluent,46-60,F,West,Los Angeles,Near-Prime,12300.0,2018-01-20,1
+CH_01849,Mass Market,36-45,F,Southwest,Phoenix,Super-Prime,8900.0,2022-06-08,1
+CH_01850,Student,26-35,M,Northeast,New York,Prime,2300.0,2018-12-19,1
+CH_01851,Mass Market,26-35,Other,Southwest,Houston,Subprime,2800.0,2021-09-11,1
+CH_01852,Small Business,18-25,F,Midwest,Chicago,Near-Prime,10000.0,2018-11-09,1
+CH_01853,Affluent,36-45,M,Southeast,Miami,Prime,20400.0,2020-03-06,1
+CH_01854,Student,18-25,F,Southwest,Houston,Prime,1700.0,2020-10-29,1
+CH_01855,Small Business,46-60,F,Southwest,Houston,Prime,16900.0,2019-10-19,0
+CH_01856,Premium,46-60,F,Southeast,Charlotte,Prime,31900.0,2021-11-30,1
+CH_01857,Mass Market,60+,F,West,San Francisco,Super-Prime,7200.0,2023-05-08,1
+CH_01858,Mass Market,26-35,F,Southwest,Phoenix,Near-Prime,4600.0,2022-11-08,1
+CH_01859,Mass Market,36-45,F,Midwest,Minneapolis,Super-Prime,7200.0,2023-04-30,1
+CH_01860,Mass Market,46-60,F,Northeast,Boston,Near-Prime,4600.0,2016-03-28,1
+CH_01861,Affluent,26-35,F,Southeast,Atlanta,Prime,16000.0,2022-01-14,1
+CH_01862,Premium,36-45,M,Midwest,Chicago,Subprime,15100.0,2021-10-11,1
+CH_01863,Premium,46-60,F,Southwest,Houston,Subprime,15900.0,2019-04-13,1
+CH_01864,Affluent,60+,F,Midwest,Minneapolis,Subprime,7200.0,2018-07-01,1
+CH_01865,Affluent,46-60,M,Southwest,Houston,Subprime,9500.0,2016-06-03,1
+CH_01866,Small Business,18-25,F,Southeast,Charlotte,Super-Prime,23100.0,2022-09-02,1
+CH_01867,Premium,36-45,M,Southwest,Dallas,Prime,39600.0,2022-09-06,1
+CH_01868,Mass Market,36-45,F,West,Los Angeles,Super-Prime,7100.0,2016-08-07,1
+CH_01869,Affluent,26-35,M,Southwest,Phoenix,Prime,16400.0,2020-08-18,1
+CH_01870,Small Business,36-45,M,Southwest,Houston,Prime,15100.0,2020-05-20,1
+CH_01871,Mass Market,26-35,M,West,Seattle,Near-Prime,5300.0,2017-05-15,1
+CH_01872,Mass Market,18-25,M,Northeast,New York,Prime,6200.0,2020-05-12,1
+CH_01873,Premium,36-45,F,Southwest,Phoenix,Prime,30100.0,2022-06-16,1
+CH_01874,Premium,26-35,F,West,Seattle,Super-Prime,46000.0,2018-08-06,1
+CH_01875,Small Business,36-45,F,Midwest,Detroit,Super-Prime,16600.0,2021-10-09,1
+CH_01876,Student,18-25,M,Northeast,Boston,Near-Prime,1500.0,2023-09-19,1
+CH_01877,Mass Market,46-60,F,West,Seattle,Prime,6300.0,2019-08-14,1
+CH_01878,Mass Market,26-35,F,Northeast,Boston,Prime,6800.0,2016-11-06,1
+CH_01879,Affluent,46-60,M,Southeast,Atlanta,Prime,20800.0,2018-05-13,1
+CH_01880,Affluent,18-25,F,Northeast,Philadelphia,Near-Prime,12100.0,2017-01-31,1
+CH_01881,Affluent,36-45,F,Midwest,Chicago,Prime,20000.0,2018-10-21,1
+CH_01882,Affluent,26-35,M,Southeast,Miami,Super-Prime,24000.0,2021-02-14,1
+CH_01883,Mass Market,26-35,F,Midwest,Chicago,Near-Prime,3800.0,2017-08-11,1
+CH_01884,Student,18-25,M,West,Seattle,Prime,2500.0,2020-02-03,1
+CH_01885,Mass Market,46-60,M,Midwest,Minneapolis,Subprime,3400.0,2023-12-09,1
+CH_01886,Mass Market,60+,M,Midwest,Detroit,,9700.0,2018-02-07,1
+CH_01887,Mass Market,26-35,F,West,Los Angeles,Subprime,3400.0,2022-12-31,1
+CH_01888,Mass Market,26-35,F,West,Los Angeles,,4000.0,2018-06-02,1
+CH_01889,Small Business,46-60,M,Northeast,Boston,Near-Prime,11100.0,2020-11-18,1
+CH_01890,Mass Market,36-45,M,Northeast,Philadelphia,Super-Prime,7800.0,2017-04-01,1
+CH_01891,Mass Market,26-35,M,Southwest,Dallas,Prime,5200.0,17-Feb-2018,1
+CH_01892,Student,18-25,F,West,Seattle,Subprime,1000.0,2022-11-25,1
+CH_01893,Affluent,36-45,F,Midwest,Detroit,Near-Prime,12200.0,2020-09-09,1
+CH_01894,Mass Market,36-45,F,Northeast,Philadelphia,Prime,5100.0,2020-07-12,1
+CH_01895,Mass Market,26-35,F,Southwest,Houston,Prime,7500.0,2020-01-23,1
+CH_01896,Mass Market,36-45,F,Southwest,Phoenix,Subprime,2600.0,2017-12-12,1
+CH_01897,Affluent,26-35,M,Midwest,Detroit,Super-Prime,23800.0,2023-05-23,1
+CH_01898,Mass Market,46-60,F,West,Los Angeles,Near-Prime,5100.0,2019-02-16,1
+CH_01899,Mass Market,26-35,M,Southwest,Dallas,Prime,6800.0,2016-02-03,1
+CH_01900,Mass Market,46-60,M,Southwest,Dallas,Near-Prime,3900.0,2023-03-18,1
+CH_01901,Affluent,46-60,F,Southwest,Dallas,Prime,19800.0,2016-05-15,1
+CH_01902,Mass Market,46-60,M,Southwest,Houston,Super-Prime,9100.0,2023-01-20,1
+CH_01903,Small Business,18-25,M,Midwest,Minneapolis,Prime,19100.0,2018-02-11,1
+CH_01904,Mass Market,26-35,F,Midwest,Minneapolis,Prime,6000.0,2016-07-19,1
+CH_01905,Affluent,36-45,F,Southwest,Phoenix,Super-Prime,18900.0,2017-10-02,1
+CH_01906,Mass Market,36-45,M,Midwest,Detroit,Super-Prime,8600.0,2021-03-15,1
+CH_01907,Mass Market,60+,M,Midwest,Detroit,Prime,5700.0,2020-05-04,1
+CH_01908,Mass Market,26-35,M,Northeast,Philadelphia,Prime,7300.0,2017-03-20,1
+CH_01909,Student,26-35,Other,Southwest,Dallas,Super-Prime,2900.0,2018-05-22,1
+CH_01910,Small Business,26-35,F,Southwest,Phoenix,Subprime,8800.0,2017-09-04,1
+CH_01911,Mass Market,26-35,M,Southeast,Charlotte,Subprime,3700.0,2021-03-12,1
+CH_01912,Mass Market,18-25,M,Southeast,Charlotte,Near-Prime,4700.0,2022-11-15,1
+CH_01913,Small Business,46-60,M,Southeast,Atlanta,Super-Prime,24500.0,2018-01-11,1
+CH_01914,Affluent,26-35,M,West,Seattle,Near-Prime,13900.0,2023-02-13,1
+CH_01915,Mass Market,26-35,M,West,Los Angeles,Near-Prime,3900.0,2019-03-31,1
+CH_01916,Mass Market,46-60,M,Midwest,Detroit,Prime,7300.0,2016-08-28,1
+CH_01917,Affluent,36-45,F,Southeast,Atlanta,Near-Prime,14200.0,2018-07-25,1
+CH_01918,Student,18-25,M,Southwest,Houston,Near-Prime,1800.0,2022-12-13,1
+CH_01919,Affluent,18-25,F,Midwest,Detroit,Prime,16700.0,2022-06-06,1
+CH_01920,Premium,36-45,M,West,Seattle,Near-Prime,21300.0,2021-10-17,1
+CH_01921,Affluent,26-35,M,Northeast,Boston,Super-Prime,27100.0,2019-03-04,1
+CH_01922,Mass Market,26-35,M,Northeast,New York,Near-Prime,3600.0,2022-03-03,1
+CH_01923,Mass Market,36-45,F,Midwest,Minneapolis,Super-Prime,8700.0,2021-08-25,1
+CH_01924,Mass Market,26-35,M,Northeast,New York,Prime,6600.0,2022-04-19,1
+CH_01925,Mass Market,36-45,F,Midwest,Minneapolis,Near-Prime,3900.0,2020-06-08,1
+CH_01926,Mass Market,26-35,F,Southwest,Phoenix,Subprime,2600.0,2020-01-13,1
+CH_01927,Mass Market,26-35,F,Northeast,New York,Prime,7400.0,2023-09-09,1
+CH_01928,Student,18-25,M,Midwest,Minneapolis,Prime,1700.0,2023-07-13,1
+CH_01929,Mass Market,26-35,F,Southwest,Phoenix,Near-Prime,5000.0,2020-04-06,1
+CH_01930,Mass Market,18-25,Other,West,Los Angeles,Super-Prime,9000.0,2017-08-05,False
+CH_01931,Affluent,26-35,F,Midwest,Minneapolis,Prime,20100.0,2019-04-03,1
+CH_01932,Affluent,60+,M,Northeast,New York,Super-Prime,22800.0,2020-01-06,1
+CH_01933,Student,26-35,M,Midwest,Detroit,Near-Prime,1200.0,2021-05-21,1
+CH_01934,Student,18-25,M,Midwest,Detroit,Near-Prime,1700.0,2018-07-14,1
+CH_01935,Student,18-25,M,Southwest,Houston,Prime,1800.0,2016-05-11,1
+CH_01936,Mass Market,36-45,M,Midwest,Minneapolis,Near-Prime,4100.0,2022-07-17,1
+CH_01937,Mass Market,46-60,M,Southeast,Charlotte,Near-Prime,5400.0,2023-07-19,1
+CH_01938,Affluent,26-35,M,Southwest,Houston,Subprime,8200.0,2016-08-28,1
+CH_01939,Mass Market,26-35,F,Midwest,Detroit,Subprime,2800.0,2018-07-14,1
+CH_01940,Mass Market,26-35,F,Northeast,Boston,Prime,7800.0,2019-06-13,1
+CH_01941,Mass Market,18-25,M,Midwest,Chicago,Near-Prime,3700.0,2022-01-18,1
+CH_01942,Mass Market,26-35,M,West,Los Angeles,Super-Prime,7000.0,2022-02-24,1
+CH_01943,Mass Market,46-60,M,Southwest,Dallas,Near-Prime,4400.0,2018-09-24,1
+CH_01944,Mass Market,60+,M,Southeast,Charlotte,Prime,7300.0,2018-06-26,1
+CH_01945,Small Business,18-25,F,Southwest,Phoenix,Prime,19300.0,2019-03-23,1
+CH_01946,Premium,36-45,M,Southeast,Charlotte,Prime,36700.0,2017-11-29,1
+CH_01947,Mass Market,26-35,M,Midwest,Minneapolis,Super-Prime,9900.0,2019-06-22,1
+CH_01948,Premium,36-45,M,Midwest,Detroit,Super-Prime,32800.0,2018-02-01,1
+CH_01949,Mass Market,36-45,M,Southeast,Miami,Subprime,3300.0,2016-06-23,1
+CH_01950,Premium,26-35,M,Southeast,Miami,Prime,27400.0,2021-09-03,0
+CH_01951,Premium,46-60,M,West,Los Angeles,Super-Prime,49100.0,2022-04-05,1
+CH_01952,Mass Market,60+,M,Southeast,Atlanta,Subprime,3700.0,2018-04-13,1
+CH_01953,Student,18-25,F,West,Seattle,Prime,1900.0,2019-03-10,1
+CH_01954,Premium,46-60,M,Southwest,Houston,Near-Prime,26300.0,2019-03-15,1
+CH_01955,Small Business,36-45,M,Midwest,Minneapolis,Prime,17400.0,2016-03-05,1
+CH_01956,Premium,36-45,F,Northeast,New York,,27200.0,2020-05-04,1
+CH_01957,Affluent,26-35,F,Northeast,Boston,Prime,19700.0,2019-08-24,1
+CH_01958,Mass Market,36-45,M,Northeast,Boston,Super-Prime,9900.0,2023-06-25,1
+CH_01959,Small Business,18-25,F,Midwest,Minneapolis,Prime,15100.0,2018-12-15,1
+CH_01960,Affluent,46-60,M,West,Los Angeles,Super-Prime,18600.0,2022-04-26,1
+CH_01961,Affluent,26-35,F,West,San Francisco,Prime,22800.0,2019-02-08,1
+CH_01962,Mass Market,26-35,F,Northeast,Boston,Prime,6200.0,2017-06-22,1
+CH_01963,Affluent,26-35,M,Southeast,Charlotte,Prime,18300.0,2018-10-09,1
+CH_01964,Mass Market,60+,F,Northeast,New York,Prime,7100.0,2023-01-09,1
+CH_01965,Student,18-25,F,West,Los Angeles,,2800.0,2018-01-14,1
+CH_01966,Mass Market,26-35,M,Northeast,New York,Near-Prime,4100.0,2022-09-20,1
+CH_01967,Student,18-25,M,Northeast,Philadelphia,Super-Prime,2200.0,2021-04-17,Y
+CH_01968,Small Business,36-45,F,Southwest,Dallas,Prime,18900.0,2021-12-04,1
+CH_01969,Mass Market,60+,M,Midwest,Detroit,Prime,6400.0,2021-12-26,1
+CH_01970,Affluent,26-35,M,Northeast,Philadelphia,Prime,20300.0,2020-02-10,1
+CH_01971,Mass Market,60+,M,Southwest,Phoenix,Prime,7500.0,2020-10-14,1
+CH_01972,Premium,36-45,F,Northeast,New York,Prime,26000.0,2016-07-21,1
+CH_01973,Student,18-25,F,Northeast,New York,Prime,2500.0,2021-07-23,1
+CH_01974,Mass Market,18-25,M,Northeast,New York,Near-Prime,5000.0,2021-08-28,1
+CH_01975,Mass Market,36-45,M,Southeast,Miami,Prime,7800.0,2016-10-28,1
+CH_01976,Mass Market,36-45,F,West,Seattle,Prime,5700.0,2020-02-14,1
+CH_01977,Mass Market,36-45,M,Midwest,Chicago,Prime,6000.0,18-Jan-2020,1
+CH_01978,Premium,36-45,F,Southwest,Dallas,Prime,35300.0,2018-06-18,1
+CH_01979,Student,26-35,M,Southeast,Miami,Near-Prime,1800.0,2016-07-11,1
+CH_01980,Mass Market,60+,M,Southwest,Phoenix,Prime,7900.0,2016-01-29,1
+CH_01981,Small Business,36-45,M,West,Los Angeles,Prime,15900.0,2017-08-28,1
+CH_01982,Mass Market,36-45,M,Southeast,Miami,Prime,6600.0,2017-11-02,1
+CH_01983,Small Business,46-60,F,West,Seattle,Prime,14100.0,2017-09-07,0
+CH_01984,Mass Market,26-35,M,Southwest,Phoenix,Prime,7000.0,2020-10-25,1
+CH_01985,Affluent,46-60,F,Southwest,Houston,Prime,21700.0,2019-05-08,1
+CH_01986,Premium,36-45,M,Southeast,Miami,Near-Prime,26000.0,2016-11-22,1
+CH_01987,Mass Market,46-60,M,Southwest,Houston,Subprime,2900.0,2016-08-31,1
+CH_01988,Affluent,18-25,F,Midwest,Chicago,Prime,22700.0,2021-03-18,1
+CH_01989,Premium,36-45,F,West,Los Angeles,Near-Prime,19100.0,2023-06-07,1
+CH_01990,Mass Market,36-45,F,West,Seattle,Subprime,3100.0,2022-07-09,1
+CH_01991,Mass Market,36-45,F,Southeast,Atlanta,Near-Prime,4600.0,2022-01-10,1
+CH_01992,Affluent,46-60,F,West,Seattle,Near-Prime,13300.0,2018-07-13,1
+CH_01993,Mass Market,60+,M,West,Los Angeles,Super-Prime,9100.0,2021-08-07,1
+CH_01994,Mass Market,18-25,M,Midwest,Detroit,Near-Prime,4700.0,2016-08-26,1
+CH_01995,Mass Market,26-35,M,Northeast,New York,,3700.0,2017-05-12,1
+CH_01996,Student,18-25,M,Northeast,Philadelphia,Super-Prime,2300.0,2017-02-09,1
+CH_01997,Mass Market,36-45,M,Northeast,New York,Super-Prime,8300.0,2017-06-17,1
+CH_01998,Mass Market,36-45,F,Northeast,Boston,,4900.0,2018-11-05,1
+CH_01999,Small Business,46-60,M,West,San Francisco,Super-Prime,20900.0,2016-05-06,1
+CH_02000,Affluent,46-60,M,Northeast,Philadelphia,Near-Prime,12300.0,2022-06-21,1
+CH_02001,Small Business,18-25,M,Southwest,Dallas,Prime,13300.0,2021-09-08,1
+CH_02002,Mass Market,36-45,M,Southwest,Phoenix,Subprime,3500.0,2021-01-16,1
+CH_02003,Premium,46-60,M,Southwest,Houston,Prime,33000.0,2017-05-24,1
+CH_02004,Affluent,36-45,M,Northeast,New York,Near-Prime,13300.0,2022-11-26,0
+CH_02005,Mass Market,18-25,M,Midwest,Minneapolis,Prime,6400.0,2016-01-19,1
+CH_02006,Small Business,26-35,F,Southwest,Phoenix,Subprime,7100.0,2023-11-28,1
+CH_02007,Affluent,26-35,M,Midwest,Chicago,Prime,17000.0,2021-10-12,1
+CH_02008,Mass Market,26-35,F,Northeast,Philadelphia,Prime,5200.0,2017-08-11,1
+CH_02009,Mass Market,46-60,F,Southwest,Phoenix,Subprime,3400.0,2017-07-25,1
+CH_02010,Affluent,26-35,M,Northeast,Philadelphia,,21400.0,2021-07-11,1
+CH_02011,Mass Market,36-45,F,Midwest,Detroit,Prime,5900.0,2022-06-05,1
+CH_02012,Mass Market,36-45,Other,Southeast,Atlanta,Near-Prime,5500.0,2019-09-17,1
+CH_02013,Mass Market,46-60,F,Southeast,Miami,Near-Prime,4300.0,2016-06-23,1
+CH_02014,Mass Market,18-25,M,West,Seattle,Near-Prime,4500.0,2019-12-04,1
+CH_02015,Mass Market,18-25,F,Northeast,Boston,Near-Prime,4300.0,2019-10-24,1
+CH_02016,Affluent,26-35,M,West,Los Angeles,Prime,17100.0,2018-08-03,1
+CH_02017,Mass Market,36-45,F,West,Seattle,Prime,5100.0,2023-03-08,1
+CH_02018,Mass Market,26-35,F,Southeast,Miami,Prime,7500.0,2018-09-21,1
+CH_02019,Affluent,46-60,F,Southeast,Atlanta,Prime,18600.0,2017-12-08,0
+CH_02020,Mass Market,26-35,M,Northeast,Philadelphia,Super-Prime,9000.0,2021-05-18,1
+CH_02021,Affluent,18-25,Other,West,Los Angeles,Near-Prime,15800.0,2020-12-01,1
+CH_02022,Mass Market,26-35,Other,Southwest,Houston,Prime,5100.0,2020-12-08,1
+CH_02023,Mass Market,46-60,F,Northeast,Boston,Super-Prime,8800.0,2020-01-04,1
+CH_02024,Mass Market,46-60,M,Midwest,Minneapolis,Near-Prime,3800.0,2018-07-14,1
+CH_02025,Mass Market,46-60,F,Northeast,Philadelphia,Prime,6400.0,2018-01-18,1
+CH_02026,Mass Market,36-45,M,Midwest,Minneapolis,Super-Prime,9400.0,2016-12-10,1
+CH_02027,Student,18-25,M,Midwest,Minneapolis,,1700.0,2017-06-23,1
+CH_02028,Mass Market,36-45,F,Northeast,New York,Super-Prime,9900.0,2020-08-06,1
+CH_02029,Affluent,26-35,M,West,Seattle,Near-Prime,13600.0,2019-03-25,1
+CH_02030,Affluent,36-45,M,Southeast,Charlotte,Prime,18000.0,2021-11-17,1
+CH_02031,Mass Market,46-60,F,Midwest,Chicago,Near-Prime,3600.0,2022-05-25,1
+CH_02032,Affluent,26-35,F,Southwest,Houston,Subprime,9400.0,2020-06-10,1
+CH_02033,Mass Market,36-45,F,West,Seattle,Super-Prime,8200.0,2016-10-31,1
+CH_02034,Mass Market,36-45,F,Midwest,Detroit,Near-Prime,3900.0,2016-01-11,1
+CH_02035,Mass Market,36-45,F,West,Seattle,Super-Prime,8100.0,2017-10-25,1
+CH_02036,Student,18-25,M,Southeast,Miami,Prime,1700.0,2018-03-31,1
+CH_02037,Premium,46-60,F,West,San Francisco,Super-Prime,50700.0,2016-08-01,1
+CH_02038,Mass Market,46-60,M,Northeast,New York,Super-Prime,7600.0,2022-03-11,1
+CH_02039,Affluent,26-35,M,Southwest,Phoenix,Prime,18700.0,2018-12-02,1
+CH_02040,Student,18-25,M,Northeast,Philadelphia,Super-Prime,3000.0,2021-11-27,1
+CH_02041,Mass Market,18-25,M,West,Los Angeles,Prime,7100.0,2017-08-29,1
+CH_02042,Student,18-25,F,West,Los Angeles,Prime,2500.0,2016-01-31,1
+CH_02043,Affluent,60+,F,Midwest,Detroit,Prime,22500.0,2017-02-01,1
+CH_02044,Premium,36-45,F,Midwest,Minneapolis,Near-Prime,19800.0,2019-09-28,1
+CH_02045,Premium,36-45,M,Midwest,Minneapolis,Subprime,15000.0,2019-10-25,1
+CH_02046,Mass Market,26-35,M,Southeast,Charlotte,Near-Prime,4900.0,2019-06-24,1
+CH_02047,Mass Market,60+,F,Southwest,Phoenix,Prime,5200.0,2023-08-19,1
+CH_02048,Affluent,26-35,F,Southwest,Phoenix,Near-Prime,14400.0,2021-03-09,1
+CH_02049,Mass Market,46-60,M,Midwest,Detroit,Prime,5100.0,2021-10-27,1
+CH_02050,Mass Market,26-35,F,Northeast,New York,Prime,7700.0,2016-12-29,1
+CH_02051,Premium,26-35,Other,West,Los Angeles,,36200.0,2019-09-14,1
+CH_02052,Mass Market,36-45,F,Northeast,Philadelphia,Super-Prime,8400.0,2020-12-10,1
+CH_02053,Mass Market,18-25,F,Southwest,Houston,Super-Prime,7900.0,2020-08-25,1
+CH_02054,Small Business,36-45,F,Northeast,New York,Super-Prime,25300.0,2023-07-13,1
+CH_02055,Mass Market,26-35,F,Northeast,Philadelphia,Prime,7200.0,2019-10-13,1
+CH_02056,Mass Market,46-60,F,Northeast,Philadelphia,Near-Prime,5100.0,2018-12-15,1
+CH_02057,Premium,46-60,M,Southeast,Miami,Super-Prime,47600.0,2023-07-06,1
+CH_02058,Mass Market,46-60,F,Southwest,Houston,Near-Prime,3600.0,2018-09-07,1
+CH_02059,Mass Market,18-25,M,Midwest,Chicago,Near-Prime,3600.0,2020-07-14,1
+CH_02060,Mass Market,46-60,F,Southwest,Phoenix,Near-Prime,3900.0,23-Mar-2016,1
+CH_02061,Premium,60+,F,Southwest,Dallas,Prime,35300.0,2017-04-25,1
+CH_02062,Mass Market,26-35,F,Northeast,Boston,Prime,6800.0,2016-06-15,1
+CH_02063,Affluent,26-35,F,Northeast,Boston,Subprime,8300.0,2019-04-28,1
+CH_02064,Mass Market,46-60,F,Southwest,Dallas,Super-Prime,9900.0,2023-05-30,1
+CH_02065,Mass Market,26-35,F,Southwest,Houston,Near-Prime,3700.0,2016-07-26,1
+CH_02066,Premium,46-60,M,Midwest,Minneapolis,Near-Prime,25700.0,2023-10-04,1
+CH_02067,Affluent,46-60,M,Southeast,Charlotte,Near-Prime,13000.0,2022-11-29,0
+CH_02068,Premium,26-35,M,West,Los Angeles,Near-Prime,22100.0,2016-01-17,1
+CH_02069,Mass Market,36-45,F,Northeast,New York,Prime,5100.0,2016-02-14,1
+CH_02070,Affluent,36-45,M,Southwest,Phoenix,Subprime,9900.0,2023-03-01,1
+CH_02071,Small Business,26-35,M,Northeast,New York,Near-Prime,12800.0,2020-08-27,0
+CH_02072,Mass Market,46-60,F,Southwest,Phoenix,Subprime,2900.0,2017-05-20,1
+CH_02073,Mass Market,26-35,F,Southeast,Miami,Super-Prime,8200.0,2023-08-02,1
+CH_02074,Small Business,26-35,M,Southwest,Houston,Super-Prime,21800.0,2020-06-18,1
+CH_02075,Mass Market,46-60,M,Northeast,Boston,Prime,6100.0,2021-01-19,1
+CH_02076,Affluent,26-35,F,Midwest,Detroit,Prime,19800.0,2021-05-23,1
+CH_02077,Premium,46-60,F,Northeast,New York,Super-Prime,40400.0,2017-08-08,1
+CH_02078,Mass Market,18-25,Other,Southwest,Houston,Near-Prime,5300.0,2018-11-09,1
+CH_02079,Mass Market,36-45,F,Northeast,Boston,Subprime,3400.0,2017-01-08,Y
+CH_02080,Mass Market,18-25,M,Northeast,Philadelphia,Prime,5400.0,2020-03-16,1
+CH_02081,Mass Market,36-45,M,Southwest,Houston,Near-Prime,5100.0,2023-11-08,1
+CH_02082,Mass Market,46-60,M,Northeast,Philadelphia,Prime,6000.0,2020-12-28,1
+CH_02083,Affluent,46-60,M,Northeast,New York,Prime,22500.0,2021-07-03,1
+CH_02084,Mass Market,60+,F,West,San Francisco,Near-Prime,4700.0,2017-07-17,1
+CH_02085,Affluent,36-45,M,West,San Francisco,Prime,14900.0,2020-04-23,1
+CH_02086,Mass Market,46-60,M,West,Seattle,Prime,7200.0,2023-11-28,1
+CH_02087,Mass Market,36-45,M,Southeast,Atlanta,Subprime,2600.0,2016-09-12,1
+CH_02088,Mass Market,60+,F,Midwest,Chicago,Super-Prime,9500.0,2017-08-15,1
+CH_02089,Student,18-25,F,Southwest,Phoenix,Prime,2500.0,2021-09-22,1
+CH_02090,Mass Market,46-60,F,Northeast,Boston,Subprime,3400.0,2016-01-31,1
+CH_02091,Mass Market,26-35,F,Southwest,Houston,Subprime,3100.0,2017-08-23,1
+CH_02092,Small Business,36-45,M,Northeast,Philadelphia,Subprime,8200.0,2023-07-06,0
+CH_02093,Affluent,46-60,M,West,Seattle,,8700.0,2016-02-25,1
+CH_02094,Mass Market,26-35,M,Southwest,Phoenix,Subprime,2500.0,2019-05-31,1
+CH_02095,Small Business,26-35,M,Midwest,Detroit,Near-Prime,13600.0,2018-08-16,1
+CH_02096,Mass Market,60+,F,Midwest,Detroit,Super-Prime,7600.0,2019-03-03,1
+CH_02097,Mass Market,36-45,F,Northeast,New York,Super-Prime,7500.0,2018-01-19,1
+CH_02098,Affluent,26-35,F,Southeast,Miami,,20600.0,2018-03-11,1
+CH_02099,Mass Market,26-35,F,Southwest,Phoenix,Prime,7900.0,2022-01-18,1
+CH_02100,Mass Market,26-35,F,Midwest,Chicago,Prime,7700.0,2016-03-16,1
+CH_02101,Student,18-25,F,Midwest,Minneapolis,Prime,2000.0,2017-01-11,1
+CH_02102,Mass Market,60+,F,Northeast,New York,Super-Prime,7300.0,07-Feb-2018,0
+CH_02103,Student,36-45,M,Southwest,Dallas,Prime,2400.0,2022-07-28,0
+CH_02104,Premium,46-60,F,Southeast,Miami,Prime,31900.0,2019-02-16,1
+CH_02105,Affluent,46-60,F,Northeast,New York,Super-Prime,28700.0,2016-04-11,1
+CH_02106,Student,18-25,F,West,Seattle,Prime,2500.0,2020-02-20,1
+CH_02107,Student,26-35,M,Midwest,Detroit,Near-Prime,1600.0,2020-12-27,1
+CH_02108,Premium,36-45,M,Midwest,Detroit,Subprime,12900.0,2019-08-22,1
+CH_02109,Mass Market,18-25,F,West,Los Angeles,Prime,7100.0,2016-09-14,1
+CH_02110,Mass Market,60+,F,Southeast,Atlanta,Subprime,3800.0,2022-12-28,1
+CH_02111,Affluent,46-60,M,West,Seattle,Near-Prime,12400.0,2022-10-29,1
+CH_02112,Affluent,26-35,M,Southwest,Phoenix,Subprime,10500.0,2023-04-01,1
+CH_02113,Mass Market,36-45,M,Southwest,Dallas,Near-Prime,4300.0,2023-09-01,1
+CH_02114,Affluent,36-45,M,Northeast,New York,Super-Prime,28700.0,2018-07-10,1
+CH_02115,Mass Market,26-35,M,Northeast,New York,Prime,6900.0,2019-05-09,1
+CH_02116,Premium,36-45,M,Southeast,Atlanta,Near-Prime,18900.0,2023-08-19,1
+CH_02117,Mass Market,18-25,F,Northeast,Boston,Prime,6400.0,2019-07-30,1
+CH_02118,Mass Market,36-45,M,Northeast,Philadelphia,Near-Prime,3600.0,2022-11-17,1
+CH_02119,Mass Market,36-45,F,Midwest,Detroit,Prime,6200.0,2021-02-24,1
+CH_02120,Mass Market,36-45,M,Southwest,Dallas,Prime,7700.0,2023-05-18,1
+CH_02121,Mass Market,26-35,F,Northeast,New York,Subprime,2700.0,2016-01-31,1
+CH_02122,Mass Market,60+,F,Southwest,Houston,Prime,7800.0,2021-08-13,1
+CH_02123,Mass Market,36-45,M,West,San Francisco,Subprime,2600.0,2022-05-15,1
+CH_02124,Mass Market,46-60,M,Southwest,Houston,Prime,7000.0,2017-07-29,1
+CH_02125,Mass Market,18-25,F,Southwest,Dallas,Super-Prime,9800.0,2021-11-06,1
+CH_02126,Mass Market,36-45,Other,Southwest,Dallas,Super-Prime,8700.0,2017-07-21,1
+CH_02127,Mass Market,46-60,F,Northeast,Boston,Near-Prime,5300.0,2023-03-13,1
+CH_02128,Mass Market,26-35,F,Southeast,Atlanta,Prime,7900.0,2023-03-24,1
+CH_02129,Mass Market,26-35,M,West,Los Angeles,Super-Prime,8700.0,2016-01-11,1
+CH_02130,Mass Market,26-35,F,Southwest,Dallas,Super-Prime,9200.0,2020-01-12,1
+CH_02131,Mass Market,26-35,F,Southwest,Dallas,Near-Prime,3600.0,2019-01-16,1
+CH_02132,Student,18-25,M,West,Los Angeles,Prime,2100.0,2023-01-30,0
+CH_02133,Premium,36-45,F,Northeast,New York,Near-Prime,20800.0,2018-07-19,1
+CH_02134,Premium,36-45,F,Southeast,Charlotte,Subprime,18000.0,2021-09-24,1
+CH_02135,Affluent,36-45,F,Southwest,Phoenix,Prime,20300.0,2016-12-05,1
+CH_02136,Affluent,18-25,M,Northeast,Boston,Prime,19800.0,2017-09-09,1
+CH_02137,Mass Market,26-35,F,Midwest,Chicago,Near-Prime,5400.0,2023-11-02,1
+CH_02138,Student,18-25,F,West,Los Angeles,Super-Prime,2200.0,2019-01-22,1
+CH_02139,Student,18-25,M,Midwest,Detroit,Prime,2500.0,2022-02-02,1
+CH_02140,Small Business,26-35,F,Southeast,Miami,Super-Prime,17200.0,2023-09-12,1
+CH_02141,Small Business,26-35,F,Southwest,Phoenix,,19400.0,2023-09-04,1
+CH_02142,Mass Market,18-25,M,Northeast,Philadelphia,Super-Prime,8600.0,2016-02-26,1
+CH_02143,Student,18-25,M,West,Los Angeles,Super-Prime,2500.0,2017-11-06,1
+CH_02144,Student,18-25,F,Northeast,New York,Subprime,1100.0,2021-09-06,Y
+CH_02145,Mass Market,26-35,M,West,San Francisco,Subprime,3500.0,2023-05-16,1
+CH_02146,Premium,60+,M,Midwest,Minneapolis,Super-Prime,47600.0,2023-10-14,1
+CH_02147,Mass Market,60+,F,Southeast,Miami,Near-Prime,3900.0,2021-09-23,1
+CH_02148,Premium,36-45,M,Midwest,Chicago,Prime,28400.0,2016-10-29,1
+CH_02149,Student,18-25,M,Northeast,Boston,Prime,1700.0,2021-11-27,1
+CH_02150,Mass Market,36-45,M,Midwest,Minneapolis,Near-Prime,4500.0,2018-03-01,1
+CH_02151,Affluent,46-60,M,West,Los Angeles,Near-Prime,11000.0,2022-06-07,1
+CH_02152,Mass Market,46-60,M,West,San Francisco,Prime,6000.0,2020-05-08,1
+CH_02153,Student,18-25,Other,Northeast,Philadelphia,Prime,2400.0,2017-06-18,1
+CH_02154,Student,18-25,M,Southwest,Dallas,Prime,2500.0,2022-09-17,1
+CH_02155,Affluent,26-35,M,West,Seattle,Subprime,10300.0,2023-11-12,1
+CH_02156,Small Business,46-60,M,West,Los Angeles,Prime,12900.0,2020-01-11,1
+CH_02157,Mass Market,46-60,M,Southeast,Atlanta,Near-Prime,4600.0,2022-06-18,1
+CH_02158,Mass Market,18-25,M,Northeast,New York,Prime,5500.0,2016-06-22,1
+CH_02159,Mass Market,36-45,F,West,Seattle,Subprime,2900.0,2018-02-26,1
+CH_02160,Mass Market,26-35,F,Southeast,Charlotte,Near-Prime,4400.0,2017-01-04,1
+CH_02161,Mass Market,36-45,M,Southeast,Atlanta,Super-Prime,9800.0,2018-04-04,1
+CH_02162,Mass Market,60+,F,Southwest,Houston,Near-Prime,4800.0,2018-12-28,1
+CH_02163,Mass Market,36-45,M,Southeast,Charlotte,Prime,5800.0,2019-06-07,1
+CH_02164,Mass Market,18-25,M,West,Seattle,Near-Prime,4800.0,2018-07-25,1
+CH_02165,Small Business,36-45,M,Northeast,Philadelphia,Near-Prime,13800.0,2020-05-01,1
+CH_02166,Mass Market,26-35,F,Southwest,Dallas,Near-Prime,3600.0,2017-09-30,1
+CH_02167,Small Business,46-60,M,West,Los Angeles,Super-Prime,23700.0,2018-10-07,1
+CH_02168,Mass Market,26-35,F,West,Seattle,Prime,5700.0,2022-09-06,1
+CH_02169,Mass Market,46-60,M,West,San Francisco,Near-Prime,3800.0,2020-06-21,1
+CH_02170,Affluent,26-35,F,West,San Francisco,Prime,22200.0,2016-03-19,1
+CH_02171,Mass Market,26-35,M,Southeast,Charlotte,Prime,5100.0,2018-08-11,1
+CH_02172,Mass Market,26-35,M,West,Seattle,Super-Prime,9000.0,2022-08-06,1
+CH_02173,Affluent,18-25,M,West,San Francisco,Super-Prime,19500.0,2017-06-07,1
+CH_02174,Mass Market,26-35,M,Midwest,Minneapolis,Prime,6800.0,2023-05-01,1
+CH_02175,Mass Market,36-45,F,Southeast,Miami,Prime,6800.0,2018-05-09,1
+CH_02176,Affluent,26-35,F,Northeast,Boston,Near-Prime,15200.0,2021-01-04,1
+CH_02177,Mass Market,18-25,F,Midwest,Detroit,Super-Prime,9300.0,2019-10-11,1
+CH_02178,Small Business,18-25,Other,Southwest,Phoenix,Prime,17800.0,2020-12-21,1
+CH_02179,Mass Market,18-25,M,Southeast,Miami,Near-Prime,4300.0,2022-05-05,1
+CH_02180,Premium,60+,F,Southeast,Miami,Super-Prime,35500.0,2017-03-08,1
+CH_02181,Student,26-35,F,Midwest,Minneapolis,Super-Prime,2800.0,2018-10-20,1
+CH_02182,premium,26-35,F,Northeast,Boston,Prime,33000.0,2020-07-08,1
+CH_02183,Small Business,46-60,M,West,Seattle,Near-Prime,9400.0,2018-01-27,1
+CH_02184,Mass Market,46-60,F,Southeast,Atlanta,Prime,7800.0,2018-12-25,1
+CH_02185,Affluent,60+,F,Northeast,Philadelphia,Super-Prime,21800.0,2023-01-17,1
+CH_02186,Mass Market,26-35,F,Northeast,Philadelphia,Prime,5100.0,2017-10-27,1
+CH_02187,Student,18-25,F,West,Seattle,Near-Prime,1700.0,2017-07-05,True
+CH_02188,Affluent,36-45,F,West,Los Angeles,Near-Prime,13600.0,2020-08-21,1
+CH_02189,Mass Market,46-60,F,Northeast,Boston,Near-Prime,5000.0,2016-10-16,1
+CH_02190,Premium,46-60,M,Northeast,New York,Subprime,13400.0,2016-01-04,1
+CH_02191,Mass Market,36-45,M,Midwest,Minneapolis,Super-Prime,7800.0,2022-12-01,1
+CH_02192,Affluent,26-35,F,Northeast,Philadelphia,Subprime,9600.0,2018-03-13,1
+CH_02193,Student,18-25,M,Southwest,Dallas,Prime,1900.0,2016-12-15,1
+CH_02194,Mass Market,46-60,M,Northeast,New York,Super-Prime,8900.0,2021-03-20,1
+CH_02195,Affluent,26-35,M,Midwest,Minneapolis,Prime,16700.0,2019-10-29,1
+CH_02196,Student,18-25,M,Southeast,Charlotte,Near-Prime,1300.0,2019-08-14,1
+CH_02197,Mass Market,26-35,F,Midwest,Detroit,Super-Prime,6400.0,2019-06-27,1
+CH_02198,Affluent,36-45,M,Southeast,Atlanta,Near-Prime,11900.0,2017-02-27,1
+CH_02199,Mass Market,36-45,M,Northeast,Philadelphia,Super-Prime,7300.0,2022-10-30,1
+CH_02200,Affluent,46-60,M,Northeast,Boston,Subprime,10100.0,2016-01-04,1
+CH_02201,Mass Market,60+,F,Northeast,Philadelphia,Prime,6700.0,2019-11-04,1
+CH_02202,Premium,36-45,F,Northeast,Philadelphia,Prime,28300.0,2018-02-24,1
+CH_02203,Small Business,26-35,F,West,Los Angeles,,17000.0,2021-02-07,1
+CH_02204,Mass Market,26-35,Other,Southeast,Atlanta,Prime,5700.0,2020-05-14,1
+CH_02205,Mass Market,18-25,M,Southeast,Charlotte,Near-Prime,4400.0,2019-01-23,1
+CH_02206,Affluent,26-35,F,Northeast,Philadelphia,Prime,22100.0,2020-04-01,1
+CH_02207,Student,18-25,M,Southwest,Phoenix,Near-Prime,1600.0,2017-10-21,1
+CH_02208,Mass Market,26-35,F,West,Los Angeles,Super-Prime,8700.0,2017-01-15,1
+CH_02209,Mass Market,26-35,F,Southwest,Phoenix,Prime,5900.0,2023-03-14,1
+CH_02210,Mass Market,26-35,M,Midwest,Minneapolis,Prime,5400.0,2020-11-17,1
+CH_02211,Premium,46-60,M,West,San Francisco,Subprime,17500.0,2021-03-14,1
+CH_02212,Mass Market,26-35,M,Southeast,Atlanta,Prime,6700.0,2023-12-11,1
+CH_02213,Small Business,36-45,M,West,San Francisco,Prime,17400.0,2023-03-11,1
+CH_02214,Affluent,60+,M,Southwest,Phoenix,Near-Prime,15900.0,2020-08-26,1
+CH_02215,Premium,46-60,M,Northeast,New York,Prime,30800.0,2022-04-20,Y
+CH_02216,Mass Market,26-35,F,Midwest,Detroit,Subprime,3500.0,2020-03-12,1
+CH_02217,Mass Market,26-35,M,Southeast,Charlotte,Near-Prime,4600.0,2017-11-22,1
+CH_02218,Premium,46-60,M,Northeast,Boston,Prime,29200.0,2020-12-13,1
+CH_02219,Premium,36-45,F,West,San Francisco,Near-Prime,18500.0,2023-04-06,1
+CH_02220,Mass Market,26-35,F,Northeast,Boston,Near-Prime,4700.0,2022-12-30,1
+CH_02221,Mass Market,36-45,F,Southwest,Dallas,Prime,5900.0,2020-01-07,1
+CH_02222,Mass Market,36-45,F,West,Los Angeles,Prime,7000.0,2023-07-11,1
+CH_02223,Mass Market,26-35,M,Midwest,Minneapolis,Subprime,3400.0,2017-07-27,1
+CH_02224,Mass Market,36-45,F,Southeast,Miami,Near-Prime,4400.0,2016-04-29,1
+CH_02225,Small Business,18-25,M,Midwest,Minneapolis,Prime,16800.0,2019-03-17,1
+CH_02226,Mass Market,26-35,F,West,San Francisco,Prime,6800.0,2017-08-18,1
+CH_02227,Student,26-35,F,Southeast,Charlotte,Prime,2100.0,2023-08-14,1
+CH_02228,Mass Market,26-35,F,Southeast,Miami,Prime,7600.0,2016-12-02,1
+CH_02229,Mass Market,36-45,F,Midwest,Chicago,Prime,5300.0,2020-04-02,1
+CH_02230,Affluent,26-35,Other,West,Los Angeles,Super-Prime,28800.0,2022-02-21,1
+CH_02231,Mass Market,26-35,F,Southeast,Atlanta,Near-Prime,3600.0,2016-11-18,1
+CH_02232,Affluent,60+,F,Southeast,Miami,Near-Prime,11400.0,2016-05-12,1
+CH_02233,Mass Market,26-35,F,West,Los Angeles,Near-Prime,4900.0,2020-05-27,1
+CH_02234,Premium,36-45,F,Northeast,New York,Near-Prime,18800.0,2023-03-07,1
+CH_02235,Student,26-35,M,Northeast,Philadelphia,Prime,1900.0,2016-02-17,1
+CH_02236,Small Business,46-60,M,Midwest,Detroit,Super-Prime,17600.0,2016-02-29,1
+CH_02237,Mass Market,36-45,F,Northeast,New York,Near-Prime,5000.0,2023-05-12,1
+CH_02238,Mass Market,18-25,M,Northeast,Boston,Near-Prime,4700.0,2020-10-16,1
+CH_02239,Mass Market,18-25,M,Southwest,Phoenix,Prime,5200.0,2021-07-30,1
+CH_02240,Affluent,36-45,M,Southwest,Phoenix,Super-Prime,23400.0,2018-03-11,1
+CH_02241,Mass Market,26-35,M,Midwest,Detroit,Near-Prime,3900.0,2018-06-26,1
+CH_02242,Mass Market,26-35,F,Southeast,Charlotte,Super-Prime,9900.0,2019-09-28,1
+CH_02243,Mass Market,46-60,M,Midwest,Chicago,Super-Prime,6800.0,2017-09-13,1
+CH_02244,Mass Market,26-35,M,Southwest,Houston,Prime,6800.0,2019-07-07,1
+CH_02245,Mass Market,18-25,F,West,San Francisco,Prime,6400.0,2023-08-03,1
+CH_02246,Mass Market,18-25,Other,Southwest,Phoenix,Prime,6700.0,2021-12-15,1
+CH_02247,Mass Market,36-45,M,Southwest,Phoenix,Near-Prime,5400.0,2022-11-29,1
+CH_02248,Affluent,36-45,F,West,San Francisco,Prime,17500.0,2019-12-13,1
+CH_02249,Mass Market,46-60,M,West,San Francisco,Subprime,3400.0,2022-04-06,1
+CH_02250,Mass Market,18-25,M,Northeast,Philadelphia,Prime,6300.0,2019-05-08,1
+CH_02251,Affluent,26-35,M,West,Los Angeles,Super-Prime,25500.0,2020-11-28,1
+CH_02252,Student,18-25,M,West,San Francisco,Near-Prime,1400.0,2021-10-22,1
+CH_02253,Mass Market,26-35,M,Southeast,Atlanta,Prime,5700.0,2022-07-24,1
+CH_02254,Affluent,36-45,M,Northeast,Boston,Near-Prime,10700.0,2023-05-13,1
+CH_02255,Premium,60+,M,Midwest,Chicago,Near-Prime,18900.0,2016-11-02,1
+CH_02256,Affluent,36-45,F,Southeast,Atlanta,Prime,22700.0,2022-04-25,1
+CH_02257,Small Business,26-35,F,Southwest,Dallas,Near-Prime,12900.0,2021-08-23,1
+CH_02258,Student,36-45,M,Midwest,Chicago,Super-Prime,2400.0,2021-11-10,1
+CH_02259,Mass Market,18-25,M,Northeast,Philadelphia,Near-Prime,4600.0,2016-02-12,1
+CH_02260,Mass Market,60+,F,Southeast,Charlotte,Super-Prime,8900.0,2019-11-17,1
+CH_02261,Affluent,36-45,M,West,Seattle,Prime,17600.0,2023-08-23,1
+CH_02262,Premium,36-45,M,Northeast,New York,Prime,32100.0,2023-02-28,1
+CH_02263,Mass Market,60+,M,Southwest,Dallas,Prime,7100.0,2017-11-01,1
+CH_02264,Mass Market,36-45,F,Southeast,Atlanta,Prime,5700.0,2019-11-13,1
+CH_02265,Affluent,36-45,M,Midwest,Detroit,Near-Prime,13300.0,2022-11-14,1
+CH_02266,Mass Market,26-35,F,Midwest,Chicago,Super-Prime,7100.0,2023-05-26,1
+CH_02267,Student,18-25,F,Southeast,Atlanta,Near-Prime,1200.0,2018-08-19,1
+CH_02268,Affluent,36-45,M,Southwest,Phoenix,Subprime,9800.0,2022-05-21,1
+CH_02269,Student,18-25,M,Southwest,Houston,Prime,2300.0,2022-08-21,1
+CH_02270,Small Business,46-60,F,Northeast,Philadelphia,Prime,20100.0,2017-03-12,1
+CH_02271,Affluent,36-45,M,Southeast,Atlanta,Prime,16200.0,2016-04-02,1
+CH_02272,Affluent,26-35,M,Southwest,Phoenix,Super-Prime,26300.0,2016-05-16,1
+CH_02273,Student,18-25,F,Southwest,Phoenix,Prime,2500.0,2017-02-26,1
+CH_02274,Small Business,36-45,F,Midwest,Minneapolis,Near-Prime,12200.0,2021-11-22,1
+CH_02275,Small Business,18-25,M,Southwest,Houston,Near-Prime,13800.0,2019-02-05,1
+CH_02276,Mass Market,18-25,M,Northeast,Philadelphia,Subprime,3800.0,2021-06-15,1
+CH_02277,Affluent,36-45,F,Northeast,Boston,Prime,21400.0,2016-09-18,1
+CH_02278,Mass Market,18-25,M,Southwest,Houston,Subprime,3800.0,2020-10-15,1
+CH_02279,Small Business,26-35,M,Southwest,Dallas,Prime,17400.0,2021-12-04,1
+CH_02280,Affluent,36-45,M,West,San Francisco,Prime,18800.0,2023-10-06,1
+CH_02281,Mass Market,26-35,M,Northeast,Philadelphia,Super-Prime,9700.0,2018-07-16,1
+CH_02282,Mass Market,60+,F,Midwest,Chicago,Subprime,3600.0,2020-05-03,1
+CH_02283,Mass Market,60+,F,Southwest,Dallas,Near-Prime,3700.0,2019-11-04,1
+CH_02284,Student,18-25,F,Northeast,New York,Super-Prime,2400.0,2018-10-07,1
+CH_02285,Mass Market,60+,M,Midwest,Detroit,Prime,5800.0,2021-02-01,1
+CH_02286,Mass Market,46-60,M,Southwest,Phoenix,Prime,7500.0,2020-06-29,1
+CH_02287,Small Business,26-35,M,Northeast,New York,Prime,14600.0,2022-08-16,1
+CH_02288,Student,18-25,F,Southeast,Atlanta,Super-Prime,2400.0,2016-03-23,1
+CH_02289,Mass Market,18-25,M,Northeast,Philadelphia,Near-Prime,4500.0,2017-10-06,1
+CH_02290,Mass Market,36-45,F,West,San Francisco,Super-Prime,6700.0,2020-08-09,1
+CH_02291,Premium,36-45,F,Northeast,Boston,Subprime,19000.0,2020-07-24,1
+CH_02292,Student,18-25,F,Northeast,Philadelphia,Super-Prime,2700.0,2023-03-06,1
+CH_02293,Affluent,26-35,M,Northeast,Boston,Near-Prime,11300.0,2021-05-14,1
+CH_02294,Mass Market,60+,F,Northeast,New York,Near-Prime,4100.0,2016-01-13,1
+CH_02295,Mass Market,26-35,M,Northeast,Philadelphia,Subprime,3500.0,2019-11-21,1
+CH_02296,Mass Market,26-35,Other,Midwest,Chicago,Super-Prime,8700.0,2022-09-21,1
+CH_02297,Student,18-25,M,Northeast,New York,Super-Prime,2600.0,2022-12-11,1
+CH_02298,Mass Market,36-45,F,Southeast,Atlanta,Near-Prime,4200.0,2022-05-18,1
+CH_02299,Mass Market,46-60,M,Northeast,Boston,Near-Prime,5300.0,2019-10-18,1
+CH_02300,Student,18-25,M,Southeast,Charlotte,Near-Prime,1700.0,2016-11-04,1
+CH_02301,Premium,36-45,F,Northeast,Boston,Near-Prime,25200.0,2017-09-11,1
+CH_02302,Student,18-25,M,Midwest,Chicago,Super-Prime,2600.0,2022-09-26,1
+CH_02303,Mass Market,18-25,M,Southwest,Houston,Subprime,3800.0,2018-09-16,1
+CH_02304,Affluent,36-45,F,Southwest,Dallas,Super-Prime,26000.0,2022-01-27,1
+CH_02305,Mass Market,46-60,M,Northeast,Boston,Super-Prime,7900.0,2016-04-15,1
+CH_02306,Mass Market,46-60,F,West,San Francisco,Subprime,3700.0,2019-11-27,1
+CH_02307,Affluent,26-35,F,Southwest,Phoenix,Prime,22100.0,2023-07-23,1
+CH_02308,Mass Market,36-45,M,Northeast,Philadelphia,Super-Prime,9000.0,2017-12-13,1
+CH_02309,Affluent,36-45,F,Midwest,Minneapolis,Super-Prime,26600.0,2016-03-29,1
+CH_02310,Small Business,36-45,F,Southwest,Dallas,Prime,15900.0,2018-04-16,1
+CH_02311,Premium,36-45,F,Southeast,Atlanta,Subprime,15800.0,2016-07-02,1
+CH_02312,Mass Market,36-45,F,Southeast,Atlanta,Subprime,2700.0,2020-11-13,1
+CH_02313,Mass Market,36-45,F,Southwest,Phoenix,Super-Prime,8500.0,2017-07-11,1
+CH_02314,Mass Market,60+,M,Northeast,Philadelphia,Prime,6100.0,2017-12-16,1
+CH_02315,Mass Market,26-35,F,West,San Francisco,Prime,6000.0,2020-09-03,Y
+CH_02316,Mass Market,18-25,F,Northeast,Philadelphia,Prime,7800.0,2018-08-03,1
+CH_02317,Mass Market,26-35,M,Northeast,Boston,Prime,5500.0,2021-03-04,1
+CH_02318,Student,18-25,Other,Northeast,New York,Near-Prime,1700.0,2023-05-28,1
+CH_02319,Affluent,36-45,F,Southeast,Atlanta,,17100.0,2023-05-29,1
+CH_02320,Small Business,36-45,F,West,San Francisco,Super-Prime,16500.0,2021-10-19,1
+CH_02321,Mass Market,46-60,F,West,Seattle,Near-Prime,3600.0,2023-09-15,1
+CH_02322,Mass Market,26-35,F,West,San Francisco,Subprime,3000.0,2021-11-08,1
+CH_02323,Mass Market,36-45,F,Midwest,Chicago,Super-Prime,8000.0,2016-07-16,1
+CH_02324,Mass Market,46-60,M,Midwest,Minneapolis,Prime,6000.0,2023-08-08,1
+CH_02325,Mass Market,26-35,M,Southeast,Atlanta,Prime,7000.0,2020-07-04,1
+CH_02326,Premium,36-45,F,Northeast,New York,Super-Prime,41300.0,2016-01-17,1
+CH_02327,Mass Market,26-35,M,West,Seattle,Prime,5300.0,2020-12-07,0
+CH_02328,Mass Market,26-35,F,Midwest,Minneapolis,Super-Prime,7600.0,2017-12-11,1
+CH_02329,Affluent,46-60,F,Midwest,Detroit,Super-Prime,19600.0,2020-04-01,1
+CH_02330,Affluent,60+,F,Midwest,Minneapolis,Near-Prime,10600.0,2021-03-26,1
+CH_02331,Affluent,36-45,F,Southwest,Phoenix,Prime,16400.0,2016-03-21,1
+CH_02332,Mass Market,26-35,M,Northeast,Boston,Near-Prime,4900.0,2019-06-27,1
+CH_02333,Small Business,36-45,F,Southwest,Phoenix,Prime,17900.0,2016-06-10,1
+CH_02334,Mass Market,46-60,M,Southwest,Dallas,Prime,7500.0,2016-11-23,1
+CH_02335,Mass Market,26-35,F,West,San Francisco,Prime,7200.0,2017-09-05,1
+CH_02336,Affluent,46-60,M,Northeast,Philadelphia,Super-Prime,24200.0,2022-03-19,1
+CH_02337,Small Business,18-25,M,Northeast,New York,Prime,15100.0,2019-04-15,1
+CH_02338,Mass Market,18-25,M,Midwest,Minneapolis,Super-Prime,6400.0,2016-05-16,1
+CH_02339,Affluent,18-25,F,West,Los Angeles,Prime,20100.0,2021-12-10,1
+CH_02340,Mass Market,26-35,M,West,Seattle,Prime,5900.0,2020-04-28,1
+CH_02341,Mass Market,46-60,M,Midwest,Detroit,Subprime,2800.0,2017-02-15,1
+CH_02342,Mass Market,26-35,F,Northeast,New York,Prime,7800.0,2020-06-21,0
+CH_02343,Student,18-25,M,Northeast,Boston,Prime,1800.0,2017-12-23,0
+CH_02344,Mass Market,26-35,F,Southwest,Phoenix,Near-Prime,3600.0,2021-01-21,1
+CH_02345,Student,18-25,F,Northeast,Philadelphia,Super-Prime,3200.0,2023-07-15,1
+CH_02346,Mass Market,26-35,M,Midwest,Minneapolis,Prime,5900.0,2018-07-05,1
+CH_02347,Small Business,18-25,F,West,Seattle,Near-Prime,10900.0,2021-12-05,1
+CH_02348,Small Business,36-45,F,Southeast,Charlotte,Super-Prime,17000.0,2016-03-09,1
+CH_02349,Mass Market,18-25,F,Southeast,Charlotte,Near-Prime,4300.0,2019-03-28,1
+CH_02350,Mass Market,46-60,F,Northeast,Boston,Prime,7800.0,2023-01-26,1
+CH_02351,Mass Market,26-35,F,Southeast,Miami,Prime,-7000.0,2016-08-04,1
+CH_02352,Small Business,46-60,F,Southwest,Houston,Subprime,7800.0,2023-05-23,1
+CH_02353,Mass Market,46-60,M,Southeast,Charlotte,Prime,5900.0,2016-09-29,1
+CH_02354,Affluent,18-25,M,Northeast,Boston,Near-Prime,12300.0,2019-11-01,1
+CH_02355,Mass Market,18-25,M,Northeast,Philadelphia,Near-Prime,4700.0,2017-06-09,1
+CH_02356,Student,26-35,F,Northeast,Philadelphia,Prime,1900.0,2016-02-29,1
+CH_02357,Affluent,36-45,M,Southwest,Dallas,Subprime,7600.0,2018-10-11,1
+CH_02358,Affluent,36-45,F,Midwest,Minneapolis,,25800.0,2020-08-14,1
+CH_02359,Premium,26-35,F,Midwest,Minneapolis,Prime,38400.0,2021-09-29,1
+CH_02360,Mass Market,26-35,M,Midwest,Detroit,Near-Prime,5300.0,2018-07-06,1
+CH_02361,Small Business,36-45,F,Northeast,New York,Super-Prime,23900.0,2019-12-01,1
+CH_02362,Mass Market,46-60,M,Midwest,Chicago,Prime,6600.0,2017-06-14,1
+CH_02363,Mass Market,26-35,M,Northeast,Philadelphia,Prime,7300.0,2021-10-20,1
+CH_02364,Small Business,46-60,M,West,San Francisco,Prime,19600.0,2017-05-05,0
+CH_02365,Affluent,36-45,F,Northeast,Boston,Super-Prime,18800.0,2022-11-06,1
+CH_02366,Affluent,18-25,F,Southeast,Miami,Near-Prime,12600.0,2017-06-04,1
+CH_02367,Mass Market,26-35,F,Northeast,New York,Subprime,2700.0,2021-04-13,1
+CH_02368,Mass Market,26-35,M,Southwest,Phoenix,Super-Prime,10000.0,2018-08-19,1
+CH_02369,Mass Market,36-45,M,Northeast,Boston,Subprime,3700.0,2023-12-04,1
+CH_02370,Affluent,36-45,M,West,San Francisco,Prime,21400.0,2018-03-26,1
+CH_02371,Mass Market,36-45,F,Northeast,New York,Prime,5900.0,2023-07-19,1
+CH_02372,Mass Market,26-35,M,West,Los Angeles,Prime,7800.0,2022-08-26,1
+CH_02373,Mass Market,46-60,M,Southwest,Dallas,Super-Prime,6500.0,2019-09-21,1
+CH_02374,Mass Market,36-45,M,Southeast,Charlotte,Super-Prime,7100.0,2019-12-09,1
+CH_02375,Mass Market,36-45,M,Northeast,Boston,Subprime,3300.0,2018-10-24,1
+CH_02376,Mass Market,36-45,F,Southeast,Miami,Prime,7300.0,2019-05-27,1
+CH_02377,Small Business,26-35,F,West,Los Angeles,,19300.0,2019-09-15,1
+CH_02378,Affluent,36-45,M,West,San Francisco,Near-Prime,12000.0,2017-02-27,1
+CH_02379,Mass Market,26-35,F,Northeast,Boston,Super-Prime,7800.0,2018-07-27,1
+CH_02380,Affluent,26-35,F,Southeast,Miami,Prime,18500.0,2022-12-19,1
+CH_02381,Small Business,26-35,F,Northeast,New York,Near-Prime,9100.0,2023-10-14,1
+CH_02382,Mass Market,36-45,F,Northeast,Boston,Super-Prime,9500.0,2016-06-08,1
+CH_02383,Mass Market,36-45,M,Southwest,Houston,,7600.0,2021-10-28,1
+CH_02384,Mass Market,26-35,F,Southeast,Atlanta,Subprime,2700.0,2017-11-26,1
+CH_02385,Mass Market,46-60,F,Northeast,Philadelphia,Prime,6200.0,2021-03-14,1
+CH_02386,Student,26-35,M,West,Los Angeles,Near-Prime,1600.0,2020-12-10,1
+CH_02387,Premium,26-35,M,Southwest,Dallas,Subprime,18400.0,2022-12-28,1
+CH_02388,Mass Market,46-60,F,Southwest,Houston,Near-Prime,3900.0,2021-08-02,1
+CH_02389,Student,18-25,F,Northeast,New York,Super-Prime,2300.0,2022-07-20,1
+CH_02390,Mass Market,60+,F,West,Los Angeles,Near-Prime,5400.0,2022-05-16,1
+CH_02391,Affluent,26-35,F,Midwest,Chicago,Near-Prime,13400.0,2021-02-23,1
+CH_02392,Student,18-25,F,Midwest,Detroit,Prime,2000.0,2019-04-06,1
+CH_02393,Mass Market,36-45,F,Northeast,New York,Prime,5600.0,2018-09-06,1
+CH_02394,Mass Market,26-35,M,West,San Francisco,Near-Prime,5500.0,2018-10-04,1
+CH_02395,Affluent,46-60,M,Midwest,Chicago,Near-Prime,14400.0,2018-11-07,1
+CH_02396,Premium,36-45,M,West,San Francisco,Super-Prime,36500.0,2018-04-18,1
+CH_02397,Mass Market,26-35,F,Southwest,Houston,Prime,5300.0,2018-06-21,1
+CH_02398,Mass Market,36-45,F,Southwest,Dallas,Prime,5600.0,2020-07-08,1
+CH_02399,Mass Market,46-60,Other,Southwest,Dallas,,2800.0,2018-02-23,1
+CH_02400,Affluent,46-60,M,West,San Francisco,Prime,15600.0,2018-10-09,1
+CH_02401,Affluent,36-45,M,Northeast,Philadelphia,Super-Prime,21000.0,2021-08-21,1
+CH_02402,Student,18-25,F,Northeast,Philadelphia,Near-Prime,1200.0,2018-08-11,1
+CH_02403,Student,18-25,F,Southwest,Dallas,Near-Prime,1400.0,2016-11-05,1
+CH_02404,Small Business,46-60,M,Midwest,Chicago,Prime,16400.0,2016-02-19,1
+CH_02405,Student,18-25,M,Midwest,Minneapolis,Near-Prime,1400.0,2022-01-31,1
+CH_02406,Mass Market,36-45,F,Southwest,Phoenix,Near-Prime,5200.0,2023-07-17,0
+CH_02407,Affluent,46-60,M,Midwest,Minneapolis,Super-Prime,21200.0,2021-06-05,1
+CH_02408,Mass Market,18-25,M,Southwest,Dallas,Prime,7600.0,2016-06-25,1
+CH_02409,Mass Market,36-45,M,Southeast,Miami,Prime,7600.0,2020-06-24,1
+CH_02410,Premium,36-45,F,West,San Francisco,Near-Prime,27600.0,2018-02-25,1
+CH_02411,Affluent,18-25,M,Northeast,Boston,Prime,16200.0,2018-07-20,1
+CH_02412,Premium,36-45,M,Southwest,Dallas,Prime,29300.0,2023-04-30,1
+CH_02413,Mass Market,26-35,F,West,San Francisco,Super-Prime,8600.0,2022-07-22,1
+CH_02414,Affluent,60+,M,Southeast,Miami,Prime,15900.0,2021-11-06,1
+CH_02415,Affluent,26-35,M,Southeast,Charlotte,Super-Prime,19500.0,2019-12-26,1
+CH_02416,Mass Market,46-60,M,Southeast,Miami,Near-Prime,3700.0,2020-08-06,1
+CH_02417,Mass Market,46-60,F,Midwest,Minneapolis,Prime,6800.0,2023-04-14,1
+CH_02418,Affluent,36-45,M,Southeast,Charlotte,Super-Prime,27000.0,03-Apr-2021,1
+CH_02419,Mass Market,60+,F,Northeast,Philadelphia,Prime,5800.0,2020-08-08,1
+CH_02420,Premium,36-45,F,West,San Francisco,Prime,39300.0,2016-10-08,1
+CH_02421,Mass Market,26-35,F,Northeast,New York,Super-Prime,9200.0,2023-12-04,1
+CH_02422,Mass Market,26-35,F,Midwest,Detroit,Super-Prime,6700.0,2022-06-07,1
+CH_02423,Student,18-25,F,Midwest,Minneapolis,Near-Prime,1400.0,2018-11-25,1
+CH_02424,Mass Market,46-60,M,Northeast,Philadelphia,Near-Prime,3700.0,2017-12-27,1
+CH_02425,Small Business,36-45,M,Northeast,Philadelphia,Prime,19500.0,2023-09-12,1
+CH_02426,Student,18-25,F,West,San Francisco,Super-Prime,3000.0,2023-08-09,1
+CH_02427,Mass Market,26-35,Other,Southwest,Houston,Prime,7000.0,2019-05-05,1
+CH_02428,Affluent,36-45,F,Northeast,New York,Near-Prime,14200.0,2017-11-03,1
+CH_02429,Affluent,46-60,M,Southwest,Dallas,Prime,17100.0,2022-05-06,1
+CH_02430,Student,18-25,M,Midwest,Chicago,Subprime,1200.0,2020-12-21,1
+CH_02431,Small Business,46-60,M,Northeast,Philadelphia,Near-Prime,13600.0,2023-02-27,0
+CH_02432,student,18-25,M,Southwest,Dallas,Near-Prime,1600.0,2020-05-03,1
+CH_02433,Affluent,46-60,M,Midwest,Detroit,Subprime,8900.0,2020-05-22,1
+CH_02434,Mass Market,26-35,F,Northeast,Philadelphia,Prime,5200.0,2017-02-19,1
+CH_02435,Affluent,36-45,F,West,Seattle,Near-Prime,10400.0,2020-10-18,1
+CH_02436,Premium,26-35,F,Southeast,Miami,Near-Prime,19300.0,2018-11-20,0
+CH_02437,Affluent,26-35,F,Southeast,Miami,Prime,19700.0,2017-08-19,1
+CH_02438,Affluent,46-60,F,Southeast,Miami,Near-Prime,14800.0,19-Mar-2022,1
+CH_02439,Mass Market,36-45,F,Southwest,Phoenix,Prime,7800.0,2018-10-01,1
+CH_02440,Student,18-25,M,Southwest,Phoenix,Near-Prime,1300.0,2017-09-09,1
+CH_02441,Premium,46-60,M,West,Los Angeles,Subprime,14200.0,2023-08-22,0
+CH_02442,Mass Market,18-25,M,Northeast,Boston,Prime,5200.0,2023-08-29,Y
+CH_02443,Mass Market,36-45,M,Southwest,Houston,Subprime,3800.0,2019-12-07,1
+CH_02444,Affluent,60+,F,Midwest,Detroit,Near-Prime,14700.0,2018-05-08,1
+CH_02445,Affluent,36-45,F,Southeast,Charlotte,Near-Prime,13000.0,2017-04-15,1
+CH_02446,Affluent,46-60,M,Northeast,New York,Near-Prime,13600.0,2020-12-25,1
+CH_02447,Mass Market,36-45,M,West,Seattle,Near-Prime,4600.0,2020-11-09,1
+CH_02448,Mass Market,46-60,F,Southeast,Miami,Near-Prime,4000.0,2020-12-02,1
+CH_02449,Affluent,36-45,F,Southwest,Dallas,Near-Prime,11300.0,2022-02-08,1
+CH_02450,Affluent,46-60,M,Midwest,Chicago,Subprime,8200.0,2019-09-29,1
+CH_02451,Affluent,26-35,F,Northeast,Boston,Super-Prime,21100.0,2021-06-08,1
+CH_02452,Student,18-25,F,West,San Francisco,Near-Prime,1500.0,2021-03-18,1
+CH_02453,Affluent,26-35,F,West,San Francisco,Subprime,8300.0,2022-04-30,1
+CH_02454,Student,36-45,M,Midwest,Chicago,Prime,2300.0,2021-11-30,0
+CH_02455,Affluent,26-35,M,Southwest,Phoenix,Near-Prime,13500.0,2016-04-14,1
+CH_02456,Affluent,26-35,M,Midwest,Minneapolis,Super-Prime,24100.0,2020-12-03,1
+CH_02457,Affluent,46-60,M,Southwest,Dallas,Subprime,10800.0,2023-10-04,1
+CH_02458,Mass Market,26-35,M,Northeast,Philadelphia,Prime,6000.0,2020-06-14,1
+CH_02459,Mass Market,26-35,F,Midwest,Detroit,Super-Prime,8700.0,2020-03-18,1
+CH_02460,Affluent,46-60,M,Southeast,Charlotte,Near-Prime,10200.0,2020-10-28,1
+CH_02461,Small Business,26-35,M,Midwest,Chicago,Near-Prime,12700.0,2020-06-14,1
+CH_02462,Affluent,26-35,M,Midwest,Chicago,Prime,18900.0,2019-03-13,1
+CH_02463,Mass Market,36-45,F,Northeast,New York,Super-Prime,7100.0,2023-11-27,0
+CH_02464,Affluent,26-35,M,West,Seattle,Prime,14700.0,2016-07-24,1
+CH_02465,Mass Market,26-35,M,Northeast,Boston,Prime,7100.0,2022-06-23,1
+CH_02466,Student,18-25,F,Northeast,New York,Near-Prime,1600.0,2017-04-08,1
+CH_02467,Small Business,26-35,F,Southeast,Charlotte,Prime,17700.0,2017-08-22,1
+CH_02468,Affluent,26-35,F,Southwest,Phoenix,Near-Prime,12800.0,2020-10-28,1
+CH_02469,Affluent,18-25,M,Northeast,Boston,Prime,20000.0,2021-01-27,1
+CH_02470,Mass Market,36-45,M,Midwest,Minneapolis,Subprime,3200.0,2023-05-17,1
+CH_02471,Mass Market,36-45,F,Southwest,Dallas,Prime,5700.0,2018-05-05,1
+CH_02472,Small Business,18-25,M,Northeast,Boston,Near-Prime,11600.0,2016-03-15,1
+CH_02473,Student,18-25,F,West,Seattle,Prime,2100.0,2018-01-10,1
+CH_02474,Affluent,46-60,F,Southeast,Miami,Prime,21500.0,2020-04-29,1
+CH_02475,Mass Market,36-45,F,Southwest,Dallas,,7900.0,2018-11-04,1
+CH_02476,Mass Market,26-35,M,Northeast,Philadelphia,Super-Prime,7900.0,2018-01-02,1
+CH_02477,Mass Market,36-45,M,Southwest,Phoenix,Prime,7900.0,2023-04-09,1
+CH_02478,Mass Market,26-35,F,West,Seattle,Prime,7600.0,2020-06-19,1
+CH_02479,Mass Market,46-60,F,Northeast,Boston,Subprime,2700.0,2021-05-06,1
+CH_02480,Premium,60+,M,Northeast,New York,Super-Prime,49100.0,2021-12-17,1
+CH_02481,Affluent,60+,M,Southeast,Atlanta,Prime,15900.0,2019-04-03,1
+CH_02482,Mass Market,26-35,M,Northeast,Philadelphia,Prime,7500.0,2021-11-06,1
+CH_02483,Mass Market,26-35,M,West,Seattle,Prime,5600.0,2023-08-31,1
+CH_02484,Mass Market,26-35,M,Midwest,Chicago,Prime,6300.0,2021-10-06,1
+CH_02485,Student,18-25,F,Midwest,Detroit,Super-Prime,3200.0,2018-05-12,1
+CH_02486,Mass Market,26-35,M,West,Los Angeles,Super-Prime,6700.0,2022-03-12,1
+CH_02487,Student,18-25,F,West,Los Angeles,Prime,2400.0,2017-11-16,1
+CH_02488,Student,18-25,F,West,Los Angeles,Prime,2100.0,2016-07-29,1
+CH_02489,Mass Market,60+,F,Southeast,Charlotte,Super-Prime,6800.0,2019-07-14,1
+CH_02490,Affluent,18-25,F,Southeast,Charlotte,Prime,22600.0,2020-01-20,1
+CH_02491,Premium,18-25,M,Southeast,Atlanta,Prime,33700.0,2019-09-26,yes
+CH_02492,Mass Market,46-60,Other,Southeast,Miami,Prime,7600.0,2018-01-30,1
+CH_02493,Mass Market,46-60,M,Southeast,Charlotte,Prime,7500.0,2018-03-03,1
+CH_02494,Premium,36-45,F,Northeast,New York,Prime,26000.0,2023-04-30,1
+CH_02495,Small Business,36-45,M,Southeast,Charlotte,Prime,14800.0,2018-04-26,1
+CH_02496,Affluent,26-35,M,Midwest,Detroit,Super-Prime,22100.0,2022-03-24,1
+CH_02497,Affluent,26-35,F,Southeast,Miami,Super-Prime,24100.0,2018-01-18,1
+CH_02498,Mass Market,36-45,M,Northeast,New York,,5300.0,2016-11-08,1
+CH_02499,Student,18-25,M,Southeast,Charlotte,Near-Prime,-1400.0,2016-07-02,1
+CH_02500,Affluent,36-45,F,Midwest,Detroit,Prime,21500.0,2017-12-07,1

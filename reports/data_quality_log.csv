@@ -1,0 +1,22 @@
+table_name,issue_type,rule_applied,rows_affected,action_taken
+dim_cardholders,inconsistent_category_labels,Normalized customer_segment casing and underscores,21,Corrected & Retained
+dim_cardholders,missing_non_key_values,Imputed missing credit_score_band to 'Unknown',45,Corrected & Retained
+dim_cardholders,impossible_numeric_values,Replaced negative/zero credit_limit with segment median,20,Corrected & Retained
+dim_cardholders,incorrect_date_formats,Parsed mixed date strings to ISO YYYY-MM-DD,25,Corrected & Retained
+dim_cardholders,inconsistent_flag_encodings,Standardized Y/N/True/False/yes/no to 1/0,60,Corrected & Retained
+dim_cards,invalid_categorical_values,Mapped invalid card_network codes to 'Unknown' to preserve card FK,20,Corrected & Retained
+dim_cards,invalid_date_order,Corrected expiry_date < issue_date to issue_date + 4 years,20,Corrected & Retained
+dim_merchants,inconsistent_category_labels,"Trimmed whitespace, fixed typos/casing in merchant_category",35,Corrected & Retained
+dim_merchants,inconsistent_flag_encodings,Standardized is_online_merchant flags to 1/0,40,Corrected & Retained
+fact_transactions,duplicate_records,Deduplicated by transaction_id keeping first occurrence,60,Excluded duplicates
+fact_transactions,incorrect_date_formats,Normalized DD/MM/YYYY and MM-DD-YYYY timestamps to ISO,70,Corrected & Retained
+fact_transactions,inconsistent_flag_encodings,Standardized is_international mixed flags to 1/0,80,Corrected & Retained
+fact_transactions,missing_non_key_values,Imputed missing distance_from_home_km using is_international median,85,Corrected & Retained
+fact_transactions,invalid_categorical_values,Mapped invalid transaction_status codes to 'Pending',30,Corrected & Retained
+fact_transactions,invalid_date_order,Fixed settlement_date < transaction_date (+2 days); kept Declined/Pending NULL,30,Corrected & Retained
+fact_transactions,impossible_numeric_values,"Excluded negative, zero, and >$100k impossible transaction amounts",70,Excluded invalid records
+fact_transactions,orphan_foreign_keys,Excluded transactions failing dimension FK integrity,25,Excluded orphans
+fact_fraud_alerts,duplicate_records,Deduplicated by alert_id keeping first occurrence,15,Excluded duplicates
+fact_fraud_alerts,missing_non_key_values,Imputed missing risk_score with rule_triggered median,35,Corrected & Retained
+fact_fraud_alerts,orphan_foreign_keys,Removed alerts whose transaction_id is missing or excluded,16,Excluded orphans
+"fact_transactions,fact_fraud_alerts",legitimate_nulls_preserved,"Preserved empty settlement_date (Declined/Pending), dispute_amount (non-fraud/Pending), analyst_decision_date (Under_Investigation)",20883,Retained as NULL

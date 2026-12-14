@@ -1,0 +1,114 @@
+// ============================================================================
+// Power BI DAX Measures for Credit Card Transaction & Fraud Pattern Analysis
+// Model Tables: fact_transactions_enriched, fact_fraud_alerts, dim_cardholders,
+//   dim_cards, dim_merchants, dim_channels, dim_date
+// ============================================================================
+
+Total Transactions =
+COUNT ( fact_transactions_enriched[transaction_id] )
+
+Total Spend ($) =
+SUM ( fact_transactions_enriched[amount] )
+
+Confirmed Fraud Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions_enriched ),
+    fact_transactions_enriched[is_fraud] = 1
+)
+
+Legitimate Transaction Count =
+CALCULATE (
+    COUNTROWS ( fact_transactions_enriched ),
+    fact_transactions_enriched[is_fraud] = 0
+)
+
+Fraud Rate (%) =
+DIVIDE ( [Confirmed Fraud Count], [Total Transactions], 0 ) * 100
+
+Fraud Value Exposure ($) =
+CALCULATE (
+    SUM ( fact_transactions_enriched[amount] ),
+    fact_transactions_enriched[is_fraud] = 1
+)
+
+Fraud Value Rate (%) =
+DIVIDE ( [Fraud Value Exposure ($)], [Total Spend ($)], 0 ) * 100
+
+Average Transaction Amount ($) =
+AVERAGE ( fact_transactions_enriched[amount] )
+
+Median Transaction Amount ($) =
+MEDIAN ( fact_transactions_enriched[amount] )
+
+Average Fraud Ticket ($) =
+CALCULATE (
+    AVERAGE ( fact_transactions_enriched[amount] ),
+    fact_transactions_enriched[is_fraud] = 1
+)
+
+Rule-Flagged Transactions =
+CALCULATE (
+    COUNTROWS ( fact_transactions_enriched ),
+    fact_transactions_enriched[any_rule_flagged] = 1
+)
+
+Rule Flag Rate (%) =
+DIVIDE ( [Rule-Flagged Transactions], [Total Transactions], 0 ) * 100
+
+True Positives (Flagged Fraud) =
+CALCULATE (
+    COUNTROWS ( fact_transactions_enriched ),
+    fact_transactions_enriched[any_rule_flagged] = 1,
+    fact_transactions_enriched[is_fraud] = 1
+)
+
+False Positives (Legit Flagged) =
+CALCULATE (
+    COUNTROWS ( fact_transactions_enriched ),
+    fact_transactions_enriched[any_rule_flagged] = 1,
+    fact_transactions_enriched[is_fraud] = 0
+)
+
+Rule Detection Precision (%) =
+DIVIDE ( [True Positives (Flagged Fraud)], [Rule-Flagged Transactions], 0 ) * 100
+
+Rule Detection Recall (%) =
+DIVIDE ( [True Positives (Flagged Fraud)], [Confirmed Fraud Count], 0 ) * 100
+
+False Positive Rate (%) =
+DIVIDE ( [False Positives (Legit Flagged)], [Legitimate Transaction Count], 0 ) * 100
+
+Previous Month Transactions =
+CALCULATE (
+    [Total Transactions],
+    DATEADD ( dim_date[full_date], -1, MONTH )
+)
+
+MoM Transaction Growth (%) =
+DIVIDE (
+    [Total Transactions] - [Previous Month Transactions],
+    [Previous Month Transactions],
+    0
+) * 100
+
+Previous Month Fraud =
+CALCULATE (
+    [Confirmed Fraud Count],
+    DATEADD ( dim_date[full_date], -1, MONTH )
+)
+
+MoM Fraud Growth (%) =
+DIVIDE (
+    [Confirmed Fraud Count] - [Previous Month Fraud],
+    [Previous Month Fraud],
+    0
+) * 100
+
+Total Disputed Fraud ($) =
+SUM ( fact_transactions_enriched[dispute_amount] )
+
+Total Recovered Fraud ($) =
+SUM ( fact_fraud_alerts[recovery_amount] )
+
+Net Fraud Recovery Rate (%) =
+DIVIDE ( [Total Recovered Fraud ($)], [Total Disputed Fraud ($)], 0 ) * 100

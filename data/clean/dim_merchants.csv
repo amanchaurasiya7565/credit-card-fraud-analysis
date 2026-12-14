@@ -1,0 +1,451 @@
+merchant_id,merchant_name,merchant_category,mcc_code,merchant_region,merchant_country,merchant_risk_tier,is_online_merchant
+MER_0001,MedCare #001,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0002,NovaElectro #002,Electronics & Gadgets,5732,West,USA,High,1
+MER_0003,SkyJet Air #003,Travel & Airlines,4511,Northeast,USA,High,1
+MER_0004,ClickShop #004,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0005,PrimeCart #005,E-Commerce Retail,5999,West,USA,Medium,0
+MER_0006,OmniStore #006,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0007,AeroFuel #007,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0008,HighwayGas #008,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0009,GridPower #009,Utilities & Telecom,4814,West,USA,Low,0
+MER_0010,OmniStore #010,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0011,MedCare #011,Healthcare & Pharmacy,5912,Cross-Border,UK,Low,0
+MER_0012,ArcadeCloud #012,Gaming & Digital Goods,5816,Southeast,USA,High,1
+MER_0013,GreenGrocer #013,Grocery,5411,Midwest,USA,Low,0
+MER_0014,MedCare #014,Healthcare & Pharmacy,5912,Midwest,USA,Low,0
+MER_0015,GreenGrocer #015,Grocery,5411,Midwest,USA,Low,0
+MER_0016,VoyageHub #016,Travel & Airlines,4511,Cross-Border,UAE,High,0
+MER_0017,SpiceRoute #017,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0018,ClickShop #018,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0019,OmniStore #019,E-Commerce Retail,5999,Cross-Border,Germany,Medium,1
+MER_0020,CityMarket #020,Grocery,5411,Midwest,USA,Low,0
+MER_0021,SkyJet Air #021,Travel & Airlines,4511,Northeast,USA,High,1
+MER_0022,SkyJet Air #022,Travel & Airlines,4511,West,USA,High,1
+MER_0023,PrimeCart #023,E-Commerce Retail,5999,Cross-Border,Japan,Medium,1
+MER_0024,GridPower #024,Utilities & Telecom,4814,West,USA,Low,0
+MER_0025,OmniStore #025,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0026,PrimeCart #026,E-Commerce Retail,5999,Cross-Border,Germany,Medium,1
+MER_0027,StreamKey #027,Gaming & Digital Goods,5816,West,USA,High,1
+MER_0028,DailyBasket #028,Grocery,5411,Southeast,USA,Low,0
+MER_0029,PixelWorld #029,Electronics & Gadgets,5732,Northeast,USA,High,1
+MER_0030,VoltTech #030,Electronics & Gadgets,5732,Southwest,USA,High,0
+MER_0031,AquaUtility #031,Utilities & Telecom,4814,Southeast,USA,Low,1
+MER_0032,ClickShop #032,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0033,PetroStop #033,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0034,PetroStop #034,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0035,OmniStore #035,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0036,GreenGrocer #036,Grocery,5411,Cross-Border,Canada,Low,0
+MER_0037,DailyBasket #037,Grocery,5411,Cross-Border,UAE,Low,0
+MER_0038,OmniStore #038,E-Commerce Retail,5999,Cross-Border,Japan,Medium,1
+MER_0039,ArcadeCloud #039,Gaming & Digital Goods,5816,Southwest,USA,High,1
+MER_0040,GreenGrocer #040,Grocery,5411,Cross-Border,UAE,Low,0
+MER_0041,FreshMart #041,Grocery,5411,Southwest,USA,Low,0
+MER_0042,DailyBasket #042,Grocery,5411,Southwest,USA,Low,0
+MER_0043,CityMarket #043,Grocery,5411,West,USA,Low,0
+MER_0044,ArcadeCloud #044,Gaming & Digital Goods,5816,Midwest,USA,High,1
+MER_0045,HarborGrill #045,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0046,ClickShop #046,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0047,MedCare #047,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0048,VelvetWatch #048,Luxury & Jewelry,5944,Cross-Border,UAE,High,1
+MER_0049,CafeNova #049,Dining & Restaurants,5812,Northeast,USA,Medium,0
+MER_0050,StreamKey #050,Gaming & Digital Goods,5816,Midwest,USA,High,1
+MER_0051,SwiftBuy #051,E-Commerce Retail,5999,Cross-Border,Canada,Medium,1
+MER_0052,StreamKey #052,Gaming & Digital Goods,5816,Southwest,USA,High,1
+MER_0053,SpiceRoute #053,Dining & Restaurants,5812,Cross-Border,Canada,Medium,0
+MER_0054,NovaElectro #054,Electronics & Gadgets,5732,Northeast,USA,High,0
+MER_0055,ClearTel #055,Utilities & Telecom,4814,Cross-Border,Japan,Low,1
+MER_0056,ClickShop #056,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0057,OmniStore #057,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0058,CafeNova #058,Dining & Restaurants,5812,Cross-Border,Japan,Medium,0
+MER_0059,HarborGrill #059,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0060,MetroFuel #060,Fuel & Gas,5541,Cross-Border,Singapore,Low,0
+MER_0061,NovaElectro #061,Electronics & Gadgets,5732,Northeast,USA,High,0
+MER_0062,SpiceRoute #062,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0063,DailyBasket #063,Grocery,5411,Southwest,USA,Low,0
+MER_0064,OmniStore #064,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0065,PrimeCart #065,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0066,CityMarket #066,Grocery,5411,Southeast,USA,Low,0
+MER_0067,AquaUtility #067,Utilities & Telecom,4814,Southeast,USA,Low,1
+MER_0068,HarborGrill #068,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0069,GlobalStay #069,Travel & Airlines,4511,Southwest,USA,High,1
+MER_0070,FiberNet #070,Utilities & Telecom,4814,Cross-Border,Germany,Low,1
+MER_0071,AquaUtility #071,Utilities & Telecom,4814,West,USA,Low,1
+MER_0072,SwiftBuy #072,E-Commerce Retail,5999,Cross-Border,UAE,Medium,1
+MER_0073,MetroFuel #073,Fuel & Gas,5541,Southwest,USA,Low,0
+MER_0074,ByteZone #074,Electronics & Gadgets,5732,Cross-Border,Germany,High,0
+MER_0075,HorizonFlights #075,Travel & Airlines,4511,Southwest,USA,High,1
+MER_0076,VoltTech #076,Electronics & Gadgets,5732,Southeast,USA,High,1
+MER_0077,HealthHub #077,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0078,AeroFuel #078,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0079,HarborGrill #079,Dining & Restaurants,5812,Cross-Border,Japan,Medium,0
+MER_0080,PetroStop #080,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0081,HighwayGas #081,Fuel & Gas,5541,Cross-Border,UK,Low,0
+MER_0082,CarePlus #082,Healthcare & Pharmacy,5912,Midwest,USA,Low,0
+MER_0083,CafeNova #083,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0084,FiberNet #084,Utilities & Telecom,4814,Midwest,USA,Low,0
+MER_0085,FiberNet #085,Utilities & Telecom,4814,Cross-Border,Canada,Low,1
+MER_0086,PetroStop #086,Fuel & Gas,5541,West,USA,Low,0
+MER_0087,SwiftBuy #087,E-Commerce Retail,5999,Cross-Border,UK,Medium,1
+MER_0088,FiberNet #088,Utilities & Telecom,4814,Southwest,USA,Low,1
+MER_0089,SwiftBuy #089,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0090,ClickShop #090,E-Commerce Retail,5999,Cross-Border,Singapore,Medium,1
+MER_0091,SwiftBuy #091,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0092,StreamKey #092,Gaming & Digital Goods,5816,West,USA,High,1
+MER_0093,PixelVault #093,Gaming & Digital Goods,5816,Southeast,USA,High,1
+MER_0094,FreshMart #094,Grocery,5411,West,USA,Low,0
+MER_0095,FiberNet #095,Utilities & Telecom,4814,Midwest,USA,Low,1
+MER_0096,VoyageHub #096,Travel & Airlines,4511,Cross-Border,Singapore,High,1
+MER_0097,VoyageHub #097,Travel & Airlines,4511,Southwest,USA,High,1
+MER_0098,FreshMart #098,Grocery,5411,West,USA,Low,0
+MER_0099,LuxeAtelier #099,Luxury & Jewelry,5944,Cross-Border,Canada,High,1
+MER_0100,ByteZone #100,Electronics & Gadgets,5732,Northeast,USA,High,0
+MER_0101,NovaElectro #101,Electronics & Gadgets,5732,Southeast,USA,High,1
+MER_0102,PetroStop #102,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0103,CafeNova #103,Dining & Restaurants,5812,Midwest,USA,Medium,1
+MER_0104,UrbanBistro #104,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0105,MedCare #105,Healthcare & Pharmacy,5912,Midwest,USA,Low,1
+MER_0106,HighwayGas #106,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0107,GreenGrocer #107,Grocery,5411,Southwest,USA,Low,0
+MER_0108,ByteZone #108,Electronics & Gadgets,5732,Southeast,USA,High,0
+MER_0109,CafeNova #109,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0110,PrimeCart #110,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0111,HighwayGas #111,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0112,ArcadeCloud #112,Gaming & Digital Goods,5816,Southeast,USA,High,1
+MER_0113,PlayForge #113,Gaming & Digital Goods,5816,Northeast,USA,High,1
+MER_0114,OmniStore #114,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0115,ClearTel #115,Utilities & Telecom,4814,Midwest,USA,Low,1
+MER_0116,AeroFuel #116,Fuel & Gas,5541,West,USA,Low,0
+MER_0117,ClickShop #117,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0118,NovaElectro #118,Electronics & Gadgets,5732,Southwest,USA,High,1
+MER_0119,CrownJewels #119,Luxury & Jewelry,5944,Northeast,USA,High,1
+MER_0120,GreenGrocer #120,Grocery,5411,Midwest,USA,Low,0
+MER_0121,AquaUtility #121,Utilities & Telecom,4814,Cross-Border,UAE,Low,1
+MER_0122,HealthHub #122,Healthcare & Pharmacy,5912,Cross-Border,Singapore,Low,0
+MER_0123,HealthHub #123,Healthcare & Pharmacy,5912,Northeast,USA,Low,1
+MER_0124,ClickShop #124,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0125,HarborGrill #125,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0126,PixelWorld #126,Electronics & Gadgets,5732,Cross-Border,Singapore,High,1
+MER_0127,AeroFuel #127,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0128,HealthHub #128,Healthcare & Pharmacy,5912,Midwest,USA,Low,1
+MER_0129,HarborGrill #129,Dining & Restaurants,5812,Cross-Border,Canada,Medium,0
+MER_0130,SkyJet Air #130,Travel & Airlines,4511,Southeast,USA,High,0
+MER_0131,GlobalStay #131,Travel & Airlines,4511,Midwest,USA,High,1
+MER_0132,VoltTech #132,Electronics & Gadgets,5732,Cross-Border,Germany,High,0
+MER_0133,UrbanBistro #133,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0134,MetroFuel #134,Fuel & Gas,5541,Southwest,USA,Low,0
+MER_0135,SwiftBuy #135,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0136,PlayForge #136,Gaming & Digital Goods,5816,Southeast,USA,High,1
+MER_0137,GridPower #137,Utilities & Telecom,4814,West,USA,Low,1
+MER_0138,HighwayGas #138,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0139,CityMarket #139,Grocery,5411,Midwest,USA,Low,0
+MER_0140,ClickShop #140,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0141,CafeNova #141,Dining & Restaurants,5812,Cross-Border,UAE,Medium,0
+MER_0142,FreshMart #142,Grocery,5411,Southwest,USA,Low,0
+MER_0143,PetroStop #143,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0144,ClickShop #144,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0145,CarePlus #145,Healthcare & Pharmacy,5912,Midwest,USA,Low,0
+MER_0146,PetroStop #146,Fuel & Gas,5541,Cross-Border,Germany,Low,0
+MER_0147,SwiftBuy #147,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0148,GreenGrocer #148,Grocery,5411,West,USA,Low,0
+MER_0149,CityMarket #149,Grocery,5411,West,USA,Low,0
+MER_0150,PetroStop #150,Fuel & Gas,5541,Cross-Border,Singapore,Low,0
+MER_0151,GridPower #151,Utilities & Telecom,4814,Midwest,USA,Low,0
+MER_0152,DailyBasket #152,Grocery,5411,West,USA,Low,0
+MER_0153,CityMarket #153,Grocery,5411,Midwest,USA,Low,0
+MER_0154,HighwayGas #154,Fuel & Gas,5541,Cross-Border,Germany,Low,0
+MER_0155,OmniStore #155,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0156,VoyageHub #156,Travel & Airlines,4511,Midwest,USA,High,1
+MER_0157,PetroStop #157,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0158,PrimeCart #158,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0159,PetroStop #159,Fuel & Gas,5541,Cross-Border,UAE,Low,0
+MER_0160,NovaElectro #160,Electronics & Gadgets,5732,Southeast,USA,High,0
+MER_0161,MetroFuel #161,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0162,GreenGrocer #162,Grocery,5411,West,USA,Low,0
+MER_0163,VitaPharm #163,Healthcare & Pharmacy,5912,Midwest,USA,Low,0
+MER_0164,DailyBasket #164,Grocery,5411,Midwest,USA,Low,0
+MER_0165,AeroFuel #165,Fuel & Gas,5541,Cross-Border,Canada,Low,0
+MER_0166,FiberNet #166,Utilities & Telecom,4814,Midwest,USA,Low,1
+MER_0167,ClickShop #167,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0168,GreenGrocer #168,Grocery,5411,Midwest,USA,Low,0
+MER_0169,AquaUtility #169,Utilities & Telecom,4814,Northeast,USA,Low,1
+MER_0170,VoltTech #170,Electronics & Gadgets,5732,Northeast,USA,High,0
+MER_0171,AquaUtility #171,Utilities & Telecom,4814,Southeast,USA,Low,1
+MER_0172,HighwayGas #172,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0173,SpiceRoute #173,Dining & Restaurants,5812,Northeast,USA,Medium,0
+MER_0174,DailyBasket #174,Grocery,5411,Midwest,USA,Low,0
+MER_0175,GlobalStay #175,Travel & Airlines,4511,Southwest,USA,High,0
+MER_0176,AeroFuel #176,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0177,DailyBasket #177,Grocery,5411,Southwest,USA,Low,0
+MER_0178,GlobalStay #178,Travel & Airlines,4511,West,USA,High,0
+MER_0179,ByteZone #179,Electronics & Gadgets,5732,Southwest,USA,High,0
+MER_0180,PrimeCart #180,E-Commerce Retail,5999,West,USA,Medium,0
+MER_0181,AeroFuel #181,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0182,UrbanBistro #182,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0183,LuxeAtelier #183,Luxury & Jewelry,5944,Cross-Border,UAE,High,0
+MER_0184,SpiceRoute #184,Dining & Restaurants,5812,Cross-Border,Canada,Medium,0
+MER_0185,PlayForge #185,Gaming & Digital Goods,5816,Midwest,USA,High,1
+MER_0186,SwiftBuy #186,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0187,ByteZone #187,Electronics & Gadgets,5732,Midwest,USA,High,1
+MER_0188,PetroStop #188,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0189,ArcadeCloud #189,Gaming & Digital Goods,5816,Southeast,USA,High,1
+MER_0190,NovaElectro #190,Electronics & Gadgets,5732,West,USA,High,1
+MER_0191,VoyageHub #191,Travel & Airlines,4511,Northeast,USA,High,1
+MER_0192,PixelVault #192,Gaming & Digital Goods,5816,Southwest,USA,High,1
+MER_0193,VoyageHub #193,Travel & Airlines,4511,West,USA,High,1
+MER_0194,CafeNova #194,Dining & Restaurants,5812,Cross-Border,Japan,Medium,0
+MER_0195,OmniStore #195,E-Commerce Retail,5999,Cross-Border,Canada,Medium,1
+MER_0196,GlobalStay #196,Travel & Airlines,4511,Cross-Border,Singapore,High,0
+MER_0197,PrimeCart #197,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0198,OmniStore #198,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0199,ClickShop #199,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0200,NovaElectro #200,Electronics & Gadgets,5732,Southwest,USA,High,1
+MER_0201,GreenGrocer #201,Grocery,5411,Midwest,USA,Low,0
+MER_0202,SwiftBuy #202,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0203,HarborGrill #203,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0204,PixelWorld #204,Electronics & Gadgets,5732,West,USA,High,0
+MER_0205,HighwayGas #205,Fuel & Gas,5541,West,USA,Low,0
+MER_0206,HarborGrill #206,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0207,FreshMart #207,Grocery,5411,West,USA,Low,0
+MER_0208,ClickShop #208,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0209,HorizonFlights #209,Travel & Airlines,4511,Midwest,USA,High,1
+MER_0210,ClickShop #210,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0211,UrbanBistro #211,Dining & Restaurants,5812,Cross-Border,Germany,Medium,0
+MER_0212,ClearTel #212,Utilities & Telecom,4814,Midwest,USA,Low,1
+MER_0213,SwiftBuy #213,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0214,NovaElectro #214,Electronics & Gadgets,5732,Cross-Border,Canada,High,1
+MER_0215,ClickShop #215,E-Commerce Retail,5999,Cross-Border,Germany,Medium,1
+MER_0216,CityMarket #216,Grocery,5411,Northeast,USA,Low,0
+MER_0217,CafeNova #217,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0218,SwiftBuy #218,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0219,HarborGrill #219,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0220,ClickShop #220,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0221,ArcadeCloud #221,Gaming & Digital Goods,5816,Southeast,USA,High,1
+MER_0222,ByteZone #222,Electronics & Gadgets,5732,Cross-Border,Japan,High,1
+MER_0223,GreenGrocer #223,Grocery,5411,Midwest,USA,Low,0
+MER_0224,HarborGrill #224,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0225,OmniStore #225,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0226,ByteZone #226,Electronics & Gadgets,5732,West,USA,High,1
+MER_0227,MetroFuel #227,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0228,CityMarket #228,Grocery,5411,Cross-Border,UK,Low,0
+MER_0229,PrimeCart #229,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0230,UrbanBistro #230,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0231,MetroFuel #231,Fuel & Gas,5541,West,USA,Low,0
+MER_0232,ArcadeCloud #232,Gaming & Digital Goods,5816,West,USA,High,1
+MER_0233,GridPower #233,Utilities & Telecom,4814,Cross-Border,Canada,Low,1
+MER_0234,FreshMart #234,Grocery,5411,West,USA,Low,0
+MER_0235,CityMarket #235,Grocery,5411,Southeast,USA,Low,0
+MER_0236,PetroStop #236,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0237,GreenGrocer #237,Grocery,5411,Northeast,USA,Low,0
+MER_0238,CarePlus #238,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0239,DailyBasket #239,Grocery,5411,West,USA,Low,1
+MER_0240,UrbanBistro #240,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0241,CarePlus #241,Healthcare & Pharmacy,5912,Northeast,USA,Low,0
+MER_0242,SwiftBuy #242,E-Commerce Retail,5999,Southeast,USA,Medium,0
+MER_0243,LuxeAtelier #243,Luxury & Jewelry,5944,Southeast,USA,High,1
+MER_0244,LuxeAtelier #244,Luxury & Jewelry,5944,Southeast,USA,High,0
+MER_0245,HealthHub #245,Healthcare & Pharmacy,5912,Cross-Border,Singapore,Low,1
+MER_0246,CarePlus #246,Healthcare & Pharmacy,5912,Northeast,USA,Low,1
+MER_0247,OmniStore #247,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0248,CarePlus #248,Healthcare & Pharmacy,5912,Midwest,USA,Low,0
+MER_0249,SkyJet Air #249,Travel & Airlines,4511,Southeast,USA,High,0
+MER_0250,SwiftBuy #250,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0251,HighwayGas #251,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0252,MedCare #252,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0253,ByteZone #253,Electronics & Gadgets,5732,Midwest,USA,High,1
+MER_0254,SpiceRoute #254,Dining & Restaurants,5812,Cross-Border,Germany,Medium,0
+MER_0255,OmniStore #255,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0256,OmniStore #256,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0257,UrbanBistro #257,Dining & Restaurants,5812,Cross-Border,Canada,Medium,0
+MER_0258,FiberNet #258,Utilities & Telecom,4814,Southwest,USA,Low,1
+MER_0259,PrimeCart #259,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0260,FreshMart #260,Grocery,5411,West,USA,Low,1
+MER_0261,PrimeCart #261,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0262,CityMarket #262,Grocery,5411,Midwest,USA,Low,0
+MER_0263,NovaElectro #263,Electronics & Gadgets,5732,Northeast,USA,High,0
+MER_0264,PrimeCart #264,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0265,PetroStop #265,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0266,HorizonFlights #266,Travel & Airlines,4511,Southwest,USA,High,1
+MER_0267,SwiftBuy #267,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0268,ClickShop #268,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0269,AquaUtility #269,Utilities & Telecom,4814,Northeast,USA,Low,1
+MER_0270,CafeNova #270,Dining & Restaurants,5812,Cross-Border,Germany,Medium,1
+MER_0271,HarborGrill #271,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0272,CarePlus #272,Healthcare & Pharmacy,5912,Northeast,USA,Low,1
+MER_0273,CafeNova #273,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0274,HighwayGas #274,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0275,ByteZone #275,Electronics & Gadgets,5732,Northeast,USA,High,1
+MER_0276,AurumHouse #276,Luxury & Jewelry,5944,Midwest,USA,High,0
+MER_0277,ClearTel #277,Utilities & Telecom,4814,West,USA,Low,1
+MER_0278,FiberNet #278,Utilities & Telecom,4814,Southwest,USA,Low,1
+MER_0279,HighwayGas #279,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0280,VoltTech #280,Electronics & Gadgets,5732,Southwest,USA,High,1
+MER_0281,MetroFuel #281,Fuel & Gas,5541,West,USA,Low,0
+MER_0282,SkyJet Air #282,Travel & Airlines,4511,West,USA,High,1
+MER_0283,ByteZone #283,Electronics & Gadgets,5732,Northeast,USA,High,1
+MER_0284,GridPower #284,Utilities & Telecom,4814,Midwest,USA,Low,1
+MER_0285,SkyJet Air #285,Travel & Airlines,4511,Midwest,USA,High,1
+MER_0286,CafeNova #286,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0287,AquaUtility #287,Utilities & Telecom,4814,Northeast,USA,Low,1
+MER_0288,PixelWorld #288,Electronics & Gadgets,5732,West,USA,High,1
+MER_0289,UrbanBistro #289,Dining & Restaurants,5812,Northeast,USA,Medium,0
+MER_0290,CityMarket #290,Grocery,5411,Cross-Border,Singapore,Low,0
+MER_0291,PrimeCart #291,E-Commerce Retail,5999,Cross-Border,UAE,Medium,1
+MER_0292,SwiftBuy #292,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0293,SwiftBuy #293,E-Commerce Retail,5999,Cross-Border,Germany,Medium,1
+MER_0294,VitaPharm #294,Healthcare & Pharmacy,5912,Southwest,USA,Low,1
+MER_0295,PrimeCart #295,E-Commerce Retail,5999,Northeast,USA,Medium,1
+MER_0296,FiberNet #296,Utilities & Telecom,4814,Southwest,USA,Low,1
+MER_0297,HarborGrill #297,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0298,PetroStop #298,Fuel & Gas,5541,Cross-Border,Singapore,Low,0
+MER_0299,OmniStore #299,E-Commerce Retail,5999,Cross-Border,Canada,Medium,1
+MER_0300,VoyageHub #300,Travel & Airlines,4511,West,USA,High,1
+MER_0301,GreenGrocer #301,Grocery,5411,Midwest,USA,Low,0
+MER_0302,DailyBasket #302,Grocery,5411,West,USA,Low,1
+MER_0303,GlobalStay #303,Travel & Airlines,4511,West,USA,High,1
+MER_0304,ClearTel #304,Utilities & Telecom,4814,West,USA,Low,1
+MER_0305,AquaUtility #305,Utilities & Telecom,4814,Northeast,USA,Low,0
+MER_0306,UrbanBistro #306,Dining & Restaurants,5812,Northeast,USA,Medium,1
+MER_0307,HarborGrill #307,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0308,GreenGrocer #308,Grocery,5411,Southwest,USA,Low,0
+MER_0309,GlobalStay #309,Travel & Airlines,4511,Southeast,USA,High,1
+MER_0310,AeroFuel #310,Fuel & Gas,5541,Cross-Border,UAE,Low,0
+MER_0311,VoyageHub #311,Travel & Airlines,4511,West,USA,High,0
+MER_0312,SkyJet Air #312,Travel & Airlines,4511,Cross-Border,Singapore,High,1
+MER_0313,PetroStop #313,Fuel & Gas,5541,Cross-Border,Germany,Low,0
+MER_0314,HorizonFlights #314,Travel & Airlines,4511,West,USA,High,1
+MER_0315,SwiftBuy #315,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0316,LuxeAtelier #316,Luxury & Jewelry,5944,Cross-Border,Canada,High,0
+MER_0317,PrimeCart #317,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0318,HealthHub #318,Healthcare & Pharmacy,5912,West,USA,Low,1
+MER_0319,ClickShop #319,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0320,PrimeCart #320,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0321,SwiftBuy #321,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0322,UrbanBistro #322,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0323,SkyJet Air #323,Travel & Airlines,4511,Southeast,USA,High,1
+MER_0324,FiberNet #324,Utilities & Telecom,4814,Southeast,USA,Low,1
+MER_0325,VelvetWatch #325,Luxury & Jewelry,5944,West,USA,High,1
+MER_0326,AquaUtility #326,Utilities & Telecom,4814,Southwest,USA,Low,1
+MER_0327,GreenGrocer #327,Grocery,5411,Southwest,USA,Low,0
+MER_0328,AeroFuel #328,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0329,StreamKey #329,Gaming & Digital Goods,5816,Cross-Border,Germany,High,1
+MER_0330,VoyageHub #330,Travel & Airlines,4511,Southwest,USA,High,1
+MER_0331,HealthHub #331,Healthcare & Pharmacy,5912,West,USA,Low,0
+MER_0332,ByteZone #332,Electronics & Gadgets,5732,Southeast,USA,High,1
+MER_0333,PetroStop #333,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0334,AeroFuel #334,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0335,GreenGrocer #335,Grocery,5411,Midwest,USA,Low,0
+MER_0336,SpiceRoute #336,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0337,UrbanBistro #337,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0338,DailyBasket #338,Grocery,5411,Southeast,USA,Low,0
+MER_0339,GreenGrocer #339,Grocery,5411,Southwest,USA,Low,0
+MER_0340,VitaPharm #340,Healthcare & Pharmacy,5912,Southeast,USA,Low,0
+MER_0341,AeroFuel #341,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0342,HarborGrill #342,Dining & Restaurants,5812,Northeast,USA,Medium,0
+MER_0343,UrbanBistro #343,Dining & Restaurants,5812,West,USA,Medium,1
+MER_0344,PetroStop #344,Fuel & Gas,5541,West,USA,Low,0
+MER_0345,FreshMart #345,Grocery,5411,Cross-Border,Canada,Low,0
+MER_0346,PrimeCart #346,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0347,GlobalStay #347,Travel & Airlines,4511,Northeast,USA,High,0
+MER_0348,SpiceRoute #348,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0349,SpiceRoute #349,Dining & Restaurants,5812,Northeast,USA,Medium,1
+MER_0350,VelvetWatch #350,Luxury & Jewelry,5944,West,USA,High,1
+MER_0351,SkyJet Air #351,Travel & Airlines,4511,Northeast,USA,High,1
+MER_0352,FiberNet #352,Utilities & Telecom,4814,Southeast,USA,Low,0
+MER_0353,NovaElectro #353,Electronics & Gadgets,5732,Northeast,USA,High,1
+MER_0354,SpiceRoute #354,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0355,CafeNova #355,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0356,SwiftBuy #356,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0357,MedCare #357,Healthcare & Pharmacy,5912,Midwest,USA,Low,0
+MER_0358,NovaElectro #358,Electronics & Gadgets,5732,Southwest,USA,High,1
+MER_0359,AeroFuel #359,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0360,HealthHub #360,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0361,FreshMart #361,Grocery,5411,West,USA,Low,0
+MER_0362,ClickShop #362,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0363,FiberNet #363,Utilities & Telecom,4814,Southeast,USA,Low,0
+MER_0364,MedCare #364,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0365,PixelWorld #365,Electronics & Gadgets,5732,Cross-Border,UK,High,0
+MER_0366,HighwayGas #366,Fuel & Gas,5541,Cross-Border,Japan,Low,0
+MER_0367,FreshMart #367,Grocery,5411,Northeast,USA,Low,0
+MER_0368,CafeNova #368,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0369,HealthHub #369,Healthcare & Pharmacy,5912,West,USA,Low,0
+MER_0370,FreshMart #370,Grocery,5411,Southwest,USA,Low,0
+MER_0371,ClearTel #371,Utilities & Telecom,4814,Southeast,USA,Low,1
+MER_0372,PetroStop #372,Fuel & Gas,5541,Cross-Border,UAE,Low,0
+MER_0373,MetroFuel #373,Fuel & Gas,5541,West,USA,Low,0
+MER_0374,HorizonFlights #374,Travel & Airlines,4511,Southwest,USA,High,1
+MER_0375,AquaUtility #375,Utilities & Telecom,4814,Southwest,USA,Low,0
+MER_0376,SpiceRoute #376,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0377,AeroFuel #377,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0378,PixelVault #378,Gaming & Digital Goods,5816,West,USA,High,1
+MER_0379,HorizonFlights #379,Travel & Airlines,4511,West,USA,High,1
+MER_0380,VitaPharm #380,Healthcare & Pharmacy,5912,Southwest,USA,Low,1
+MER_0381,PrimeCart #381,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0382,GridPower #382,Utilities & Telecom,4814,Midwest,USA,Low,1
+MER_0383,GreenGrocer #383,Grocery,5411,Northeast,USA,Low,1
+MER_0384,VitaPharm #384,Healthcare & Pharmacy,5912,Cross-Border,UK,Low,0
+MER_0385,CafeNova #385,Dining & Restaurants,5812,Northeast,USA,Medium,0
+MER_0386,ClearTel #386,Utilities & Telecom,4814,West,USA,Low,1
+MER_0387,CarePlus #387,Healthcare & Pharmacy,5912,West,USA,Low,0
+MER_0388,SwiftBuy #388,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0389,NovaElectro #389,Electronics & Gadgets,5732,West,USA,High,1
+MER_0390,PixelWorld #390,Electronics & Gadgets,5732,Cross-Border,UAE,High,1
+MER_0391,CafeNova #391,Dining & Restaurants,5812,Southwest,USA,Medium,0
+MER_0392,SwiftBuy #392,E-Commerce Retail,5999,Cross-Border,Germany,Medium,1
+MER_0393,SpiceRoute #393,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0394,MedCare #394,Healthcare & Pharmacy,5912,Southwest,USA,Low,0
+MER_0395,PrimeCart #395,E-Commerce Retail,5999,Cross-Border,Germany,Medium,1
+MER_0396,DailyBasket #396,Grocery,5411,Cross-Border,Japan,Low,0
+MER_0397,VoltTech #397,Electronics & Gadgets,5732,Southeast,USA,High,0
+MER_0398,GridPower #398,Utilities & Telecom,4814,Cross-Border,Japan,Low,0
+MER_0399,MetroFuel #399,Fuel & Gas,5541,Cross-Border,UAE,Low,0
+MER_0400,ClearTel #400,Utilities & Telecom,4814,Southwest,USA,Low,1
+MER_0401,SkyJet Air #401,Travel & Airlines,4511,Southwest,USA,High,0
+MER_0402,PetroStop #402,Fuel & Gas,5541,Midwest,USA,Low,0
+MER_0403,PrimeCart #403,E-Commerce Retail,5999,Cross-Border,Canada,Medium,0
+MER_0404,GridPower #404,Utilities & Telecom,4814,Southwest,USA,Low,1
+MER_0405,ClickShop #405,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0406,PrimeCart #406,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0407,AurumHouse #407,Luxury & Jewelry,5944,Midwest,USA,High,0
+MER_0408,AquaUtility #408,Utilities & Telecom,4814,Northeast,USA,Low,1
+MER_0409,ClearTel #409,Utilities & Telecom,4814,Southeast,USA,Low,0
+MER_0410,MetroFuel #410,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0411,CafeNova #411,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0412,VoltTech #412,Electronics & Gadgets,5732,Northeast,USA,High,0
+MER_0413,HighwayGas #413,Fuel & Gas,5541,Cross-Border,UK,Low,0
+MER_0414,LuxeAtelier #414,Luxury & Jewelry,5944,Northeast,USA,High,0
+MER_0415,CityMarket #415,Grocery,5411,West,USA,Low,0
+MER_0416,HorizonFlights #416,Travel & Airlines,4511,Northeast,USA,High,0
+MER_0417,ClickShop #417,E-Commerce Retail,5999,West,USA,Medium,1
+MER_0418,PixelWorld #418,Electronics & Gadgets,5732,West,USA,High,0
+MER_0419,UrbanBistro #419,Dining & Restaurants,5812,Midwest,USA,Medium,0
+MER_0420,SwiftBuy #420,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0421,FreshMart #421,Grocery,5411,Northeast,USA,Low,0
+MER_0422,CarePlus #422,Healthcare & Pharmacy,5912,Cross-Border,UK,Low,0
+MER_0423,HorizonFlights #423,Travel & Airlines,4511,Midwest,USA,High,1
+MER_0424,GreenGrocer #424,Grocery,5411,Southeast,USA,Low,0
+MER_0425,VoyageHub #425,Travel & Airlines,4511,West,USA,High,1
+MER_0426,ClearTel #426,Utilities & Telecom,4814,Midwest,USA,Low,1
+MER_0427,HealthHub #427,Healthcare & Pharmacy,5912,Southeast,USA,Low,0
+MER_0428,PrimeCart #428,E-Commerce Retail,5999,Southwest,USA,Medium,1
+MER_0429,DailyBasket #429,Grocery,5411,West,USA,Low,0
+MER_0430,PrimeCart #430,E-Commerce Retail,5999,Midwest,USA,Medium,1
+MER_0431,ArcadeCloud #431,Gaming & Digital Goods,5816,Midwest,USA,High,1
+MER_0432,FreshMart #432,Grocery,5411,Northeast,USA,Low,0
+MER_0433,MetroFuel #433,Fuel & Gas,5541,Southeast,USA,Low,0
+MER_0434,CityMarket #434,Grocery,5411,Southeast,USA,Low,0
+MER_0435,UrbanBistro #435,Dining & Restaurants,5812,Cross-Border,Japan,Medium,0
+MER_0436,SwiftBuy #436,E-Commerce Retail,5999,Southeast,USA,Medium,1
+MER_0437,StreamKey #437,Gaming & Digital Goods,5816,Midwest,USA,High,1
+MER_0438,VitaPharm #438,Healthcare & Pharmacy,5912,Southeast,USA,Low,0
+MER_0439,GreenGrocer #439,Grocery,5411,Northeast,USA,Low,0
+MER_0440,FreshMart #440,Grocery,5411,Southeast,USA,Low,0
+MER_0441,AquaUtility #441,Utilities & Telecom,4814,Cross-Border,Japan,Low,1
+MER_0442,HarborGrill #442,Dining & Restaurants,5812,West,USA,Medium,0
+MER_0443,ByteZone #443,Electronics & Gadgets,5732,Cross-Border,Japan,High,0
+MER_0444,AeroFuel #444,Fuel & Gas,5541,Northeast,USA,Low,0
+MER_0445,SkyJet Air #445,Travel & Airlines,4511,Midwest,USA,High,1
+MER_0446,CafeNova #446,Dining & Restaurants,5812,Southeast,USA,Medium,0
+MER_0447,ByteZone #447,Electronics & Gadgets,5732,Cross-Border,UK,High,0
+MER_0448,VoltTech #448,Electronics & Gadgets,5732,Southeast,USA,High,0
+MER_0449,PixelWorld #449,Electronics & Gadgets,5732,Southeast,USA,High,0
+MER_0450,HealthHub #450,Healthcare & Pharmacy,5912,West,USA,Low,1

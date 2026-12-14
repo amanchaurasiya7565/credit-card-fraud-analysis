@@ -1,0 +1,11 @@
+issue_type,table_name,rows_injected,notes
+legitimate_nulls_preserved,"fact_transactions,fact_fraud_alerts",20954,settlement_date empty on Declined/Pending=1226; dispute_amount empty on non-fraud/pending=19607; analyst_decision_date empty on Under_Investigation=121
+duplicate_records,"fact_transactions,fact_fraud_alerts",75,60 exact duplicate transaction_ids + 15 exact duplicate alert_ids
+missing_non_key_values,"fact_transactions,dim_cardholders,fact_fraud_alerts",165,85 distance_from_home_km + 45 credit_score_band + 35 risk_score
+inconsistent_category_labels,"dim_merchants,dim_cardholders",75,45 merchant_category whitespace/case/typo + 30 customer_segment casing/underscore
+invalid_categorical_values,"fact_transactions,dim_cards",50,30 invalid transaction_status (UNKNOWN/ERROR_99) + 20 invalid card_network
+incorrect_date_formats,"fact_transactions,dim_cardholders",95,70 DD/MM/YYYY or MM-DD-YYYY transaction timestamps + 25 DD-Mon-YYYY open dates
+invalid_date_order,"fact_transactions,dim_cards",50,30 settlement_date < transaction_date + 20 expiry_date < issue_date
+impossible_numeric_values,"fact_transactions,dim_cardholders",90,35 negative amounts + 20 zero amounts + 15 >$500k impossible spikes + 20 negative credit_limit
+orphan_foreign_keys,"fact_transactions,fact_fraud_alerts",40,15 MER_9999 + 10 CRD_99999 in fact_transactions + 15 TXN_999999 in fact_fraud_alerts
+inconsistent_flag_encodings,"dim_cardholders,dim_merchants,fact_transactions",180,60 kyc_verified_flag + 40 is_online_merchant + 80 is_international mixed Y/N/True/False/yes/no

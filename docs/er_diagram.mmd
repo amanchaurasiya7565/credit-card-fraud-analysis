@@ -1,0 +1,94 @@
+erDiagram
+    DIM_CARDHOLDERS ||--o{ DIM_CARDS : "owns (1:N)"
+    DIM_CARDHOLDERS ||--o{ FACT_TRANSACTIONS : "initiates (1:N)"
+    DIM_CARDS ||--o{ FACT_TRANSACTIONS : "used_in (1:N)"
+    DIM_MERCHANTS ||--o{ FACT_TRANSACTIONS : "accepts (1:N)"
+    DIM_CHANNELS ||--o{ FACT_TRANSACTIONS : "routes (1:N)"
+    DIM_DATE ||--o{ FACT_TRANSACTIONS : "transaction_date (role-playing)"
+    DIM_DATE ||--o{ FACT_TRANSACTIONS : "settlement_date (role-playing)"
+    FACT_TRANSACTIONS ||--o| FACT_FRAUD_ALERTS : "triggers (0..1)"
+
+    DIM_CARDHOLDERS {
+        varchar2 cardholder_id PK
+        varchar2 customer_segment
+        varchar2 age_group
+        varchar2 gender
+        varchar2 home_region
+        varchar2 home_city
+        varchar2 credit_score_band
+        number credit_limit
+        date account_open_date
+        number kyc_verified_flag
+    }
+
+    DIM_CARDS {
+        varchar2 card_id PK
+        varchar2 cardholder_id FK
+        varchar2 card_network
+        varchar2 card_tier
+        varchar2 card_type
+        date issue_date
+        date expiry_date
+        varchar2 card_status
+    }
+
+    DIM_MERCHANTS {
+        varchar2 merchant_id PK
+        varchar2 merchant_name
+        varchar2 merchant_category
+        varchar2 mcc_code
+        varchar2 merchant_region
+        varchar2 merchant_country
+        varchar2 merchant_risk_tier
+        number is_online_merchant
+    }
+
+    DIM_CHANNELS {
+        varchar2 channel_id PK
+        varchar2 channel_name
+        varchar2 entry_mode
+        number is_card_present
+        varchar2 auth_method
+    }
+
+    DIM_DATE {
+        number date_key PK
+        date full_date
+        number year
+        varchar2 quarter
+        number month_num
+        varchar2 month_name
+        varchar2 year_month
+        varchar2 day_of_week
+        number is_weekend
+    }
+
+    FACT_TRANSACTIONS {
+        varchar2 transaction_id PK
+        varchar2 card_id FK
+        varchar2 cardholder_id FK
+        varchar2 merchant_id FK
+        varchar2 channel_id FK
+        timestamp transaction_timestamp
+        date transaction_date FK
+        number amount
+        varchar2 currency
+        number is_international
+        number distance_from_home_km
+        varchar2 transaction_status
+        number is_fraud
+        varchar2 fraud_type
+        number dispute_amount
+        date settlement_date FK
+    }
+
+    FACT_FRAUD_ALERTS {
+        varchar2 alert_id PK
+        varchar2 transaction_id FK
+        timestamp alert_timestamp
+        varchar2 rule_triggered
+        number risk_score
+        varchar2 alert_status
+        date analyst_decision_date
+        number recovery_amount
+    }

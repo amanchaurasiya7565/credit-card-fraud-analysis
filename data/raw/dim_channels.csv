@@ -1,0 +1,8 @@
+channel_id,channel_name,entry_mode,is_card_present,auth_method
+CHN_01,POS Chip & PIN,Chip,1,PIN
+CHN_02,POS Contactless,Tap,1,Biometric
+CHN_03,Online E-Commerce,Card-Not-Present,0,3DS-OTP
+CHN_04,Mobile Wallet,Tokenized,1,Biometric
+CHN_05,Recurring Auto-Pay,Card-Not-Present,0,Tokenized
+CHN_06,ATM Cash Advance,Chip,1,PIN
+CHN_07,MOTO Phone Order,Card-Not-Present,0,CVV-Only

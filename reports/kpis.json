@@ -1,0 +1,467 @@
+{
+  "metadata": {
+    "organization": "ApexPay Card Services (Synthetic)",
+    "period": "2024-01-01 to 2025-12-31 (24 months)",
+    "seed": 42
+  },
+  "core_kpis": {
+    "total_transactions": 19905,
+    "total_amount_usd": 3721997.15,
+    "confirmed_fraud_count": 423,
+    "legitimate_count": 19482,
+    "fraud_rate_pct": 2.125,
+    "fraud_amount_usd": 709974.63,
+    "fraud_value_rate_pct": 19.075,
+    "avg_amount_usd": 186.99,
+    "median_amount_usd": 73.54,
+    "avg_amount_fraud_usd": 1678.43,
+    "median_amount_fraud_usd": 527.57,
+    "avg_amount_legit_usd": 154.61,
+    "median_amount_legit_usd": 72.27,
+    "top_volume_category": "E-Commerce Retail",
+    "top_volume_category_share_pct": 19.1,
+    "top_fraud_loss_category": "E-Commerce Retail",
+    "top_fraud_loss_category_share_pct": 25.25,
+    "latest_month": "2025-12",
+    "mom_latest_txn_change_pct": 1.45,
+    "mom_latest_fraud_change_pct": -25.0,
+    "peak_fraud_month": "2024-07",
+    "peak_fraud_month_count": 29,
+    "rule_flag_rate_pct": 10.99,
+    "combined_precision_pct": 12.07,
+    "combined_recall_pct": 62.41,
+    "combined_f1_pct": 20.23,
+    "combined_fpr_pct": 9.87,
+    "total_disputed_confirmed_usd": 479478.77,
+    "total_recovered_usd": 309058.81,
+    "net_recovery_rate_pct": 64.46,
+    "midnight_window_txns": 1138,
+    "midnight_window_fraud_rate_pct": 5.89,
+    "midnight_rollover_burst_events": 28
+  },
+  "rule_evaluations": [
+    {
+      "rule": "Rule 1: High-Amount Outlier",
+      "flagged_count": 1362,
+      "true_positives": 208,
+      "false_positives": 1154,
+      "false_negatives": 215,
+      "true_negatives": 18328,
+      "precision_pct": 15.27,
+      "recall_pct": 49.17,
+      "f1_score_pct": 23.31,
+      "false_positive_rate_pct": 5.92
+    },
+    {
+      "rule": "Rule 2: Velocity Burst",
+      "flagged_count": 232,
+      "true_positives": 40,
+      "false_positives": 192,
+      "false_negatives": 383,
+      "true_negatives": 19290,
+      "precision_pct": 17.24,
+      "recall_pct": 9.46,
+      "f1_score_pct": 12.21,
+      "false_positive_rate_pct": 0.99
+    },
+    {
+      "rule": "Rule 3: Midnight CNP/Intl",
+      "flagged_count": 628,
+      "true_positives": 56,
+      "false_positives": 572,
+      "false_negatives": 367,
+      "true_negatives": 18910,
+      "precision_pct": 8.92,
+      "recall_pct": 13.24,
+      "f1_score_pct": 10.66,
+      "false_positive_rate_pct": 2.94
+    },
+    {
+      "rule": "Rule 4: High-Risk Utilization",
+      "flagged_count": 374,
+      "true_positives": 95,
+      "false_positives": 279,
+      "false_negatives": 328,
+      "true_negatives": 19203,
+      "precision_pct": 25.4,
+      "recall_pct": 22.46,
+      "f1_score_pct": 23.84,
+      "false_positive_rate_pct": 1.43
+    },
+    {
+      "rule": "Combined Multi-Rule Engine",
+      "flagged_count": 2187,
+      "true_positives": 264,
+      "false_positives": 1923,
+      "false_negatives": 159,
+      "true_negatives": 17559,
+      "precision_pct": 12.07,
+      "recall_pct": 62.41,
+      "f1_score_pct": 20.23,
+      "false_positive_rate_pct": 9.87
+    }
+  ],
+  "monthly_trend": [
+    {
+      "year_month": "2024-01",
+      "total_txns": 675,
+      "total_usd": 138327.15,
+      "fraud_cnt": 14,
+      "fraud_usd": 27388.81,
+      "fraud_rate_pct": 2.074,
+      "mom_txn_change_pct": 0.0,
+      "mom_fraud_change_pct": 0.0
+    },
+    {
+      "year_month": "2024-02",
+      "total_txns": 652,
+      "total_usd": 108007.27,
+      "fraud_cnt": 14,
+      "fraud_usd": 6229.25,
+      "fraud_rate_pct": 2.147,
+      "mom_txn_change_pct": -3.41,
+      "mom_fraud_change_pct": 0.0
+    },
+    {
+      "year_month": "2024-03",
+      "total_txns": 758,
+      "total_usd": 131701.33,
+      "fraud_cnt": 9,
+      "fraud_usd": 19025.61,
+      "fraud_rate_pct": 1.187,
+      "mom_txn_change_pct": 16.26,
+      "mom_fraud_change_pct": -35.71
+    },
+    {
+      "year_month": "2024-04",
+      "total_txns": 765,
+      "total_usd": 149144.46,
+      "fraud_cnt": 18,
+      "fraud_usd": 34902.01,
+      "fraud_rate_pct": 2.353,
+      "mom_txn_change_pct": 0.92,
+      "mom_fraud_change_pct": 100.0
+    },
+    {
+      "year_month": "2024-05",
+      "total_txns": 826,
+      "total_usd": 170517.06,
+      "fraud_cnt": 22,
+      "fraud_usd": 47792.780000000006,
+      "fraud_rate_pct": 2.663,
+      "mom_txn_change_pct": 7.97,
+      "mom_fraud_change_pct": 22.22
+    },
+    {
+      "year_month": "2024-06",
+      "total_txns": 878,
+      "total_usd": 174797.28,
+      "fraud_cnt": 27,
+      "fraud_usd": 42430.100000000006,
+      "fraud_rate_pct": 3.075,
+      "mom_txn_change_pct": 6.3,
+      "mom_fraud_change_pct": 22.73
+    },
+    {
+      "year_month": "2024-07",
+      "total_txns": 941,
+      "total_usd": 184508.54,
+      "fraud_cnt": 29,
+      "fraud_usd": 48812.33000000001,
+      "fraud_rate_pct": 3.082,
+      "mom_txn_change_pct": 7.18,
+      "mom_fraud_change_pct": 7.41
+    },
+    {
+      "year_month": "2024-08",
+      "total_txns": 831,
+      "total_usd": 167924.03,
+      "fraud_cnt": 17,
+      "fraud_usd": 35571.39,
+      "fraud_rate_pct": 2.046,
+      "mom_txn_change_pct": -11.69,
+      "mom_fraud_change_pct": -41.38
+    },
+    {
+      "year_month": "2024-09",
+      "total_txns": 726,
+      "total_usd": 138680.02,
+      "fraud_cnt": 11,
+      "fraud_usd": 25220.39,
+      "fraud_rate_pct": 1.515,
+      "mom_txn_change_pct": -12.64,
+      "mom_fraud_change_pct": -35.29
+    },
+    {
+      "year_month": "2024-10",
+      "total_txns": 807,
+      "total_usd": 139430.7,
+      "fraud_cnt": 14,
+      "fraud_usd": 19362.239999999998,
+      "fraud_rate_pct": 1.735,
+      "mom_txn_change_pct": 11.16,
+      "mom_fraud_change_pct": 27.27
+    },
+    {
+      "year_month": "2024-11",
+      "total_txns": 1042,
+      "total_usd": 192986.69,
+      "fraud_cnt": 23,
+      "fraud_usd": 31327.169999999995,
+      "fraud_rate_pct": 2.207,
+      "mom_txn_change_pct": 29.12,
+      "mom_fraud_change_pct": 64.29
+    },
+    {
+      "year_month": "2024-12",
+      "total_txns": 1062,
+      "total_usd": 214287.2,
+      "fraud_cnt": 25,
+      "fraud_usd": 47062.95,
+      "fraud_rate_pct": 2.354,
+      "mom_txn_change_pct": 1.92,
+      "mom_fraud_change_pct": 8.7
+    },
+    {
+      "year_month": "2025-01",
+      "total_txns": 675,
+      "total_usd": 123669.2,
+      "fraud_cnt": 12,
+      "fraud_usd": 23295.82,
+      "fraud_rate_pct": 1.778,
+      "mom_txn_change_pct": -36.44,
+      "mom_fraud_change_pct": -52.0
+    },
+    {
+      "year_month": "2025-02",
+      "total_txns": 632,
+      "total_usd": 114040.29,
+      "fraud_cnt": 8,
+      "fraud_usd": 10461.19,
+      "fraud_rate_pct": 1.266,
+      "mom_txn_change_pct": -6.37,
+      "mom_fraud_change_pct": -33.33
+    },
+    {
+      "year_month": "2025-03",
+      "total_txns": 722,
+      "total_usd": 131698.77,
+      "fraud_cnt": 13,
+      "fraud_usd": 22770.719999999998,
+      "fraud_rate_pct": 1.801,
+      "mom_txn_change_pct": 14.24,
+      "mom_fraud_change_pct": 62.5
+    },
+    {
+      "year_month": "2025-04",
+      "total_txns": 767,
+      "total_usd": 127003.21,
+      "fraud_cnt": 14,
+      "fraud_usd": 12922.26,
+      "fraud_rate_pct": 1.825,
+      "mom_txn_change_pct": 6.23,
+      "mom_fraud_change_pct": 7.69
+    },
+    {
+      "year_month": "2025-05",
+      "total_txns": 834,
+      "total_usd": 151202.97,
+      "fraud_cnt": 12,
+      "fraud_usd": 23586.32,
+      "fraud_rate_pct": 1.439,
+      "mom_txn_change_pct": 8.74,
+      "mom_fraud_change_pct": -14.29
+    },
+    {
+      "year_month": "2025-06",
+      "total_txns": 881,
+      "total_usd": 160158.5,
+      "fraud_cnt": 19,
+      "fraud_usd": 19068.21,
+      "fraud_rate_pct": 2.157,
+      "mom_txn_change_pct": 5.64,
+      "mom_fraud_change_pct": 58.33
+    },
+    {
+      "year_month": "2025-07",
+      "total_txns": 954,
+      "total_usd": 170966.13,
+      "fraud_cnt": 22,
+      "fraud_usd": 28114.870000000006,
+      "fraud_rate_pct": 2.306,
+      "mom_txn_change_pct": 8.29,
+      "mom_fraud_change_pct": 15.79
+    },
+    {
+      "year_month": "2025-08",
+      "total_txns": 857,
+      "total_usd": 151018.85,
+      "fraud_cnt": 23,
+      "fraud_usd": 35570.630000000005,
+      "fraud_rate_pct": 2.684,
+      "mom_txn_change_pct": -10.17,
+      "mom_fraud_change_pct": 4.55
+    },
+    {
+      "year_month": "2025-09",
+      "total_txns": 716,
+      "total_usd": 119816.96,
+      "fraud_cnt": 16,
+      "fraud_usd": 13743.779999999999,
+      "fraud_rate_pct": 2.235,
+      "mom_txn_change_pct": -16.45,
+      "mom_fraud_change_pct": -30.43
+    },
+    {
+      "year_month": "2025-10",
+      "total_txns": 823,
+      "total_usd": 154832.61,
+      "fraud_cnt": 19,
+      "fraud_usd": 39266.02,
+      "fraud_rate_pct": 2.309,
+      "mom_txn_change_pct": 14.94,
+      "mom_fraud_change_pct": 18.75
+    },
+    {
+      "year_month": "2025-11",
+      "total_txns": 1033,
+      "total_usd": 220859.35,
+      "fraud_cnt": 24,
+      "fraud_usd": 66349.16,
+      "fraud_rate_pct": 2.323,
+      "mom_txn_change_pct": 25.52,
+      "mom_fraud_change_pct": 26.32
+    },
+    {
+      "year_month": "2025-12",
+      "total_txns": 1048,
+      "total_usd": 186418.58,
+      "fraud_cnt": 18,
+      "fraud_usd": 29700.619999999995,
+      "fraud_rate_pct": 1.718,
+      "mom_txn_change_pct": 1.45,
+      "mom_fraud_change_pct": -25.0
+    }
+  ],
+  "fairness_audit": {
+    "gender": [
+      {
+        "gender": "F",
+        "txns": 9728.0,
+        "actual_fraud_rate_pct": 1.91,
+        "rule_flag_rate_pct": 10.66,
+        "false_positive_rate_pct": 9.71
+      },
+      {
+        "gender": "M",
+        "txns": 9605.0,
+        "actual_fraud_rate_pct": 2.31,
+        "rule_flag_rate_pct": 11.23,
+        "false_positive_rate_pct": 9.96
+      },
+      {
+        "gender": "Other",
+        "txns": 572.0,
+        "actual_fraud_rate_pct": 2.62,
+        "rule_flag_rate_pct": 12.41,
+        "false_positive_rate_pct": 10.95
+      }
+    ],
+    "age_group": [
+      {
+        "age_group": "18-25",
+        "txns": 4183.0,
+        "actual_fraud_rate_pct": 2.39,
+        "rule_flag_rate_pct": 11.69,
+        "false_positive_rate_pct": 10.29
+      },
+      {
+        "age_group": "26-35",
+        "txns": 5382.0,
+        "actual_fraud_rate_pct": 2.1,
+        "rule_flag_rate_pct": 11.32,
+        "false_positive_rate_pct": 10.27
+      },
+      {
+        "age_group": "36-45",
+        "txns": 5024.0,
+        "actual_fraud_rate_pct": 2.13,
+        "rule_flag_rate_pct": 10.93,
+        "false_positive_rate_pct": 9.92
+      },
+      {
+        "age_group": "46-60",
+        "txns": 3581.0,
+        "actual_fraud_rate_pct": 2.09,
+        "rule_flag_rate_pct": 10.44,
+        "false_positive_rate_pct": 9.36
+      },
+      {
+        "age_group": "60+",
+        "txns": 1735.0,
+        "actual_fraud_rate_pct": 1.61,
+        "rule_flag_rate_pct": 9.57,
+        "false_positive_rate_pct": 8.55
+      }
+    ]
+  },
+  "ml_baseline": {
+    "logistic_regression": {
+      "precision_pct": 8.37,
+      "recall_pct": 66.98,
+      "f1_score_pct": 14.88,
+      "roc_auc": 0.8579,
+      "pr_auc": 0.3283
+    },
+    "random_forest": {
+      "precision_pct": 22.44,
+      "recall_pct": 43.4,
+      "f1_score_pct": 29.58,
+      "roc_auc": 0.8306,
+      "pr_auc": 0.3224
+    },
+    "top_10_features_rf": [
+      {
+        "feature": "amount",
+        "importance": 0.2299
+      },
+      {
+        "feature": "credit_utilization_ratio",
+        "importance": 0.2208
+      },
+      {
+        "feature": "distance_from_home_km",
+        "importance": 0.0688
+      },
+      {
+        "feature": "is_card_present",
+        "importance": 0.0627
+      },
+      {
+        "feature": "credit_limit",
+        "importance": 0.058
+      },
+      {
+        "feature": "txn_hour",
+        "importance": 0.0512
+      },
+      {
+        "feature": "merchant_risk_tier_High",
+        "importance": 0.0472
+      },
+      {
+        "feature": "txns_in_30m",
+        "importance": 0.0316
+      },
+      {
+        "feature": "is_international",
+        "importance": 0.0266
+      },
+      {
+        "feature": "channel_name_Online E-Commerce",
+        "importance": 0.0205
+      }
+    ],
+    "disclaimer": "Stretch ML baseline describes patterns in synthetic data only; it must NOT be used to make automated credit or enforcement decisions about real individuals."
+  }
+}

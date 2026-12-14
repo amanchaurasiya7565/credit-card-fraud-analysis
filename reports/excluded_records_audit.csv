@@ -1,0 +1,187 @@
+record_id,table_name,exclusion_reason
+TXN_001072,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_001936,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_001955,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_002032,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_002575,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_002614,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_002659,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_002885,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_003420,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_003511,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_003531,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_003553,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_004140,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_004919,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_005099,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_005271,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_006542,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_007332,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_008232,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_008424,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_008966,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_009024,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_009154,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_009876,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_009907,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_010697,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_010711,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_010715,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_011499,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_011711,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_011795,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_012562,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_013095,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_013129,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_013244,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_013262,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_013437,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_013689,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_013741,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_014088,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_014312,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_014461,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_014694,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_014931,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_015360,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_015741,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_016063,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_016210,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_016598,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_016776,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_016830,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_017364,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_017693,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_017898,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_018203,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_018536,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_019118,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_019557,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_019725,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_019839,fact_transactions,Duplicate transaction_id (kept first chronological occurrence)
+TXN_000053,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_000199,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_000383,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_000436,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_001007,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_001074,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_001389,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_001433,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_001892,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_002427,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_002861,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_003260,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_003301,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_003447,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_004214,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_004388,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_004693,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_004982,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_005103,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_005256,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_005321,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_005332,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_005370,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_006558,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_006776,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_006864,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_007179,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_007278,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_007371,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_008230,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_009271,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_009664,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_009783,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_010400,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_010662,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_010674,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_010774,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_010826,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_010862,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_011493,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_011735,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_011791,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_011860,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_011867,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_011929,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_012115,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_012759,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_012760,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_012769,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_012854,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_012970,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_012996,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_014011,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_014274,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_014406,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_014779,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_014878,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_014941,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_016201,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_016207,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_016683,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_017308,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_017540,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_017586,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_017845,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_017894,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_018085,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_018836,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_019257,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_019339,fact_transactions,"Impossible numeric amount (<= 0 or > $100,000)"
+TXN_000445,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_000904,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_002152,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_002239,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_002638,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_006454,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_007139,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_007645,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_008140,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_009062,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_009110,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_010936,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_010940,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_011520,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_011998,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_012344,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_013371,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_013382,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_013802,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_015445,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_017438,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_017485,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_018990,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_019115,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+TXN_019341,fact_transactions,Orphan foreign key (card_id / merchant_id / cardholder_id / channel_id not found)
+ALT_00274,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00314,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00482,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00512,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00536,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00557,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00578,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00627,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00675,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00776,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00790,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00870,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00938,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_01043,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_01051,fact_fraud_alerts,Duplicate alert_id (kept first occurrence)
+ALT_00066,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00162,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00220,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00249,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00297,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00335,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00377,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00418,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00484,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00586,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00644,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00729,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00816,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00971,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_00975,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
+ALT_01026,fact_fraud_alerts,Orphan transaction_id (missing or excluded parent transaction)
