@@ -1,6 +1,12 @@
 # Credit Card Transaction and Fraud Pattern Analysis
 
-An end-to-end, reproducible banking and finance data analytics project for **ApexPay Card Services** *(fictional issuer; 100% synthetic relational dataset spanning 24 months: Jan 2024 – Dec 2025)*. Built to demonstrate industry-grade skills across **Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn)**, **Oracle SQL (Star Schema & Window Functions)**, **Jupyter Notebook**, **Power BI (DAX & 3-Page Design)**, and **Streamlit + Plotly**.
+An end-to-end, reproducible banking and finance data analytics project for **ApexPay Card Services** *(fictional issuer; 100% synthetic relational dataset spanning 24 months: Jan 2024 – Dec 2025)*. Built to demonstrate industry-grade skills across **Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-Learn)**, **Oracle SQL (Star Schema & Window Functions)**, **Jupyter Notebook**, **Power BI (DAX & 3-Page Design)**, **Streamlit + Plotly**, and **Vercel Web Deployment**.
+
+### Project Links
+- **Live Deployed Dashboard (Vercel):** https://credit-card-fraud-analysis-seven.vercel.app
+- **GitHub Repository:** https://github.com/amanchaurasiya7565/credit-card-fraud-analysis.git
+- **Project Demo Video:** https://drive.google.com/file/d/1gSBMNKwzSn-dqDMjK0aV_hecqWp4ZFip/view?usp=sharing
+- **Full Project Report:** [docs/PROJECT_REPORT.md](docs/PROJECT_REPORT.md)
 
 ---
 

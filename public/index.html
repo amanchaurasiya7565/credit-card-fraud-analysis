@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApexPay | Credit Card Fraud Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>💳 ApexPay Risk Lab</h2>
+        <p>Credit Card Transaction & Fraud Pattern Analysis (2024–2025)</p>
+      </div>
+
+      <div class="nav-group">
+        <button class="nav-btn active" data-tab="overview">Overview</button>
+        <button class="nav-btn" data-tab="drivers">Fraud Drivers & Rules</button>
+        <button class="nav-btn" data-tab="segments">Segments & Geography</button>
+        <button class="nav-btn" data-tab="explorer">Data Explorer & Quality</button>
+      </div>
+
+      <div class="filter-section">
+        <h3>Interactive Filters</h3>
+        <div class="filter-group">
+          <label>Date Range</label>
+          <div class="date-row">
+            <input type="date" id="startDate" value="2024-01-01" min="2024-01-01" max="2025-12-31" />
+            <input type="date" id="endDate" value="2025-12-31" min="2024-01-01" max="2025-12-31" />
+          </div>
+        </div>
+        <div class="filter-group">
+          <label for="catFilter">Merchant Category</label>
+          <select id="catFilter"><option value="ALL">All Categories</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="chanFilter">Payment Channel</label>
+          <select id="chanFilter"><option value="ALL">All Channels</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="segFilter">Customer Segment</label>
+          <select id="segFilter"><option value="ALL">All Segments</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="regFilter">Merchant Region</label>
+          <select id="regFilter"><option value="ALL">All Regions</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="netFilter">Card Network</label>
+          <select id="netFilter"><option value="ALL">All Networks</option></select>
+        </div>
+        <button class="reset-btn" id="resetFilters">Reset All Filters</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="header-bar">
+        <div>
+          <h1>Credit Card Transaction & Fraud Pattern Analytics</h1>
+          <p class="subtitle">
+            Data Source: <strong>ApexPay Card Services (100% Synthetic Relational Dataset, SEED=42)</strong> — Analytical decision-support only.
+          </p>
+        </div>
+        <div class="ext-links">
+          <a class="pill-link" href="https://github.com/amanchaurasiya7565/credit-card-fraud-analysis.git" target="_blank" rel="noopener">GitHub Repo</a>
+          <a class="pill-link" href="https://drive.google.com/file/d/1gSBMNKwzSn-dqDMjK0aV_hecqWp4ZFip/view?usp=sharing" target="_blank" rel="noopener">Project Demo Video</a>
+        </div>
+      </div>
+
+      <div id="emptyWarning" class="warning-banner hidden">
+        No transactions match the current filter combination. Please broaden your filter selections.
+      </div>
+
+      <section class="kpi-grid" id="kpiGrid">
+        <div class="kpi-card">
+          <div class="kpi-label">Total Transactions</div>
+          <div class="kpi-value" id="kpiTxns">—</div>
+          <div class="kpi-sub" id="kpiSpend">Spend: —</div>
+        </div>
+        <div class="kpi-card danger">
+          <div class="kpi-label">Confirmed Fraud Count</div>
+          <div class="kpi-value" id="kpiFraud">—</div>
+          <div class="kpi-sub" id="kpiAvg">Avg Ticket: —</div>
+        </div>
+        <div class="kpi-card danger">
+          <div class="kpi-label">Fraud Rate (%)</div>
+          <div class="kpi-value" id="kpiRate">—</div>
+          <div class="kpi-sub" id="kpiValRate">Value Rate: —</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Fraud Value Exposure</div>
+          <div class="kpi-value" id="kpiFraudAmt">—</div>
+          <div class="kpi-sub" id="kpiFlagged">Rule-Flagged: —</div>
+        </div>
+      </section>
+
+      <!-- TAB 1: OVERVIEW -->
+      <div id="tab-overview" class="tab-panel">
+        <div class="panel">
+          <h2>Monthly Volume & Fraud Rate Trend (24 Months)</h2>
+          <div id="chartTrend" class="chart-box"></div>
+        </div>
+        <div class="two-col">
+          <div class="panel">
+            <h3>Fraud Rate (%) by Merchant Category</h3>
+            <div id="chartCategory" class="chart-box"></div>
+          </div>
+          <div class="panel">
+            <h3>Fraud Rate (%) by Payment Channel</h3>
+            <div id="chartChannel" class="chart-box"></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Dynamic Key Insights (Computed from Filtered Selection)</h3>
+          <ul class="insights-list" id="insightsOverview"></ul>
+        </div>
+      </div>
+
+      <!-- TAB 2: FRAUD DRIVERS & RULES -->
+      <div id="tab-drivers" class="tab-panel hidden">
+        <div class="panel">
+          <h2>Rule-Based Fraud Flagging vs. Labelled Fraud</h2>
+          <div class="table-wrap">
+            <table id="ruleTable">
+              <thead>
+                <tr>
+                  <th>Rule / Engine</th>
+                  <th>Flagged</th>
+                  <th>True Positives</th>
+                  <th>False Positives</th>
+                  <th>Precision (%)</th>
+                  <th>Recall (%)</th>
+                  <th>F1-Score (%)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="panel">
+            <h3>Rule Precision, Recall & F1 Comparison</h3>
+            <div id="chartRules" class="chart-box"></div>
+          </div>
+          <div class="panel">
+            <h3>Fraud Rate (%) Heatmap: Time Window vs. Geography</h3>
+            <div id="chartHeatmap" class="chart-box"></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>ML Stretch Baseline (Random Forest / Logistic Regression — Synthetic Data Only)</h3>
+          <div id="mlSummary"></div>
+        </div>
+      </div>
+
+      <!-- TAB 3: SEGMENTS & GEOGRAPHY -->
+      <div id="tab-segments" class="tab-panel hidden">
+        <div class="two-col">
+          <div class="panel">
+            <h3>Fraud Rate (%) & Exposure by Region</h3>
+            <div id="chartRegion" class="chart-box"></div>
+          </div>
+          <div class="panel">
+            <h3>Fraud Rate (%) by Customer Segment & Credit Score</h3>
+            <div id="chartSegment" class="chart-box"></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Transaction Amount Distribution (Log Scale) by Fraud Outcome</h3>
+          <div id="chartAmountBox" class="chart-box"></div>
+        </div>
+      </div>
+
+      <!-- TAB 4: DATA EXPLORER & QUALITY -->
+      <div id="tab-explorer" class="tab-panel hidden">
+        <div class="panel">
+          <h2>Filtered Transactions Sample (Top 300 Rows)</h2>
+          <button class="btn-primary" id="downloadCsv">⬇️ Download Filtered CSV</button>
+          <div class="table-wrap">
+            <table id="txnTable">
+              <thead>
+                <tr>
+                  <th>ID</th><th>Timestamp</th><th>Segment</th><th>Merchant Category</th>
+                  <th>Region</th><th>Channel</th><th>Amount ($)</th><th>Status</th>
+                  <th>Fraud</th><th>Rule Flagged</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Data Cleaning & Quality Audit Log</h3>
+          <div class="table-wrap">
+            <table id="dqTable">
+              <thead>
+                <tr>
+                  <th>Table</th><th>Issue Type</th><th>Rule Applied</th><th>Rows Affected</th><th>Action</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Static Analytical Report Gallery (8 Charts from Python Pipeline)</h3>
+          <div class="gallery-grid" id="chartGallery"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
